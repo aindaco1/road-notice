@@ -1,17 +1,6 @@
 {
   "elements": [
     {
-      "id": 38765335,
-      "lat": 45.434062,
-      "lon": -122.7649472,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals",
-        "traffic_signals": "signal"
-      },
-      "type": "node"
-    },
-    {
       "id": 38775170,
       "lat": 45.4398787,
       "lon": -122.7513596,
@@ -30,16 +19,6 @@
         "highway": "traffic_signals",
         "traffic_signals": "traffic_lights",
         "traffic_signals:direction": "both"
-      },
-      "type": "node"
-    },
-    {
-      "id": 88515432,
-      "lat": 39.5362194,
-      "lon": -104.872902,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals"
       },
       "type": "node"
     },
@@ -400,16 +379,6 @@
       "type": "node"
     },
     {
-      "id": 559892858,
-      "lat": 39.5362287,
-      "lon": -104.873089,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals"
-      },
-      "type": "node"
-    },
-    {
       "id": 567264153,
       "lat": 39.6240061,
       "lon": -104.903971,
@@ -465,29 +434,9 @@
       "type": "node"
     },
     {
-      "id": 737090333,
-      "lat": 39.5363866,
-      "lon": -104.873079,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals"
-      },
-      "type": "node"
-    },
-    {
-      "id": 737093600,
-      "lat": 39.536386,
-      "lon": -104.872886,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals"
-      },
-      "type": "node"
-    },
-    {
       "id": 835117732,
-      "lat": 45.4045485,
-      "lon": -122.7969744,
+      "lat": 45.404681,
+      "lon": -122.7969038,
       "tags": {
         "enforcement": "red_light_camera",
         "highway": "traffic_signals"
@@ -557,31 +506,9 @@
       "type": "node"
     },
     {
-      "id": 1701842429,
-      "lat": 45.4338985,
-      "lon": -122.7649786,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals",
-        "traffic_signals": "signal"
-      },
-      "type": "node"
-    },
-    {
-      "id": 1701842430,
-      "lat": 45.4339365,
-      "lon": -122.7648736,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals",
-        "traffic_signals": "signal"
-      },
-      "type": "node"
-    },
-    {
       "id": 2106403547,
-      "lat": 45.4044666,
-      "lon": -122.7966789,
+      "lat": 45.4043515,
+      "lon": -122.7967386,
       "tags": {
         "enforcement": "red_light_camera",
         "highway": "traffic_signals"
@@ -2104,6 +2031,16 @@
       "type": "node"
     },
     {
+      "id": 13469357488,
+      "lat": 45.404381,
+      "lon": -122.7965463,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals"
+      },
+      "type": "node"
+    },
+    {
       "id": 13504566376,
       "lat": 40.1171536,
       "lon": -74.8813872,
@@ -2225,13 +2162,104 @@
         "surveillance:zone": "traffic"
       },
       "type": "node"
+    },
+    {
+      "id": 14410490028,
+      "lat": 41.6375667,
+      "lon": -88.2032011,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\nRedSpeed USA\nIL Route 59 + W 135th Street\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490029,
+      "lat": 41.6366415,
+      "lon": -88.202839,
+      "tags": {
+        "camera:direction": "0",
+        "description": "Red Light Camera\nRedSpeed USA\nIL Route 59 + W 135th Street\nNorthbound Traffic",
+        "direction": "0",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490030,
+      "lat": 41.5052536,
+      "lon": -88.1243286,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 7 + Moen Avenue\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490031,
+      "lat": 41.8846835,
+      "lon": -88.194328,
+      "tags": {
+        "camera:direction": "0",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59/S Neltnor Boulevard + E Washington Street\nNorthbound Traffic",
+        "direction": "0",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490032,
+      "lat": 41.9159548,
+      "lon": -88.2090434,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59 + IL Route 64/North Avenue\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490033,
+      "lat": 41.9153187,
+      "lon": -88.2095249,
+      "tags": {
+        "camera:direction": "100",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 64/North Avenue + IL Route 59\nWestbound Traffic",
+        "direction": "100",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490034,
+      "lat": 41.9361164,
+      "lon": -88.2088613,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59 + Smith Road\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
     }
   ],
   "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-    "timestamp_areas_base": "2026-11-23T12:42:25Z",
-    "timestamp_osm_base": "2026-11-23T14:18:17Z"
+    "timestamp_areas_base": "2026-11-30T12:31:51Z",
+    "timestamp_osm_base": "2026-11-30T15:08:04Z"
   },
   "version": 0.6
 }

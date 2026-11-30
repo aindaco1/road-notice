@@ -12,7 +12,7 @@
       "targetID": "osm-node-13726188373"
     }
   ],
-  "checkedAt": "2026-11-23T18:52:11Z",
+  "checkedAt": "2026-11-30T15:33:24Z",
   "review": [
     {
       "id": "agency-chicago-speed-chi003-270",
@@ -477,7 +477,7 @@
       "nearby": [
         {
           "id": "osm-node-6969680327",
-          "meters": 29.6
+          "meters": 29.7
         }
       ],
       "reason": "Nearby accepted record; identity/approach review required"

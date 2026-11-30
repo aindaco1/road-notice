@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-23T18:53:54Z",
+  "generatedAt": "2026-11-30T15:33:29Z",
   "items": [
     {
       "reason": "869 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
@@ -11,7 +11,7 @@
     },
     {
       "lastGoodAt": null,
-      "reason": "69 regions unavailable, retained or deferred; see regional results",
+      "reason": "31 regions unavailable, retained or deferred; see regional results",
       "source": "overture"
     },
     {
@@ -61,6 +61,14 @@
       "removed": [],
       "source": "texas",
       "url": "https://www.txdot.gov/safety/traffic-signs-signals/red-light-cameras/annual-reports.html"
+    },
+    {
+      "added": [],
+      "lastGoodAt": "2026-11-23T14:20:13Z",
+      "reason": "HTTP Error 403: Forbidden",
+      "removed": [],
+      "source": "miami-dade",
+      "url": "https://www.miamidade.gov/global/transportation/public-works/redspeed-initiative.page"
     },
     {
       "added": [],
@@ -131,22 +139,6 @@
       "lastGoodAt": null,
       "reason": "Source page changed",
       "removed": [],
-      "source": "denver",
-      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement"
-    },
-    {
-      "added": [],
-      "lastGoodAt": null,
-      "reason": "Source page changed",
-      "removed": [],
-      "source": "orlando",
-      "url": "https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations"
-    },
-    {
-      "added": [],
-      "lastGoodAt": null,
-      "reason": "Source page changed",
-      "removed": [],
       "source": "iihs-speed",
       "url": "https://www.iihs.org/research-areas/speed/speed-camera-communities"
     },
@@ -197,6 +189,14 @@
       "removed": [],
       "source": "wheat-ridge",
       "url": "https://www.wheatridge.gov/222/Crash-and-Traffic-Team"
+    },
+    {
+      "added": [],
+      "lastGoodAt": null,
+      "reason": "Source page changed",
+      "removed": [],
+      "source": "cdot-locations",
+      "url": "https://www.codot.gov/programs/speedenforcement/cameralocations"
     },
     {
       "added": [],
@@ -677,7 +677,7 @@
       "nearby": [
         {
           "id": "osm-node-6969680327",
-          "meters": 29.6
+          "meters": 29.7
         }
       ],
       "reason": "Nearby accepted record; identity/approach review required"
@@ -2676,29 +2676,94 @@
       "source": "chicago-school-park-policy"
     },
     {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-1ad7660d879f"
+      "lastGoodAt": "2026-11-23T14:20:33Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "philadelphia-route13-limits"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:22:28Z",
+      "reason": "HTTP Error 500: Server Error",
+      "source": "nyc-roads--1485-810"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:22:48Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1484-812"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:22:51Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1484-819"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:23:06Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1483-811"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:23:29Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1483-812"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:23:40Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1482-811"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:24:32Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1480-813"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:24:54Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1480-814"
     },
     {
       "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-25b8bb5b2653"
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1478-814"
     },
     {
       "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-26995a028745"
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1478-817"
     },
     {
       "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-2732090bbe3b"
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1477-813"
     },
     {
       "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-27f4b2564f5a"
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1477-814"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1477-816"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1476-813"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1476-814"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "nyc-roads--1475-814"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-1e9c7fe1f7ba"
     },
     {
       "lastGoodAt": null,
@@ -3019,6 +3084,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-6c73870df855"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-6de8858ce38d"
     },
     {
       "lastGoodAt": null,
@@ -3728,11 +3798,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-f862460c1d41"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-f8ab5293f8f5"
     },
     {
@@ -4378,11 +4443,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-1a341807bcb1"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-1ae1e5ade814"
     },
     {
@@ -4439,7 +4499,42 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-269474ddf5a5"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-1ad7660d879f"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-25b8bb5b2653"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-26995a028745"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-2732090bbe3b"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-27f4b2564f5a"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-2a1eb08c5ea3"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-2bcf4c78b3a2"
     }
   ],
-  "reviewCount": 601
+  "reviewCount": 620
 }

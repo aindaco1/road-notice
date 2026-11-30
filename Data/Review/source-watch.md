@@ -1,11 +1,11 @@
 # Source checks
 
-Checked: 2026-11-23T14:20:13Z
+Checked: 2026-11-30T15:09:40Z
 
 | Source | Status | Records | Review |
 |---|---|---:|---|
 | [Chicago speed cameras](https://data.cityofchicago.org/resource/4i42-qv3h.json) | ok | 326 | — |
-| [Chicago red-light cameras](https://data.cityofchicago.org/resource/thvf-6diy.json) | ok | 300 | — |
+| [Chicago red-light cameras](https://data.cityofchicago.org/resource/thvf-6diy.json) | changed | 300 | — |
 | [DC automated safety cameras](https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/43) | ok | 266 | — |
 | [Seattle active safety cameras](https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Automatic_Traffic_Safety_Cameras_(ATSC)_view/FeatureServer/0) | ok | 100 | — |
 | [Arlington photo speed cameras](https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_DES_Signal_PhotoSpeed_Cameras_pnt/FeatureServer/0) | ok | 31 | — |
@@ -22,7 +22,7 @@ Checked: 2026-11-23T14:20:13Z
 | [Culver City photo enforcement](https://www.culvercitypd.gov/Bureau-Information/Patrol-Bureau/Photo-Enforcement) | ok | 0 | — |
 | [Texas current photo enforcement reports and exceptions](https://www.txdot.gov/safety/traffic-signs-signals/red-light-cameras/annual-reports.html) | changed | 0 | Required |
 | [Gwinnett school camera locations](https://www.gwinnettcounty.com/government/departments/police/school-zone-safety) | ok | 0 | — |
-| [Miami-Dade school camera locations](https://www.miamidade.gov/global/transportation/public-works/redspeed-initiative.page) | ok | 0 | — |
+| [Miami-Dade school camera locations](https://www.miamidade.gov/global/transportation/public-works/redspeed-initiative.page) | failed | — | Required |
 | [Boynton Beach photo enforcement](https://bbpd.org/programs/photo_enforcement.php) | changed | 0 | Required |
 | [Philadelphia speed camera locations](https://philapark.org/speed-cameras/) | changed | 0 | Required |
 | [Philadelphia red-light camera locations](https://philapark.org/red-light-cameras/) | changed | 0 | Required |
@@ -33,8 +33,8 @@ Checked: 2026-11-23T14:20:13Z
 | [Tampa red-light program](https://www.tampa.gov/police/info/stop-on-red-tampa) | ok | 0 | — |
 | [Hillsborough red-light locations](https://hcfl.gov/government/codes-and-ordinances/red-for-a-reason/red-light-cameras) | changed | 0 | Required |
 | [Solana Beach current red-light locations](https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/Community%20Development/Code%20Compliance/SB%20RedLight%2C%20Pkg%202025%202%20sided%20ENG-SPN%20-%20O.pdf) | ok | 0 | — |
-| [Denver photo enforcement program](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement) | changed | 0 | Required |
-| [Orlando red-light program](https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations) | changed | 0 | Required |
+| [Denver photo enforcement program](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement) | ok | 0 | — |
+| [Orlando red-light program](https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations) | ok | 0 | — |
 | [Orlando red-light location map](https://gis.orlando.gov/PDF_Docs/TransportationMaps/RedLightCameras.pdf) | ok | 0 | — |
 | [US speed enforcement program discovery](https://www.iihs.org/research-areas/speed/speed-camera-communities) | changed | 0 | Required |
 | [US red-light enforcement program discovery](https://www.iihs.org/research-areas/red-light-running/red-light-camera-communities) | changed | 0 | Required |
@@ -46,7 +46,7 @@ Checked: 2026-11-23T14:20:13Z
 | [Prince George’s County red-light approaches](https://www.princegeorgescountymd.gov/departments-offices/police/online-services/red-light-enforcement/red-light-camera-locations) | failed | — | Required |
 | [Snellville school camera locations and posted limits](https://www.snellville.gov/police-department/school-zone-speed-cameras) | changed | 0 | Required |
 | [Wheat Ridge fixed cameras and expansion](https://www.wheatridge.gov/222/Crash-and-Traffic-Team) | failed | — | Required |
-| [CDOT state highway camera milepoints](https://www.codot.gov/programs/speedenforcement/cameralocations) | ok | 0 | — |
+| [CDOT state highway camera milepoints](https://www.codot.gov/programs/speedenforcement/cameralocations) | changed | 0 | Required |
 | [CDOT average-speed program applicability](https://www.codot.gov/programs/speedenforcement/faq) | changed | 0 | Required |
 | [NYC DOT quarterly automated enforcement reports](https://www.nyc.gov/html/dot/html/about/datafeeds.shtml) | failed | — | Required |
 | [Philadelphia PPA current camera locations](https://philapark.org/speed-cameras/) | ok | 27 | — |

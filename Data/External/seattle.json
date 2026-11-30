@@ -1866,7 +1866,7 @@
       ]
     }
   ],
-  "checkedAt": "2026-11-23T14:20:13Z",
+  "checkedAt": "2026-11-30T15:09:40Z",
   "excluded": [
     {
       "reason": "Not speed/red-light enforcement",
@@ -1923,9 +1923,37 @@
     {
       "reason": "Not speed/red-light enforcement",
       "sourceRecord": "87"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "158"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "159"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "160"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "161"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "162"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "163"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "164"
     }
   ],
   "id": "seattle",
-  "rowCount": 114,
+  "rowCount": 121,
   "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Automatic_Traffic_Safety_Cameras_(ATSC)_view/FeatureServer/0"
 }

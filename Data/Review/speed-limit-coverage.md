@@ -1,6 +1,6 @@
 # Speed-limit coverage
 
-Snapshot 2026-11-23-54e683f3d30f-91847162
+Snapshot 2026-11-30-62a7c7ec7316-7eeb2460
 
 1025 / 1899 speed-camera approaches have an approved posted limit or conservative suppression bound.
 

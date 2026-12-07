@@ -1,6 +1,6 @@
 # Weekly camera maintenance
 
-Generated 2026-12-07T15:18:29Z
+Generated 2026-12-07T20:23:41Z
 
 47 registered sources checked; 3 evidence-based identity matches; 620 unresolved findings.
 
@@ -9,7 +9,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | Source or record | Finding |
 |---|---|
 | road-acquisition | 860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
-| road-zones | 4 road zones need source rechecks; validated geometry remains active |
+| road-zones | 701 road zones need source rechecks; validated geometry remains active |
 | overture | 31 regions unavailable, retained or deferred; see regional results |
 | abq-documents | Source page changed |
 | bernco | HTTP Error 403: Forbidden |
@@ -633,8 +633,8 @@ Full added/removed facts, nearby candidates, and evidence are in maintenance.jso
 
 ## Speed-limit coverage
 
-1025 / 1899 speed-camera approaches can suppress (54.0%). Red-light and combined cameras are excluded from this denominator.
+921 / 1932 speed-camera approaches can suppress (47.7%). Red-light and combined cameras are excluded from this denominator.
 
-Evidence: {'agency-posted': 207, 'conservative-lower-bound': 233, 'field-verified': 2, 'osm-posted': 429, 'road-matched': 154}. 367 candidate-only; 507 unknown.
+Evidence: {'agency-posted': 207, 'conservative-lower-bound': 163, 'osm-posted': 525, 'road-matched': 26}. 314 candidate-only; 697 unknown.
 
 Per-camera values, sources, timestamps, inferred lower bounds and missing-data reasons: speed-limit-coverage.json.

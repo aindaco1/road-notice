@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T19:50:12Z",
+  "generatedAt": "2026-12-07T20:22:08Z",
   "metros": [
     {
       "agencyPoints": 0,
@@ -28,7 +28,7 @@
       "rank": null,
       "speedCameraApproaches": 72,
       "warningRecords": 72,
-      "withSuppressionLimit": 63
+      "withSuppressionLimit": 37
     },
     {
       "agencyPoints": 0,
@@ -129,7 +129,7 @@
       "rank": 1,
       "speedCameraApproaches": 89,
       "warningRecords": 100,
-      "withSuppressionLimit": 40
+      "withSuppressionLimit": 37
     },
     {
       "agencyPoints": 0,
@@ -148,9 +148,9 @@
       "population2025": 12844441,
       "possibleAreas": 0,
       "rank": 2,
-      "speedCameraApproaches": 66,
-      "warningRecords": 90,
-      "withSuppressionLimit": 54
+      "speedCameraApproaches": 76,
+      "warningRecords": 100,
+      "withSuppressionLimit": 60
     },
     {
       "agencyPoints": 566,
@@ -214,8 +214,8 @@
       "possibleAreas": 0,
       "rank": 3,
       "speedCameraApproaches": 315,
-      "warningRecords": 650,
-      "withSuppressionLimit": 13
+      "warningRecords": 651,
+      "withSuppressionLimit": 12
     },
     {
       "agencyPoints": 0,
@@ -272,7 +272,7 @@
       "rank": 4,
       "speedCameraApproaches": 95,
       "warningRecords": 95,
-      "withSuppressionLimit": 65
+      "withSuppressionLimit": 66
     },
     {
       "agencyPoints": 0,
@@ -454,10 +454,10 @@
       "rank": 6,
       "speedCameraApproaches": 28,
       "warningRecords": 31,
-      "withSuppressionLimit": 16
+      "withSuppressionLimit": 15
     },
     {
-      "agencyPoints": 192,
+      "agencyPoints": 193,
       "counties": [
         {
           "fips": "51013",
@@ -557,9 +557,9 @@
       "population2025": 6465724,
       "possibleAreas": 0,
       "rank": 7,
-      "speedCameraApproaches": 422,
-      "warningRecords": 519,
-      "withSuppressionLimit": 321
+      "speedCameraApproaches": 424,
+      "warningRecords": 521,
+      "withSuppressionLimit": 265
     },
     {
       "agencyPoints": 0,
@@ -584,7 +584,7 @@
       "rank": 8,
       "speedCameraApproaches": 12,
       "warningRecords": 24,
-      "withSuppressionLimit": 3
+      "withSuppressionLimit": 0
     },
     {
       "agencyPoints": 27,
@@ -639,9 +639,9 @@
       "population2025": 6329118,
       "possibleAreas": 0,
       "rank": 9,
-      "speedCameraApproaches": 32,
-      "warningRecords": 37,
-      "withSuppressionLimit": 29
+      "speedCameraApproaches": 33,
+      "warningRecords": 38,
+      "withSuppressionLimit": 30
     },
     {
       "agencyPoints": 16,
@@ -660,9 +660,9 @@
       "population2025": 5228938,
       "possibleAreas": 0,
       "rank": 10,
-      "speedCameraApproaches": 43,
-      "warningRecords": 43,
-      "withSuppressionLimit": 25
+      "speedCameraApproaches": 44,
+      "warningRecords": 44,
+      "withSuppressionLimit": 20
     },
     {
       "agencyPoints": 0,
@@ -817,9 +817,9 @@
       "population2025": 4161883,
       "possibleAreas": 0,
       "rank": 15,
-      "speedCameraApproaches": 148,
-      "warningRecords": 200,
-      "withSuppressionLimit": 112
+      "speedCameraApproaches": 155,
+      "warningRecords": 207,
+      "withSuppressionLimit": 109
     },
     {
       "agencyPoints": 0,
@@ -890,8 +890,8 @@
       "population2025": 3790295,
       "possibleAreas": 0,
       "rank": 16,
-      "speedCameraApproaches": 15,
-      "warningRecords": 16,
+      "speedCameraApproaches": 18,
+      "warningRecords": 19,
       "withSuppressionLimit": 1
     },
     {
@@ -938,7 +938,7 @@
       "rank": 18,
       "speedCameraApproaches": 7,
       "warningRecords": 15,
-      "withSuppressionLimit": 0
+      "withSuppressionLimit": 7
     },
     {
       "agencyPoints": 0,

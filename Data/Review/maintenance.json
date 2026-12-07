@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T15:18:29Z",
+  "generatedAt": "2026-12-07T20:23:41Z",
   "items": [
     {
       "reason": "860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
       "source": "road-acquisition"
     },
     {
-      "reason": "4 road zones need source rechecks; validated geometry remains active",
+      "reason": "701 road zones need source rechecks; validated geometry remains active",
       "source": "road-zones"
     },
     {

@@ -1,29 +1,29 @@
 {
   "counts": {
-    "possibleSpeed": 203,
-    "redLight": 747,
-    "speed": 1696,
+    "possibleSpeed": 204,
+    "redLight": 788,
+    "speed": 1728,
     "speedAndRedLight": 202
   },
   "fetches": [
     {
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checkedAt": "2026-12-07T14:59:14Z",
       "source": "speed",
-      "status": "retained"
+      "status": "downloaded"
+    },
+    {
+      "checkedAt": "2026-12-07T14:59:31Z",
+      "source": "enforcement",
+      "status": "downloaded"
     },
     {
       "error": "HTTP Error 504: Gateway Timeout",
-      "source": "enforcement",
-      "status": "retained"
-    },
-    {
-      "checkedAt": "2026-11-30T15:09:40Z",
       "source": "aliases",
-      "status": "downloaded"
+      "status": "retained"
     }
   ],
-  "generatedAt": "2026-11-30T19:50:12Z",
-  "records": 2848,
+  "generatedAt": "2026-12-07T20:22:08Z",
+  "records": 2922,
   "review": [
     {
       "id": "osm-relation-545916",
@@ -943,21 +943,6 @@
       "reason": "Nearby accepted record; identity/approach review required"
     },
     {
-      "id": "agency-dc-ate-0126",
-      "label": "200 BLK RHODE ISLAND AVE NW W/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439697",
-          "meters": 56.6
-        },
-        {
-          "id": "osm-node-12580439698",
-          "meters": 50.5
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
       "id": "agency-dc-ate-0142",
       "label": "2200 BLK K ST NW W/B",
       "nearby": [
@@ -1562,36 +1547,6 @@
         {
           "id": "osm-node-12578283042",
           "meters": 95.2
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
-      "id": "agency-dc-ate-0541",
-      "label": "4500 BLK SOUTH CAPITOL ST SE N/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439689",
-          "meters": 10.0
-        },
-        {
-          "id": "osm-node-12580439690",
-          "meters": 124.5
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
-      "id": "agency-dc-ate-0542",
-      "label": "4600 BLK SOUTH CAPITOL ST SW S/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439689",
-          "meters": 121.9
-        },
-        {
-          "id": "osm-node-12580439690",
-          "meters": 7.9
         }
       ],
       "reason": "Nearby accepted record; identity/approach review required"
@@ -2794,17 +2749,27 @@
     },
     {
       "consecutiveAbsences": 0,
+      "id": "agency-dc-ate-0222",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "agency-dc-ate-0516",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
       "id": "agency-dc-ate-0522",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
       "consecutiveAbsences": 0,
-      "id": "agency-dc-ate-0531",
+      "id": "agency-dc-ate-0558",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
       "consecutiveAbsences": 0,
-      "id": "agency-dc-ate-0558",
+      "id": "agency-dc-ate-0559",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
@@ -2825,6 +2790,11 @@
     {
       "consecutiveAbsences": 0,
       "id": "agency-dc-ate-0590",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "agency-dc-ate-0809",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
@@ -2949,6 +2919,16 @@
     },
     {
       "consecutiveAbsences": 0,
+      "id": "osm-node-14183786155",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "osm-node-14183786157",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
       "id": "osm-node-1701842429",
       "reason": "Missing from complete fetch; retained pending review"
     },
@@ -2965,6 +2945,11 @@
     {
       "consecutiveAbsences": 1,
       "id": "osm-node-2876763209",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "osm-node-2876763301",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
@@ -4603,6 +4588,11 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "agency-dc-ate-0900",
+      "near": "agency-dc-ate-0248",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "agency-hillsborough-intersections-waters-avenue-anderson-road-wb",
       "near": "agency-hillsborough-intersections-waters-avenue-anderson-road-eb",
       "reason": "Nearby records; no automatic proximity merge"
@@ -6078,6 +6068,61 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "osm-node-13683558558",
+      "near": "osm-node-13683558557",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558559",
+      "near": "osm-node-13683558558",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558560",
+      "near": "osm-node-13683558557",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558560",
+      "near": "osm-node-13683558559",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558563",
+      "near": "osm-node-13683558562",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558564",
+      "near": "osm-node-13683558563",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558565",
+      "near": "osm-node-13683558562",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558565",
+      "near": "osm-node-13683558564",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558568",
+      "near": "osm-node-13683558566",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558568",
+      "near": "osm-node-13683558567",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-13683558570",
+      "near": "osm-node-13683558569",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "osm-node-13723895812",
       "near": "osm-node-13095149967",
       "reason": "Nearby records; no automatic proximity merge"
@@ -6578,6 +6623,86 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "osm-node-14301385690",
+      "near": "osm-node-14301385687",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301385693",
+      "near": "osm-node-14301385687",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301385693",
+      "near": "osm-node-14301385690",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301385696",
+      "near": "osm-node-14301385687",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301385696",
+      "near": "osm-node-14301385693",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301428789",
+      "near": "osm-node-14301428786",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301428792",
+      "near": "osm-node-14301428789",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301428795",
+      "near": "osm-node-14301428786",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301428795",
+      "near": "osm-node-14301428792",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301431455",
+      "near": "osm-node-14301431453",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14301443381",
+      "near": "osm-node-14301443378",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14305098142",
+      "near": "osm-node-14305098140",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14305098144",
+      "near": "osm-node-14305098142",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14305098146",
+      "near": "osm-node-14305098140",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14305098146",
+      "near": "osm-node-14305098144",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14305135120",
+      "near": "osm-node-14305135118",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "osm-node-14305140999",
       "near": "osm-node-14305140998",
       "reason": "Nearby records; no automatic proximity merge"
@@ -6748,8 +6873,83 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "osm-node-14400725565",
+      "near": "osm-node-14400725564",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14400752095",
+      "near": "osm-node-14400752094",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14400752097",
+      "near": "osm-node-14400752096",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14401872954",
+      "near": "osm-node-14401872953",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14401872960",
+      "near": "osm-node-14401872959",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "osm-node-14410490033",
       "near": "osm-node-14410490032",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14419310441",
+      "near": "osm-node-14324159494",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14419310441",
+      "near": "osm-node-14324159495",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474458",
+      "near": "osm-node-14437474457",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474459",
+      "near": "osm-node-14437474457",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474459",
+      "near": "osm-node-14437474458",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474460",
+      "near": "osm-node-14437474457",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474460",
+      "near": "osm-node-14437474458",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14437474460",
+      "near": "osm-node-14437474459",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14459449800",
+      "near": "osm-node-14459449799",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14459980754",
+      "near": "osm-node-14180521509",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
@@ -7060,6 +7260,11 @@
     {
       "id": "osm-node-254849104",
       "near": "osm-node-12841028468",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-261118663",
+      "near": "osm-node-14395211355",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
@@ -7769,7 +7974,17 @@
     },
     {
       "id": "osm-node-5590539721",
+      "near": "osm-node-14395211355",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-5590539721",
       "near": "osm-node-261118663",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-5590539722",
+      "near": "osm-node-14395211355",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
@@ -8290,6 +8505,26 @@
     {
       "id": "osm-node-8110710263",
       "near": "osm-node-12301115764",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-8243874432",
+      "near": "osm-node-14437474457",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-8243874432",
+      "near": "osm-node-14437474458",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-8243874432",
+      "near": "osm-node-14437474459",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-8243874432",
+      "near": "osm-node-14437474460",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {

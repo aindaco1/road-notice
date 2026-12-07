@@ -3,13 +3,16 @@
     "agency-chicago-red-2359-n-clark-st-315": 2,
     "agency-chicago-red-5356-s-archer-ave-270": 2,
     "agency-dc-ate-0083": 0,
+    "agency-dc-ate-0222": 0,
+    "agency-dc-ate-0516": 0,
     "agency-dc-ate-0522": 0,
-    "agency-dc-ate-0531": 0,
     "agency-dc-ate-0558": 0,
+    "agency-dc-ate-0559": 0,
     "agency-dc-ate-0580": 0,
     "agency-dc-ate-0581": 0,
     "agency-dc-ate-0585": 0,
     "agency-dc-ate-0590": 0,
+    "agency-dc-ate-0809": 0,
     "agency-phoenix-points-27th-avenue-colter-street-to-missouri-avenue": 0,
     "agency-phoenix-points-e-b-thunderbird-rd-35th-ave-to-i-17": 0,
     "agency-phoenix-points-n-b-32nd-st-greenway-pkwy-to-bell-rd": 0,
@@ -34,10 +37,13 @@
     "osm-node-14025273181": 0,
     "osm-node-14025273182": 0,
     "osm-node-14157697255": 0,
+    "osm-node-14183786155": 0,
+    "osm-node-14183786157": 0,
     "osm-node-1701842429": 0,
     "osm-node-1701842430": 0,
     "osm-node-191002016": 0,
     "osm-node-2876763209": 1,
+    "osm-node-2876763301": 0,
     "osm-node-38765335": 0,
     "osm-node-4134798728": 1,
     "osm-node-439422827": 0,
@@ -50,5 +56,5 @@
     "osm-node-8918090831": 2,
     "osm-node-9332882501": 2
   },
-  "sourceVersion": "2026-11-16T12:35:21Z-2026-10-12T10:32:46Z-2026-11-30T15:08:04Z"
+  "sourceVersion": "2026-12-07T14:56:35Z-2026-12-07T14:57:39Z-2026-11-30T15:08:04Z"
 }

@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T15:09:40Z",
+  "checkedAt": "2026-12-07T14:59:58Z",
   "error": "Census changed the requested street/state; needs review",
   "query": {
     "city": "Philadelphia",

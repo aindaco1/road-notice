@@ -22,6 +22,7 @@
     "osm-roads-1c396d9f0c2f",
     "osm-roads-1c44d25700f4",
     "osm-roads-1c4bd9b63904",
+    "osm-roads-1e9c7fe1f7ba",
     "osm-roads-2051fa1c48a1",
     "osm-roads-206434df4f9a",
     "osm-roads-21e897e94d9e",
@@ -40,12 +41,16 @@
     "osm-roads-2bcf4c78b3a2",
     "osm-roads-2c70d6aa5758",
     "osm-roads-2e7e109f462f",
+    "osm-roads-2fadff973307",
     "osm-roads-314dbc1a3c97",
     "osm-roads-322f6ab07d5a",
     "osm-roads-325d25e140c8",
     "osm-roads-331c951d3c1d",
+    "osm-roads-33e73aa6e025",
+    "osm-roads-357b7b597610",
     "osm-roads-35aac3fec583",
     "osm-roads-368901366f23",
+    "osm-roads-378ef12d70a9",
     "osm-roads-3794ccdb4116",
     "osm-roads-3c2e30bf5743",
     "osm-roads-3c9fb12fad05",
@@ -161,402 +166,441 @@
     "osm-roads-ffcedda93f69",
     "osm-roads-ffed040d4c2a"
   ],
-  "checkedAt": "2026-11-30T15:10:50Z",
+  "checkedAt": "2026-12-07T15:00:14Z",
   "checks": [
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:10:51Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:15Z",
       "id": "abq-camera-limits",
       "records": 21,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:10:52Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:15Z",
       "id": "seattle-school-policy",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 403: Forbidden",
       "id": "chicago-school-park-policy",
       "lastGoodAt": "2026-09-15T05:50:03Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:10:53Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:16Z",
       "id": "philadelphia-report-limits",
       "records": 15,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "error": "HTTP Error 503: Service Unavailable",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:17Z",
       "id": "philadelphia-route13-limits",
-      "lastGoodAt": "2026-11-23T14:20:33Z",
-      "status": "retained"
+      "records": 0,
+      "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:10:55Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:18Z",
       "id": "tacoma-school-policy",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:04Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:25Z",
       "id": "nmdot-roads",
       "records": 995,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:13Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:32Z",
       "id": "nmdot-names",
       "records": 1003,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:15Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:35Z",
       "id": "seattle-roads--2449-951",
       "records": 358,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:19Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:40Z",
       "id": "seattle-roads--2448-950",
       "records": 1633,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:24Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:46Z",
       "id": "seattle-roads--2448-951",
       "records": 1495,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:33Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:00:57Z",
       "id": "seattle-roads--2448-953",
       "records": 3304,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:36Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:00Z",
       "id": "seattle-roads--2448-954",
       "records": 929,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:43Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:09Z",
       "id": "seattle-roads--2447-951",
       "records": 2392,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:11:53Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:20Z",
       "id": "seattle-roads--2447-952",
       "records": 3553,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:02Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:31Z",
       "id": "seattle-roads--2447-953",
       "records": 3287,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:06Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:37Z",
       "id": "seattle-roads--2447-954",
       "records": 1502,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:07Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:37Z",
       "id": "seattle-roads--2446-949",
       "records": 74,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:12Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:43Z",
       "id": "seattle-roads--2446-950",
       "records": 1709,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:18Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:51Z",
       "id": "seattle-roads--2446-951",
       "records": 1855,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:23Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:01:57Z",
       "id": "seattle-roads--2446-953",
       "records": 1597,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:25Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:02:01Z",
       "id": "seattle-roads--2446-954",
       "records": 682,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:12:26Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:02:01Z",
       "id": "seattle-roads--2445-954",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "error": "HTTP Error 500: Server Error",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1485-810",
       "lastGoodAt": "2026-11-23T14:22:28Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:15:35Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1484-810",
-      "records": 1963,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:15:35Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:16:57Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:02:53Z",
       "id": "nyc-roads--1484-811",
       "records": 2044,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1484-812",
       "lastGoodAt": "2026-11-23T14:22:48Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "error": "HTTP Error 503: Service Unavailable",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:03:10Z",
       "id": "nyc-roads--1484-819",
-      "lastGoodAt": "2026-11-23T14:22:51Z",
-      "status": "retained"
+      "records": 0,
+      "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1483-811",
       "lastGoodAt": "2026-11-23T14:23:06Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "error": "HTTP Error 503: Service Unavailable",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 500: Server Error",
       "id": "nyc-roads--1483-812",
       "lastGoodAt": "2026-11-23T14:23:29Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1482-811",
       "lastGoodAt": "2026-11-23T14:23:40Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:17:57Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:04:39Z",
       "id": "nyc-roads--1481-814",
       "records": 2418,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:18:37Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1480-811",
-      "records": 2323,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:18:37Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1480-813",
       "lastGoodAt": "2026-11-23T14:24:32Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1480-814",
       "lastGoodAt": "2026-11-23T14:24:54Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:21:30Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1479-812",
-      "records": 3716,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:21:30Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:22:45Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1479-814",
-      "records": 4877,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:22:45Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:24:29Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1479-815",
-      "records": 4267,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:24:29Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:25:12Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1479-817",
-      "records": 2789,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:25:12Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:25:30Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1479-819",
-      "records": 0,
-      "status": "downloaded"
+      "lastGoodAt": "2026-11-30T15:25:30Z",
+      "status": "retained"
     },
     {
-      "attemptedAt": "2026-11-30T15:10:50Z",
-      "checkedAt": "2026-11-30T15:27:02Z",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
       "id": "nyc-roads--1478-813",
-      "records": 4067,
+      "lastGoodAt": "2026-11-30T15:27:02Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1478-814",
+      "lastGoodAt": "2026-11-23T14:27:01Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1478-817",
+      "lastGoodAt": "2026-11-23T14:27:29Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1477-813",
+      "lastGoodAt": "2026-11-23T14:27:58Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1477-814",
+      "lastGoodAt": "2026-11-23T14:28:34Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1477-816",
+      "lastGoodAt": "2026-11-23T14:28:46Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1476-813",
+      "lastGoodAt": "2026-11-23T14:29:11Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1476-814",
+      "lastGoodAt": "2026-11-23T14:29:27Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 503: Service Unavailable",
+      "id": "nyc-roads--1475-814",
+      "lastGoodAt": "2026-11-23T14:29:38Z",
+      "status": "retained"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
+      "id": "osm-roads-027be74c438a",
+      "lastGoodAt": null,
+      "status": "unavailable"
+    },
+    {
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:09:00Z",
+      "id": "osm-roads-1e9c7fe1f7ba",
+      "records": 104,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1478-814",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1478-817",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1477-813",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1477-814",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1477-816",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1476-813",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1476-814",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
-      "id": "nyc-roads--1475-814",
-      "status": "deferred"
-    },
-    {
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-1e9c7fe1f7ba",
-      "status": "deferred"
-    },
-    {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-2ec1f87327c8",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:09:00Z",
       "id": "osm-roads-2fadff973307",
-      "status": "deferred"
+      "records": 1288,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-30d3b71f0ad9",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-310104135cc7",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-328e98553b23",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-339cc11ecd52",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-33c871c1c50d",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:12:01Z",
       "id": "osm-roads-33e73aa6e025",
-      "status": "deferred"
+      "records": 1149,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:12:01Z",
       "id": "osm-roads-357b7b597610",
-      "status": "deferred"
+      "records": 157,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-07T15:00:14Z",
+      "checkedAt": "2026-12-07T15:13:02Z",
       "id": "osm-roads-378ef12d70a9",
-      "status": "deferred"
+      "records": 5637,
+      "status": "downloaded"
     },
     {
+      "attemptedAt": "2026-12-07T15:00:14Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-388cedb81866",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
       "error": "Run acquisition time budget reached",
@@ -801,6 +845,11 @@
     {
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-682268bbf836",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-68b61b990769",
       "status": "deferred"
     },
     {
@@ -1260,6 +1309,11 @@
     },
     {
       "error": "Run acquisition time budget reached",
+      "id": "osm-roads-c21afd7139f8",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
       "id": "osm-roads-c24b21f53dff",
       "status": "deferred"
     },
@@ -1390,6 +1444,11 @@
     },
     {
       "error": "Run acquisition time budget reached",
+      "id": "osm-roads-da8c5b0a7f39",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
       "id": "osm-roads-db2a118b5b36",
       "status": "deferred"
     },
@@ -1511,11 +1570,6 @@
     {
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-f3fe5b6c852a",
-      "status": "deferred"
-    },
-    {
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-f4ae953ac25d",
       "status": "deferred"
     },
     {
@@ -2060,12 +2114,6 @@
       "status": "deferred"
     },
     {
-      "attemptedAt": "2026-11-04T04:54:48Z",
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-d4721e988d72",
-      "status": "deferred"
-    },
-    {
       "attemptedAt": "2026-11-04T04:55:50Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-ca51be3ea3f2",
@@ -2177,12 +2225,6 @@
       "attemptedAt": "2026-11-04T05:27:05Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-af58b4af499b",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-04T05:28:09Z",
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-ae75b99e0234",
       "status": "deferred"
     },
     {
@@ -2386,12 +2428,6 @@
     {
       "attemptedAt": "2026-11-23T14:20:30Z",
       "error": "Run acquisition time budget reached",
-      "id": "osm-roads-26995a028745",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-23T14:20:30Z",
-      "error": "Run acquisition time budget reached",
       "id": "osm-roads-2732090bbe3b",
       "status": "deferred"
     },
@@ -2415,9 +2451,9 @@
     }
   ],
   "directionalCoverage": {
-    "availableBatches": 100,
+    "availableBatches": 98,
     "candidates": 1074,
-    "complete": 869,
+    "complete": 860,
     "records": [
       {
         "complete": true,
@@ -10533,11 +10569,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-13989408740",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-da8c5b0a7f39"
+        ],
         "shards": [
-          "osm-roads-ae75b99e0234"
+          "osm-roads-da8c5b0a7f39"
         ]
       },
       {
@@ -10781,67 +10819,83 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1809965211",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1809965212",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1809965213",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1809965216",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1810331008",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1810331011",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1810331013",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-1810331016",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-027be74c438a"
+        ],
         "shards": [
-          "osm-roads-d4721e988d72"
+          "osm-roads-027be74c438a"
         ]
       },
       {
@@ -11706,7 +11760,7 @@
     "osm-roads-a61a8345e672",
     "osm-roads-faec0e334946",
     "osm-roads-212c51d39fdc",
-    "osm-roads-ae75b99e0234",
+    "osm-roads-da8c5b0a7f39",
     "osm-roads-6f818a740515",
     "osm-roads-832138688848",
     "osm-roads-a954c7bdb405",
@@ -11719,7 +11773,7 @@
     "osm-roads-206d024e4b15",
     "osm-roads-fae8070ab2d3",
     "osm-roads-9b54a8b6dc73",
-    "osm-roads-f4ae953ac25d",
+    "osm-roads-68b61b990769",
     "osm-roads-6c11457c1ff5",
     "osm-roads-66d4d28c1ac5",
     "osm-roads-35aac3fec583",
@@ -11777,8 +11831,8 @@
     "osm-roads-d8efc9d8fc8d",
     "osm-roads-5325e684f01e",
     "osm-roads-57947f583800",
-    "osm-roads-d4721e988d72",
-    "osm-roads-26995a028745",
+    "osm-roads-027be74c438a",
+    "osm-roads-c21afd7139f8",
     "osm-roads-83f985a5f81a",
     "osm-roads-b9815763669c",
     "osm-roads-525391e7d9d5",

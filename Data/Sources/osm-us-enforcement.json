@@ -498,7 +498,7 @@
     {
       "id": 261118663,
       "lat": 42.0463278,
-      "lon": -88.179016,
+      "lon": -88.1789731,
       "tags": {
         "enforcement": "traffic_signals",
         "highway": "traffic_signals"
@@ -2601,6 +2601,135 @@
         "man_made": "surveillance",
         "surveillance": "traffic_signals",
         "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14204400101,
+      "lat": 41.3548869,
+      "lon": -72.0767455,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "0",
+        "enforcement": "maxspeed",
+        "man_made": "surveillance"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14285455470,
+      "lat": 39.7350261,
+      "lon": -84.1406238,
+      "tags": {
+        "camera:type": "fixed",
+        "direction": "210;338",
+        "enforcement": "maxspeed",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "20 mph @ (Mo-Fr 07:30-15:15; SH off)",
+        "note": "Enforced only while school zone beacons are flashing; posted hours not stated"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14395211355,
+      "lat": 42.0463274,
+      "lon": -88.1790939,
+      "tags": {
+        "enforcement": "traffic_signals",
+        "highway": "traffic_signals"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490035,
+      "lat": 41.5876427,
+      "lon": -90.3695598,
+      "tags": {
+        "camera:direction": "350",
+        "description": "Speed Enforcement Camera\nSensys Gatso\nInterstate 80\nWestbound Traffic\nSpeed Limit: 65 MPH (45 MPH minimum)",
+        "direction": "350",
+        "enforcement": "maxspeed",
+        "highway": "speed_camera",
+        "maxspeed": "65 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490036,
+      "lat": 41.587643,
+      "lon": -90.3695546,
+      "tags": {
+        "camera:direction": "170",
+        "description": "Speed Enforcement Camera\nSensys Gatso\nInterstate 80\nEastbound Traffic\nSpeed Limit: 65 MPH (45 MPH minimum)",
+        "direction": "170",
+        "enforcement": "maxspeed",
+        "highway": "speed_camera",
+        "maxspeed": "65 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14437474457,
+      "lat": 40.5863814,
+      "lon": -122.3919207,
+      "tags": {
+        "camera:direction": "90",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "enforcement": "traffic_signals",
+        "man_made": "surveillance",
+        "surveillance": "traffic",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14437474458,
+      "lat": 40.5861733,
+      "lon": -122.3917835,
+      "tags": {
+        "camera:direction": "0",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "enforcement": "traffic_signals",
+        "man_made": "surveillance",
+        "surveillance": "traffic",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14437474459,
+      "lat": 40.5865327,
+      "lon": -122.3912922,
+      "tags": {
+        "camera:direction": "225",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "enforcement": "traffic_signals",
+        "man_made": "surveillance",
+        "surveillance": "traffic",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14437474460,
+      "lat": 40.5866093,
+      "lon": -122.3919499,
+      "tags": {
+        "camera:direction": "135",
+        "camera:mount": "pole",
+        "camera:type": "fixed",
+        "enforcement": "traffic_signals",
+        "man_made": "surveillance",
+        "surveillance": "traffic",
+        "surveillance:type": "camera",
         "surveillance:zone": "traffic"
       },
       "type": "node"
@@ -13979,6 +14108,1635 @@
       "type": "relation"
     },
     {
+      "id": 21726162,
+      "members": [
+        {
+          "ref": 14301194512,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301194513,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 2708089070,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726163,
+      "members": [
+        {
+          "ref": 12785983137,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301194514,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 2708089128,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726206,
+      "members": [
+        {
+          "ref": 13683558560,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301245803,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301245804,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726208,
+      "members": [
+        {
+          "ref": 13683558559,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301245805,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301245806,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726209,
+      "members": [
+        {
+          "ref": 13683558558,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301245807,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301245808,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726210,
+      "members": [
+        {
+          "ref": 13683558557,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301245809,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301245810,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726460,
+      "members": [
+        {
+          "ref": 14301385687,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301385688,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301385689,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726461,
+      "members": [
+        {
+          "ref": 14301385690,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301385691,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301385692,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726462,
+      "members": [
+        {
+          "ref": 14301385693,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301385694,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301385695,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726463,
+      "members": [
+        {
+          "ref": 14301385696,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301385697,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301385698,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726497,
+      "members": [
+        {
+          "ref": 14301431450,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301431451,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301431452,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726498,
+      "members": [
+        {
+          "ref": 14301431453,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 5434302924,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301431454,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726499,
+      "members": [
+        {
+          "ref": 14301431455,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301431456,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301431457,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726510,
+      "members": [
+        {
+          "ref": 14301428786,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301428787,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301428788,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726511,
+      "members": [
+        {
+          "ref": 14301428789,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301428790,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301428791,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726512,
+      "members": [
+        {
+          "ref": 14301428792,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301428793,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301428794,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726513,
+      "members": [
+        {
+          "ref": 14301428795,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301428796,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301428797,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726545,
+      "members": [
+        {
+          "ref": 14301443375,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301443376,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301443377,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726546,
+      "members": [
+        {
+          "ref": 14301443378,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301443379,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301443380,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726547,
+      "members": [
+        {
+          "ref": 14301443381,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301443382,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301443383,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21726548,
+      "members": [
+        {
+          "ref": 14301443384,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14301443385,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14301443386,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21742989,
+      "members": [
+        {
+          "ref": 13683558570,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305073500,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305090101,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21742990,
+      "members": [
+        {
+          "ref": 13683558569,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305090102,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305090103,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743003,
+      "members": [
+        {
+          "ref": 14305098140,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 5515541284,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305098141,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743004,
+      "members": [
+        {
+          "ref": 14305098142,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 49617187,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305098143,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743005,
+      "members": [
+        {
+          "ref": 14305098144,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 2145865281,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305098145,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743006,
+      "members": [
+        {
+          "ref": 14305098146,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 5515541283,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305098147,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743018,
+      "members": [
+        {
+          "ref": 13683558566,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 11228961499,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305074334,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743019,
+      "members": [
+        {
+          "ref": 13683558568,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 9002498095,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305074335,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743020,
+      "members": [
+        {
+          "ref": 13683558567,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 8637010542,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305074336,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743048,
+      "members": [
+        {
+          "ref": 13683558564,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 7038515062,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305120323,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743049,
+      "members": [
+        {
+          "ref": 13683558565,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 7038515066,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305120324,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743050,
+      "members": [
+        {
+          "ref": 13683558562,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 7038515065,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305120325,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743051,
+      "members": [
+        {
+          "ref": 13683558563,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 2708076423,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305120326,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743063,
+      "members": [
+        {
+          "ref": 14305135118,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 3089830495,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305135119,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743064,
+      "members": [
+        {
+          "ref": 14305135120,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 3089830494,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305135121,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743065,
+      "members": [
+        {
+          "ref": 14305135122,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 3089806310,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305135123,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743085,
+      "members": [
+        {
+          "ref": 14305140998,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305141000,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305144201,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743086,
+      "members": [
+        {
+          "ref": 14305140999,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305144202,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305144203,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743112,
+      "members": [
+        {
+          "ref": 14305115896,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305115897,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305115898,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "25 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743113,
+      "members": [
+        {
+          "ref": 14305115899,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305115900,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305151201,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "25 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743123,
+      "members": [
+        {
+          "ref": 13673213797,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305148796,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305148797,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "40 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743124,
+      "members": [
+        {
+          "ref": 13673213796,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305148798,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305148799,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "40 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743144,
+      "members": [
+        {
+          "ref": 12409994871,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305152162,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14305152163,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21743145,
+      "members": [
+        {
+          "ref": 12409994870,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14305152164,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 5355601795,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21748570,
+      "members": [
+        {
+          "ref": 14307277421,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307277422,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307277423,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21748573,
+      "members": [
+        {
+          "ref": 14307277420,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307296553,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307296554,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21748597,
+      "members": [
+        {
+          "ref": 14307310401,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307310402,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307310403,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21748611,
+      "members": [
+        {
+          "ref": 14307328213,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307328214,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307328215,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21748612,
+      "members": [
+        {
+          "ref": 14307328216,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307328217,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307328218,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751853,
+      "members": [
+        {
+          "ref": 14307770258,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307770259,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307770260,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751854,
+      "members": [
+        {
+          "ref": 14307770257,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307770261,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307770262,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751858,
+      "members": [
+        {
+          "ref": 14307747790,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307747791,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307747792,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751859,
+      "members": [
+        {
+          "ref": 14307747789,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307747793,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307747794,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751870,
+      "members": [
+        {
+          "ref": 14307783559,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307783560,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307783561,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751871,
+      "members": [
+        {
+          "ref": 14307783562,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307783563,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307783564,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751878,
+      "members": [
+        {
+          "ref": 14307774795,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307774796,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307774797,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751879,
+      "members": [
+        {
+          "ref": 14307774798,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307774799,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307774800,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751880,
+      "members": [
+        {
+          "ref": 14307809201,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307809202,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307809203,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751881,
+      "members": [
+        {
+          "ref": 14307809204,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307809205,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307809206,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "30 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751887,
+      "members": [
+        {
+          "ref": 14307810824,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307810825,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307810826,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21751888,
+      "members": [
+        {
+          "ref": 14307810827,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14307810828,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14307810829,
+          "role": "to",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "maxspeed",
+        "maxspeed": "35 mph",
+        "maxspeed:conditional": "25 mph @ flashing",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
+      "id": 21998657,
+      "members": [
+        {
+          "ref": 1694355574,
+          "role": "device",
+          "type": "node"
+        },
+        {
+          "ref": 14372322876,
+          "role": "from",
+          "type": "node"
+        },
+        {
+          "ref": 14372322877,
+          "role": "from",
+          "type": "node"
+        }
+      ],
+      "tags": {
+        "enforcement": "traffic_signals",
+        "type": "enforcement"
+      },
+      "type": "relation"
+    },
+    {
       "id": 338171713,
       "lat": 37.4524701,
       "lon": -122.1806177,
@@ -14400,14 +16158,14 @@
     },
     {
       "id": 10740734829,
-      "lat": 37.7716695,
-      "lon": -122.4113907,
+      "lat": 37.7716584,
+      "lon": -122.4113782,
       "type": "node"
     },
     {
       "id": 12648695239,
-      "lat": 37.7715192,
-      "lon": -122.4112026,
+      "lat": 37.7715105,
+      "lon": -122.4111912,
       "type": "node"
     },
     {
@@ -14442,8 +16200,8 @@
     },
     {
       "id": 2071244852,
-      "lat": 37.8009388,
-      "lon": -122.3993427,
+      "lat": 37.8009383,
+      "lon": -122.3993422,
       "type": "node"
     },
     {
@@ -14606,6 +16364,24 @@
       "id": 13822333829,
       "lat": 39.7497483,
       "lon": -121.8439588,
+      "type": "node"
+    },
+    {
+      "id": 1694355574,
+      "lat": 42.3289986,
+      "lon": -122.8745609,
+      "type": "node"
+    },
+    {
+      "id": 14372322876,
+      "lat": 42.3292417,
+      "lon": -122.87468,
+      "type": "node"
+    },
+    {
+      "id": 14372322877,
+      "lat": 42.3289047,
+      "lon": -122.8743815,
       "type": "node"
     },
     {
@@ -15050,6 +16826,12 @@
       "id": 11575257473,
       "lat": 33.0436251,
       "lon": -117.2594565,
+      "type": "node"
+    },
+    {
+      "id": 14350371336,
+      "lat": 33.0426038,
+      "lon": -117.2594405,
       "type": "node"
     },
     {
@@ -17275,7 +19057,7 @@
     {
       "id": 54599496,
       "lat": 34.1200179,
-      "lon": -117.2261911,
+      "lon": -117.2262084,
       "type": "node"
     },
     {
@@ -17287,7 +19069,7 @@
     {
       "id": 54746356,
       "lat": 34.1172003,
-      "lon": -117.2262012,
+      "lon": -117.2261999,
       "type": "node"
     },
     {
@@ -17299,7 +19081,7 @@
     {
       "id": 54856812,
       "lat": 34.1192876,
-      "lon": -117.226191,
+      "lon": -117.2262062,
       "type": "node"
     },
     {
@@ -17311,7 +19093,7 @@
     {
       "id": 54907102,
       "lat": 34.118483,
-      "lon": -117.2261961,
+      "lon": -117.2262038,
       "type": "node"
     },
     {
@@ -17365,7 +19147,7 @@
     {
       "id": 6792699726,
       "lat": 34.1182421,
-      "lon": -117.2261971,
+      "lon": -117.2262031,
       "type": "node"
     },
     {
@@ -17377,7 +19159,7 @@
     {
       "id": 7383810804,
       "lat": 34.1207372,
-      "lon": -117.2262112,
+      "lon": -117.2262106,
       "type": "node"
     },
     {
@@ -17831,6 +19613,12 @@
       "type": "node"
     },
     {
+      "id": 14459728240,
+      "lat": 34.1358123,
+      "lon": -117.2211328,
+      "type": "node"
+    },
+    {
       "id": 54879503,
       "lat": 34.1358066,
       "lon": -117.2175178,
@@ -18078,8 +19866,8 @@
     },
     {
       "id": 896812262,
-      "lat": 45.3700404,
-      "lon": -122.8432936,
+      "lat": 45.3700447,
+      "lon": -122.8432844,
       "type": "node"
     },
     {
@@ -18108,8 +19896,8 @@
     },
     {
       "id": 1292297310,
-      "lat": 45.3701023,
-      "lon": -122.843389,
+      "lat": 45.3701128,
+      "lon": -122.8433716,
       "type": "node"
     },
     {
@@ -18150,14 +19938,14 @@
     },
     {
       "id": 1495122818,
-      "lat": 45.3726847,
-      "lon": -122.7923222,
+      "lat": 45.372659,
+      "lon": -122.7923695,
       "type": "node"
     },
     {
       "id": 1495122834,
-      "lat": 45.3728078,
-      "lon": -122.7920981,
+      "lat": 45.372834,
+      "lon": -122.7920468,
       "type": "node"
     },
     {
@@ -18294,14 +20082,14 @@
     },
     {
       "id": 38784695,
-      "lat": 45.4865161,
-      "lon": -122.7958951,
+      "lat": 45.486676,
+      "lon": -122.7958898,
       "type": "node"
     },
     {
       "id": 1324228633,
-      "lat": 45.4865173,
-      "lon": -122.795757,
+      "lat": 45.4863495,
+      "lon": -122.7957741,
       "type": "node"
     },
     {
@@ -18391,7 +20179,7 @@
     {
       "id": 1323170752,
       "lat": 45.5014537,
-      "lon": -122.8058384,
+      "lon": -122.8058374,
       "type": "node"
     },
     {
@@ -18906,8 +20694,8 @@
     },
     {
       "id": 4272394577,
-      "lat": 47.5786882,
-      "lon": -122.2961914,
+      "lat": 47.5786884,
+      "lon": -122.2962092,
       "type": "node"
     },
     {
@@ -19140,8 +20928,8 @@
     },
     {
       "id": 11965979214,
-      "lat": 47.6613041,
-      "lon": -122.3183065,
+      "lat": 47.6613075,
+      "lon": -122.3183064,
       "type": "node"
     },
     {
@@ -21481,7 +23269,7 @@
     {
       "id": 261118663,
       "lat": 42.0463278,
-      "lon": -88.179016,
+      "lon": -88.1789731,
       "type": "node"
     },
     {
@@ -21846,14 +23634,14 @@
     },
     {
       "id": 99005814,
-      "lat": 25.7120547,
-      "lon": -80.280035,
+      "lat": 25.7120514,
+      "lon": -80.2800389,
       "type": "node"
     },
     {
       "id": 532113094,
-      "lat": 25.7119538,
-      "lon": -80.279931,
+      "lat": 25.7119523,
+      "lon": -80.2799326,
       "type": "node"
     },
     {
@@ -22031,6 +23819,1122 @@
       "type": "node"
     },
     {
+      "id": 14307277420,
+      "lat": 37.4802203,
+      "lon": -77.5095484,
+      "type": "node"
+    },
+    {
+      "id": 14307296553,
+      "lat": 37.4802927,
+      "lon": -77.5095834,
+      "type": "node"
+    },
+    {
+      "id": 14307277421,
+      "lat": 37.480743,
+      "lon": -77.5086582,
+      "type": "node"
+    },
+    {
+      "id": 14307277422,
+      "lat": 37.4806982,
+      "lon": -77.5086403,
+      "type": "node"
+    },
+    {
+      "id": 14307277423,
+      "lat": 37.4805815,
+      "lon": -77.5090541,
+      "type": "node"
+    },
+    {
+      "id": 14307296554,
+      "lat": 37.4804539,
+      "lon": -77.5090722,
+      "type": "node"
+    },
+    {
+      "id": 14305148799,
+      "lat": 37.5327636,
+      "lon": -77.5423761,
+      "type": "node"
+    },
+    {
+      "id": 3089806310,
+      "lat": 37.5052379,
+      "lon": -77.5044228,
+      "type": "node"
+    },
+    {
+      "id": 3089830494,
+      "lat": 37.5053442,
+      "lon": -77.5048142,
+      "type": "node"
+    },
+    {
+      "id": 3089830495,
+      "lat": 37.5049395,
+      "lon": -77.5049564,
+      "type": "node"
+    },
+    {
+      "id": 14305135118,
+      "lat": 37.5049579,
+      "lon": -77.50544,
+      "type": "node"
+    },
+    {
+      "id": 14305135119,
+      "lat": 37.5050222,
+      "lon": -77.5044866,
+      "type": "node"
+    },
+    {
+      "id": 14305135120,
+      "lat": 37.5056974,
+      "lon": -77.5049785,
+      "type": "node"
+    },
+    {
+      "id": 14305135121,
+      "lat": 37.5048969,
+      "lon": -77.5047375,
+      "type": "node"
+    },
+    {
+      "id": 14305135122,
+      "lat": 37.5052004,
+      "lon": -77.5039225,
+      "type": "node"
+    },
+    {
+      "id": 14305135123,
+      "lat": 37.5051509,
+      "lon": -77.5049535,
+      "type": "node"
+    },
+    {
+      "id": 5355601795,
+      "lat": 37.5206375,
+      "lon": -77.5131005,
+      "type": "node"
+    },
+    {
+      "id": 12409994870,
+      "lat": 37.5207783,
+      "lon": -77.5125527,
+      "type": "node"
+    },
+    {
+      "id": 12409994871,
+      "lat": 37.5196083,
+      "lon": -77.515386,
+      "type": "node"
+    },
+    {
+      "id": 14305152162,
+      "lat": 37.5196547,
+      "lon": -77.5154178,
+      "type": "node"
+    },
+    {
+      "id": 14305152163,
+      "lat": 37.5198262,
+      "lon": -77.5149953,
+      "type": "node"
+    },
+    {
+      "id": 14305152164,
+      "lat": 37.5207225,
+      "lon": -77.5125531,
+      "type": "node"
+    },
+    {
+      "id": 14307310401,
+      "lat": 37.5213886,
+      "lon": -77.4930938,
+      "type": "node"
+    },
+    {
+      "id": 14307310402,
+      "lat": 37.5213517,
+      "lon": -77.4930225,
+      "type": "node"
+    },
+    {
+      "id": 14307310403,
+      "lat": 37.5210933,
+      "lon": -77.4932799,
+      "type": "node"
+    },
+    {
+      "id": 13673213796,
+      "lat": 37.5328802,
+      "lon": -77.542029,
+      "type": "node"
+    },
+    {
+      "id": 13673213797,
+      "lat": 37.5327878,
+      "lon": -77.541956,
+      "type": "node"
+    },
+    {
+      "id": 14305148796,
+      "lat": 37.5328235,
+      "lon": -77.5419854,
+      "type": "node"
+    },
+    {
+      "id": 14305148797,
+      "lat": 37.5329945,
+      "lon": -77.5416413,
+      "type": "node"
+    },
+    {
+      "id": 14305148798,
+      "lat": 37.5329224,
+      "lon": -77.5420489,
+      "type": "node"
+    },
+    {
+      "id": 14307328213,
+      "lat": 37.4701609,
+      "lon": -77.4686277,
+      "type": "node"
+    },
+    {
+      "id": 14307328214,
+      "lat": 37.470181,
+      "lon": -77.4687122,
+      "type": "node"
+    },
+    {
+      "id": 14307328215,
+      "lat": 37.470449,
+      "lon": -77.468594,
+      "type": "node"
+    },
+    {
+      "id": 14307328216,
+      "lat": 37.4730937,
+      "lon": -77.4688265,
+      "type": "node"
+    },
+    {
+      "id": 14307328217,
+      "lat": 37.473097,
+      "lon": -77.4687207,
+      "type": "node"
+    },
+    {
+      "id": 14307328218,
+      "lat": 37.4727988,
+      "lon": -77.4687017,
+      "type": "node"
+    },
+    {
+      "id": 14301443375,
+      "lat": 37.4921242,
+      "lon": -77.4888683,
+      "type": "node"
+    },
+    {
+      "id": 14301443376,
+      "lat": 37.4924816,
+      "lon": -77.4884889,
+      "type": "node"
+    },
+    {
+      "id": 14301443377,
+      "lat": 37.4927533,
+      "lon": -77.4880704,
+      "type": "node"
+    },
+    {
+      "id": 14301443378,
+      "lat": 37.4930877,
+      "lon": -77.4889154,
+      "type": "node"
+    },
+    {
+      "id": 14301443379,
+      "lat": 37.4928655,
+      "lon": -77.4885679,
+      "type": "node"
+    },
+    {
+      "id": 14301443380,
+      "lat": 37.4925182,
+      "lon": -77.4882482,
+      "type": "node"
+    },
+    {
+      "id": 14301443381,
+      "lat": 37.493208,
+      "lon": -77.4878708,
+      "type": "node"
+    },
+    {
+      "id": 14301443382,
+      "lat": 37.4929206,
+      "lon": -77.4881393,
+      "type": "node"
+    },
+    {
+      "id": 14301443383,
+      "lat": 37.4926785,
+      "lon": -77.4885178,
+      "type": "node"
+    },
+    {
+      "id": 14301443384,
+      "lat": 37.4922952,
+      "lon": -77.4876684,
+      "type": "node"
+    },
+    {
+      "id": 14301443385,
+      "lat": 37.4925616,
+      "lon": -77.4880502,
+      "type": "node"
+    },
+    {
+      "id": 14301443386,
+      "lat": 37.4928942,
+      "lon": -77.4883673,
+      "type": "node"
+    },
+    {
+      "id": 14301428786,
+      "lat": 37.5017286,
+      "lon": -77.4739993,
+      "type": "node"
+    },
+    {
+      "id": 14301428787,
+      "lat": 37.5019746,
+      "lon": -77.4737544,
+      "type": "node"
+    },
+    {
+      "id": 14301428788,
+      "lat": 37.5021555,
+      "lon": -77.4734642,
+      "type": "node"
+    },
+    {
+      "id": 14301428789,
+      "lat": 37.5018419,
+      "lon": -77.4731767,
+      "type": "node"
+    },
+    {
+      "id": 14301428790,
+      "lat": 37.5020346,
+      "lon": -77.4734458,
+      "type": "node"
+    },
+    {
+      "id": 14301428791,
+      "lat": 37.5022558,
+      "lon": -77.4736699,
+      "type": "node"
+    },
+    {
+      "id": 14301428792,
+      "lat": 37.5025028,
+      "lon": -77.4732454,
+      "type": "node"
+    },
+    {
+      "id": 14301428793,
+      "lat": 37.502277,
+      "lon": -77.4735016,
+      "type": "node"
+    },
+    {
+      "id": 14301428794,
+      "lat": 37.5020886,
+      "lon": -77.4737941,
+      "type": "node"
+    },
+    {
+      "id": 14301428795,
+      "lat": 37.5024421,
+      "lon": -77.4741103,
+      "type": "node"
+    },
+    {
+      "id": 14301428796,
+      "lat": 37.5022225,
+      "lon": -77.4738197,
+      "type": "node"
+    },
+    {
+      "id": 14301428797,
+      "lat": 37.5020014,
+      "lon": -77.4735957,
+      "type": "node"
+    },
+    {
+      "id": 14307770257,
+      "lat": 37.5091914,
+      "lon": -77.4828882,
+      "type": "node"
+    },
+    {
+      "id": 14307770258,
+      "lat": 37.5094135,
+      "lon": -77.4812097,
+      "type": "node"
+    },
+    {
+      "id": 14307770259,
+      "lat": 37.5093426,
+      "lon": -77.481211,
+      "type": "node"
+    },
+    {
+      "id": 14307770260,
+      "lat": 37.5093248,
+      "lon": -77.4819072,
+      "type": "node"
+    },
+    {
+      "id": 14307770261,
+      "lat": 37.5092332,
+      "lon": -77.4828924,
+      "type": "node"
+    },
+    {
+      "id": 14307770262,
+      "lat": 37.509246,
+      "lon": -77.4822864,
+      "type": "node"
+    },
+    {
+      "id": 14307747789,
+      "lat": 37.5117546,
+      "lon": -77.4663666,
+      "type": "node"
+    },
+    {
+      "id": 14307747790,
+      "lat": 37.5117194,
+      "lon": -77.4660794,
+      "type": "node"
+    },
+    {
+      "id": 14307747791,
+      "lat": 37.5117574,
+      "lon": -77.4660935,
+      "type": "node"
+    },
+    {
+      "id": 14307747792,
+      "lat": 37.511825,
+      "lon": -77.4656958,
+      "type": "node"
+    },
+    {
+      "id": 14307747793,
+      "lat": 37.5117134,
+      "lon": -77.4663517,
+      "type": "node"
+    },
+    {
+      "id": 14307747794,
+      "lat": 37.5116486,
+      "lon": -77.4667312,
+      "type": "node"
+    },
+    {
+      "id": 14307783559,
+      "lat": 37.5160177,
+      "lon": -77.4692328,
+      "type": "node"
+    },
+    {
+      "id": 14307783560,
+      "lat": 37.5160518,
+      "lon": -77.4692558,
+      "type": "node"
+    },
+    {
+      "id": 14307783561,
+      "lat": 37.515959,
+      "lon": -77.469489,
+      "type": "node"
+    },
+    {
+      "id": 14307783562,
+      "lat": 37.5156995,
+      "lon": -77.4700363,
+      "type": "node"
+    },
+    {
+      "id": 14307783563,
+      "lat": 37.5156567,
+      "lon": -77.4700091,
+      "type": "node"
+    },
+    {
+      "id": 14307783564,
+      "lat": 37.5158086,
+      "lon": -77.469632,
+      "type": "node"
+    },
+    {
+      "id": 5434302924,
+      "lat": 37.5179208,
+      "lon": -77.4484869,
+      "type": "node"
+    },
+    {
+      "id": 14301431450,
+      "lat": 37.518481,
+      "lon": -77.448092,
+      "type": "node"
+    },
+    {
+      "id": 14301431451,
+      "lat": 37.5182438,
+      "lon": -77.4483445,
+      "type": "node"
+    },
+    {
+      "id": 14301431452,
+      "lat": 37.5179558,
+      "lon": -77.4487953,
+      "type": "node"
+    },
+    {
+      "id": 14301431453,
+      "lat": 37.5176007,
+      "lon": -77.4483628,
+      "type": "node"
+    },
+    {
+      "id": 14301431454,
+      "lat": 37.5182493,
+      "lon": -77.4485736,
+      "type": "node"
+    },
+    {
+      "id": 14301431455,
+      "lat": 37.5176041,
+      "lon": -77.4492152,
+      "type": "node"
+    },
+    {
+      "id": 14301431456,
+      "lat": 37.5178985,
+      "lon": -77.4488838,
+      "type": "node"
+    },
+    {
+      "id": 14301431457,
+      "lat": 37.5182161,
+      "lon": -77.4483876,
+      "type": "node"
+    },
+    {
+      "id": 14301385687,
+      "lat": 37.5198295,
+      "lon": -77.4380431,
+      "type": "node"
+    },
+    {
+      "id": 14301385688,
+      "lat": 37.5196001,
+      "lon": -77.437769,
+      "type": "node"
+    },
+    {
+      "id": 14301385689,
+      "lat": 37.519477,
+      "lon": -77.4376842,
+      "type": "node"
+    },
+    {
+      "id": 14301385691,
+      "lat": 37.5196656,
+      "lon": -77.4374525,
+      "type": "node"
+    },
+    {
+      "id": 14301385692,
+      "lat": 37.5194759,
+      "lon": -77.4377619,
+      "type": "node"
+    },
+    {
+      "id": 14301385693,
+      "lat": 37.5192118,
+      "lon": -77.4373654,
+      "type": "node"
+    },
+    {
+      "id": 14301385694,
+      "lat": 37.5194874,
+      "lon": -77.4375448,
+      "type": "node"
+    },
+    {
+      "id": 14301385695,
+      "lat": 37.5196278,
+      "lon": -77.4376245,
+      "type": "node"
+    },
+    {
+      "id": 14301385696,
+      "lat": 37.5191962,
+      "lon": -77.4381128,
+      "type": "node"
+    },
+    {
+      "id": 14301385697,
+      "lat": 37.5193842,
+      "lon": -77.4379161,
+      "type": "node"
+    },
+    {
+      "id": 14301385698,
+      "lat": 37.5196077,
+      "lon": -77.4375418,
+      "type": "node"
+    },
+    {
+      "id": 8637010542,
+      "lat": 37.5445963,
+      "lon": -77.4490779,
+      "type": "node"
+    },
+    {
+      "id": 9002498095,
+      "lat": 37.5444816,
+      "lon": -77.4492305,
+      "type": "node"
+    },
+    {
+      "id": 11228961499,
+      "lat": 37.5442275,
+      "lon": -77.4489338,
+      "type": "node"
+    },
+    {
+      "id": 13683558566,
+      "lat": 37.5438933,
+      "lon": -77.4490047,
+      "type": "node"
+    },
+    {
+      "id": 13683558567,
+      "lat": 37.5448518,
+      "lon": -77.4491581,
+      "type": "node"
+    },
+    {
+      "id": 13683558568,
+      "lat": 37.5444176,
+      "lon": -77.4495962,
+      "type": "node"
+    },
+    {
+      "id": 14305074334,
+      "lat": 37.544531,
+      "lon": -77.4489229,
+      "type": "node"
+    },
+    {
+      "id": 14305074335,
+      "lat": 37.5443479,
+      "lon": -77.4488155,
+      "type": "node"
+    },
+    {
+      "id": 14305074336,
+      "lat": 37.5443783,
+      "lon": -77.4490813,
+      "type": "node"
+    },
+    {
+      "id": 14301385690,
+      "lat": 37.519808,
+      "lon": -77.4371256,
+      "type": "node"
+    },
+    {
+      "id": 13683558569,
+      "lat": 37.5288038,
+      "lon": -77.420759,
+      "type": "node"
+    },
+    {
+      "id": 14305073500,
+      "lat": 37.5291174,
+      "lon": -77.4214091,
+      "type": "node"
+    },
+    {
+      "id": 14305090101,
+      "lat": 37.5290036,
+      "lon": -77.4212207,
+      "type": "node"
+    },
+    {
+      "id": 14305090102,
+      "lat": 37.5289753,
+      "lon": -77.4211756,
+      "type": "node"
+    },
+    {
+      "id": 14305090103,
+      "lat": 37.5290782,
+      "lon": -77.4213439,
+      "type": "node"
+    },
+    {
+      "id": 13683558570,
+      "lat": 37.5292368,
+      "lon": -77.4217405,
+      "type": "node"
+    },
+    {
+      "id": 14305115896,
+      "lat": 37.5423068,
+      "lon": -77.418796,
+      "type": "node"
+    },
+    {
+      "id": 14305115897,
+      "lat": 37.5422646,
+      "lon": -77.4187042,
+      "type": "node"
+    },
+    {
+      "id": 14305115898,
+      "lat": 37.541917,
+      "lon": -77.4190385,
+      "type": "node"
+    },
+    {
+      "id": 14305115899,
+      "lat": 37.5412076,
+      "lon": -77.4196062,
+      "type": "node"
+    },
+    {
+      "id": 14305115900,
+      "lat": 37.5412459,
+      "lon": -77.4196755,
+      "type": "node"
+    },
+    {
+      "id": 14305151201,
+      "lat": 37.541474,
+      "lon": -77.4194557,
+      "type": "node"
+    },
+    {
+      "id": 5515541284,
+      "lat": 37.548749,
+      "lon": -77.4145652,
+      "type": "node"
+    },
+    {
+      "id": 14305098140,
+      "lat": 37.5484544,
+      "lon": -77.4146721,
+      "type": "node"
+    },
+    {
+      "id": 14305098145,
+      "lat": 37.5488142,
+      "lon": -77.4145267,
+      "type": "node"
+    },
+    {
+      "id": 14305098147,
+      "lat": 37.5488396,
+      "lon": -77.4144345,
+      "type": "node"
+    },
+    {
+      "id": 49617187,
+      "lat": 37.5490125,
+      "lon": -77.4142403,
+      "type": "node"
+    },
+    {
+      "id": 2145865281,
+      "lat": 37.549118,
+      "lon": -77.4143345,
+      "type": "node"
+    },
+    {
+      "id": 5515541283,
+      "lat": 37.548887,
+      "lon": -77.4146556,
+      "type": "node"
+    },
+    {
+      "id": 14305098141,
+      "lat": 37.5490808,
+      "lon": -77.4143572,
+      "type": "node"
+    },
+    {
+      "id": 14305098142,
+      "lat": 37.5489201,
+      "lon": -77.4139028,
+      "type": "node"
+    },
+    {
+      "id": 14305098143,
+      "lat": 37.5490426,
+      "lon": -77.4144714,
+      "type": "node"
+    },
+    {
+      "id": 14305098144,
+      "lat": 37.5494303,
+      "lon": -77.4142318,
+      "type": "node"
+    },
+    {
+      "id": 14305098146,
+      "lat": 37.549051,
+      "lon": -77.4150402,
+      "type": "node"
+    },
+    {
+      "id": 14307774795,
+      "lat": 37.561882,
+      "lon": -77.5008807,
+      "type": "node"
+    },
+    {
+      "id": 14307774796,
+      "lat": 37.5618088,
+      "lon": -77.5009383,
+      "type": "node"
+    },
+    {
+      "id": 14307774797,
+      "lat": 37.5619643,
+      "lon": -77.5012671,
+      "type": "node"
+    },
+    {
+      "id": 14307774798,
+      "lat": 37.5620812,
+      "lon": -77.5016651,
+      "type": "node"
+    },
+    {
+      "id": 14307774799,
+      "lat": 37.5621363,
+      "lon": -77.5016308,
+      "type": "node"
+    },
+    {
+      "id": 14307774800,
+      "lat": 37.5620104,
+      "lon": -77.5013646,
+      "type": "node"
+    },
+    {
+      "id": 14307809201,
+      "lat": 37.5650028,
+      "lon": -77.4988335,
+      "type": "node"
+    },
+    {
+      "id": 14307809202,
+      "lat": 37.5650545,
+      "lon": -77.4987997,
+      "type": "node"
+    },
+    {
+      "id": 14307809203,
+      "lat": 37.5649551,
+      "lon": -77.4985915,
+      "type": "node"
+    },
+    {
+      "id": 14307809204,
+      "lat": 37.5641034,
+      "lon": -77.4964801,
+      "type": "node"
+    },
+    {
+      "id": 14307809205,
+      "lat": 37.564043,
+      "lon": -77.4965217,
+      "type": "node"
+    },
+    {
+      "id": 14307809206,
+      "lat": 37.5641589,
+      "lon": -77.4967647,
+      "type": "node"
+    },
+    {
+      "id": 14307810824,
+      "lat": 37.5727766,
+      "lon": -77.4842471,
+      "type": "node"
+    },
+    {
+      "id": 14307810825,
+      "lat": 37.5727343,
+      "lon": -77.4841358,
+      "type": "node"
+    },
+    {
+      "id": 14307810826,
+      "lat": 37.5725053,
+      "lon": -77.4843126,
+      "type": "node"
+    },
+    {
+      "id": 14307810827,
+      "lat": 37.5702707,
+      "lon": -77.4859314,
+      "type": "node"
+    },
+    {
+      "id": 14307810828,
+      "lat": 37.5703115,
+      "lon": -77.4860306,
+      "type": "node"
+    },
+    {
+      "id": 14307810829,
+      "lat": 37.5705222,
+      "lon": -77.4858642,
+      "type": "node"
+    },
+    {
+      "id": 2708076423,
+      "lat": 37.5722204,
+      "lon": -77.44496,
+      "type": "node"
+    },
+    {
+      "id": 7038515062,
+      "lat": 37.5723673,
+      "lon": -77.4453155,
+      "type": "node"
+    },
+    {
+      "id": 7038515065,
+      "lat": 37.571995,
+      "lon": -77.4450926,
+      "type": "node"
+    },
+    {
+      "id": 7038515066,
+      "lat": 37.5721134,
+      "lon": -77.4454058,
+      "type": "node"
+    },
+    {
+      "id": 13683558562,
+      "lat": 37.5716344,
+      "lon": -77.4451291,
+      "type": "node"
+    },
+    {
+      "id": 13683558563,
+      "lat": 37.5721168,
+      "lon": -77.4445285,
+      "type": "node"
+    },
+    {
+      "id": 13683558564,
+      "lat": 37.5726431,
+      "lon": -77.4454066,
+      "type": "node"
+    },
+    {
+      "id": 13683558565,
+      "lat": 37.5722033,
+      "lon": -77.4457489,
+      "type": "node"
+    },
+    {
+      "id": 14305120323,
+      "lat": 37.5720607,
+      "lon": -77.4452635,
+      "type": "node"
+    },
+    {
+      "id": 14305120324,
+      "lat": 37.5720746,
+      "lon": -77.4450437,
+      "type": "node"
+    },
+    {
+      "id": 14305120325,
+      "lat": 37.5723296,
+      "lon": -77.4451504,
+      "type": "node"
+    },
+    {
+      "id": 14305120326,
+      "lat": 37.572257,
+      "lon": -77.44534,
+      "type": "node"
+    },
+    {
+      "id": 2708089070,
+      "lat": 37.5852081,
+      "lon": -77.4626489,
+      "type": "node"
+    },
+    {
+      "id": 2708089128,
+      "lat": 37.5842274,
+      "lon": -77.4615638,
+      "type": "node"
+    },
+    {
+      "id": 12785983137,
+      "lat": 37.5841958,
+      "lon": -77.4611513,
+      "type": "node"
+    },
+    {
+      "id": 14301194512,
+      "lat": 37.5848811,
+      "lon": -77.4626388,
+      "type": "node"
+    },
+    {
+      "id": 14301194513,
+      "lat": 37.5848826,
+      "lon": -77.4625892,
+      "type": "node"
+    },
+    {
+      "id": 14301194514,
+      "lat": 37.5842388,
+      "lon": -77.4611534,
+      "type": "node"
+    },
+    {
+      "id": 13683558557,
+      "lat": 37.5841073,
+      "lon": -77.4471039,
+      "type": "node"
+    },
+    {
+      "id": 13683558558,
+      "lat": 37.5846729,
+      "lon": -77.4467201,
+      "type": "node"
+    },
+    {
+      "id": 13683558559,
+      "lat": 37.585015,
+      "lon": -77.4475159,
+      "type": "node"
+    },
+    {
+      "id": 13683558560,
+      "lat": 37.5844423,
+      "lon": -77.4479014,
+      "type": "node"
+    },
+    {
+      "id": 14301245803,
+      "lat": 37.5844855,
+      "lon": -77.4475109,
+      "type": "node"
+    },
+    {
+      "id": 14301245804,
+      "lat": 37.5844964,
+      "lon": -77.4471679,
+      "type": "node"
+    },
+    {
+      "id": 14301245805,
+      "lat": 37.584712,
+      "lon": -77.4474169,
+      "type": "node"
+    },
+    {
+      "id": 14301245806,
+      "lat": 37.5844607,
+      "lon": -77.4473743,
+      "type": "node"
+    },
+    {
+      "id": 14301245807,
+      "lat": 37.5846142,
+      "lon": -77.4471135,
+      "type": "node"
+    },
+    {
+      "id": 14301245808,
+      "lat": 37.5846064,
+      "lon": -77.4474457,
+      "type": "node"
+    },
+    {
+      "id": 14301245809,
+      "lat": 37.5844172,
+      "lon": -77.4472083,
+      "type": "node"
+    },
+    {
+      "id": 14301245810,
+      "lat": 37.5846608,
+      "lon": -77.4472505,
+      "type": "node"
+    },
+    {
+      "id": 14305140998,
+      "lat": 37.5871811,
+      "lon": -77.4477293,
+      "type": "node"
+    },
+    {
+      "id": 14305140999,
+      "lat": 37.5871476,
+      "lon": -77.4477778,
+      "type": "node"
+    },
+    {
+      "id": 14305141000,
+      "lat": 37.5871857,
+      "lon": -77.4476767,
+      "type": "node"
+    },
+    {
+      "id": 14305144201,
+      "lat": 37.5875396,
+      "lon": -77.4477372,
+      "type": "node"
+    },
+    {
+      "id": 14305144202,
+      "lat": 37.5871454,
+      "lon": -77.4478308,
+      "type": "node"
+    },
+    {
+      "id": 14305144203,
+      "lat": 37.5868339,
+      "lon": -77.4477776,
+      "type": "node"
+    },
+    {
       "id": 49304511,
       "lat": 39.1438152,
       "lon": -77.224047,
@@ -22080,8 +24984,8 @@
     },
     {
       "id": 65239997,
-      "lat": 39.4074814,
-      "lon": -77.3882057,
+      "lat": 39.4074866,
+      "lon": -77.3881928,
       "type": "node"
     },
     {
@@ -24121,6 +27025,7 @@
       "nodes": [
         2406562684,
         3540475194,
+        14350371336,
         384250315,
         8027342148,
         11575257473,
@@ -25025,6 +27930,7 @@
       "id": 7441059,
       "nodes": [
         4688440681,
+        14459728240,
         6073646976
       ],
       "type": "way"
@@ -25522,8 +28428,8 @@
   "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-    "timestamp_areas_base": "2026-10-12T08:37:46Z",
-    "timestamp_osm_base": "2026-10-12T10:32:46Z"
+    "timestamp_areas_base": "2026-12-07T12:37:14Z",
+    "timestamp_osm_base": "2026-12-07T14:57:39Z"
   },
   "version": 0.6
 }

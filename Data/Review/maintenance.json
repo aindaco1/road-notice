@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T19:51:57Z",
+  "generatedAt": "2026-12-07T15:18:29Z",
   "items": [
     {
-      "reason": "869 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
+      "reason": "860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
       "source": "road-acquisition"
     },
     {
@@ -131,8 +131,24 @@
       "lastGoodAt": null,
       "reason": "Source page changed",
       "removed": [],
+      "source": "tampa",
+      "url": "https://www.tampa.gov/police/info/stop-on-red-tampa"
+    },
+    {
+      "added": [],
+      "lastGoodAt": null,
+      "reason": "Source page changed",
+      "removed": [],
       "source": "hillsborough",
       "url": "https://hcfl.gov/government/codes-and-ordinances/red-for-a-reason/red-light-cameras"
+    },
+    {
+      "added": [],
+      "lastGoodAt": null,
+      "reason": "Source page changed",
+      "removed": [],
+      "source": "denver",
+      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement"
     },
     {
       "added": [],
@@ -1088,21 +1104,6 @@
       "reason": "Nearby accepted record; identity/approach review required"
     },
     {
-      "id": "agency-dc-ate-0126",
-      "label": "200 BLK RHODE ISLAND AVE NW W/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439697",
-          "meters": 56.6
-        },
-        {
-          "id": "osm-node-12580439698",
-          "meters": 50.5
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
       "id": "agency-dc-ate-0142",
       "label": "2200 BLK K ST NW W/B",
       "nearby": [
@@ -1707,36 +1708,6 @@
         {
           "id": "osm-node-12578283042",
           "meters": 95.2
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
-      "id": "agency-dc-ate-0541",
-      "label": "4500 BLK SOUTH CAPITOL ST SE N/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439689",
-          "meters": 10.0
-        },
-        {
-          "id": "osm-node-12580439690",
-          "meters": 124.5
-        }
-      ],
-      "reason": "Nearby accepted record; identity/approach review required"
-    },
-    {
-      "id": "agency-dc-ate-0542",
-      "label": "4600 BLK SOUTH CAPITOL ST SW S/B",
-      "nearby": [
-        {
-          "id": "osm-node-12580439689",
-          "meters": 121.9
-        },
-        {
-          "id": "osm-node-12580439690",
-          "meters": 7.9
         }
       ],
       "reason": "Nearby accepted record; identity/approach review required"
@@ -2676,24 +2647,19 @@
       "source": "chicago-school-park-policy"
     },
     {
-      "lastGoodAt": "2026-11-23T14:20:33Z",
+      "lastGoodAt": "2026-11-23T14:22:28Z",
       "reason": "HTTP Error 503: Service Unavailable",
-      "source": "philadelphia-route13-limits"
+      "source": "nyc-roads--1485-810"
     },
     {
-      "lastGoodAt": "2026-11-23T14:22:28Z",
-      "reason": "HTTP Error 500: Server Error",
-      "source": "nyc-roads--1485-810"
+      "lastGoodAt": "2026-11-30T15:15:35Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1484-810"
     },
     {
       "lastGoodAt": "2026-11-23T14:22:48Z",
       "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1484-812"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:22:51Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1484-819"
     },
     {
       "lastGoodAt": "2026-11-23T14:23:06Z",
@@ -2702,13 +2668,18 @@
     },
     {
       "lastGoodAt": "2026-11-23T14:23:29Z",
-      "reason": "HTTP Error 503: Service Unavailable",
+      "reason": "HTTP Error 500: Server Error",
       "source": "nyc-roads--1483-812"
     },
     {
       "lastGoodAt": "2026-11-23T14:23:40Z",
       "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1482-811"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:18:37Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1480-811"
     },
     {
       "lastGoodAt": "2026-11-23T14:24:32Z",
@@ -2721,99 +2692,109 @@
       "source": "nyc-roads--1480-814"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-30T15:21:30Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1479-812"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:22:45Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1479-814"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:24:29Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1479-815"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:25:12Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1479-817"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:25:30Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1479-819"
+    },
+    {
+      "lastGoodAt": "2026-11-30T15:27:02Z",
+      "reason": "HTTP Error 503: Service Unavailable",
+      "source": "nyc-roads--1478-813"
+    },
+    {
+      "lastGoodAt": "2026-11-23T14:27:01Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1478-814"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:27:29Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1478-817"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:27:58Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1477-813"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:28:34Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1477-814"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:28:46Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1477-816"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:29:11Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1476-813"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:29:27Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1476-814"
     },
     {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "lastGoodAt": "2026-11-23T14:29:38Z",
+      "reason": "HTTP Error 503: Service Unavailable",
       "source": "nyc-roads--1475-814"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-1e9c7fe1f7ba"
+      "reason": "HTTP Error 504: Gateway Time-out",
+      "source": "osm-roads-027be74c438a"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-2ec1f87327c8"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-2fadff973307"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-30d3b71f0ad9"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-310104135cc7"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-328e98553b23"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-339cc11ecd52"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-33c871c1c50d"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-33e73aa6e025"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-357b7b597610"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-378ef12d70a9"
     },
     {
       "lastGoodAt": null,
@@ -3064,6 +3045,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-682268bbf836"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-68b61b990769"
     },
     {
       "lastGoodAt": null,
@@ -3523,6 +3509,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-c21afd7139f8"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-c24b21f53dff"
     },
     {
@@ -3653,6 +3644,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-da8c5b0a7f39"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-db2a118b5b36"
     },
     {
@@ -3774,11 +3770,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-f3fe5b6c852a"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-f4ae953ac25d"
     },
     {
       "lastGoodAt": null,
@@ -4243,11 +4234,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-d4721e988d72"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-ca51be3ea3f2"
     },
     {
@@ -4339,11 +4325,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-af58b4af499b"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-ae75b99e0234"
     },
     {
       "lastGoodAt": null,
@@ -4509,11 +4490,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-25b8bb5b2653"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-26995a028745"
     },
     {
       "lastGoodAt": null,

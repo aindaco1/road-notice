@@ -1161,22 +1161,11 @@
     },
     {
       "id": 2876763215,
-      "lat": 39.3086437,
-      "lon": -76.5323659,
+      "lat": 39.308598,
+      "lon": -76.5323827,
       "tags": {
         "highway": "speed_camera",
         "note": "Speed camera measuring traffic in westbound direction at intersection of PULASKI HWY & MORAVIA PARK DR",
-        "source": "Open data of the city of Baltimore from data.baltimorecity.gov as of March 2014."
-      },
-      "type": "node"
-    },
-    {
-      "id": 2876763301,
-      "lat": 39.2923681,
-      "lon": -76.7017056,
-      "tags": {
-        "highway": "speed_camera",
-        "note": "Speed camera measuring traffic in eastbound direction at intersection of EDMONDSON AVE & COOKS LN",
         "source": "Open data of the city of Baltimore from data.baltimorecity.gov as of March 2014."
       },
       "type": "node"
@@ -5605,6 +5594,21 @@
         "direction": "90",
         "highway": "speed_camera",
         "maxspeed": "55 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 11800291307,
+      "lat": 42.5313895,
+      "lon": -92.3877579,
+      "tags": {
+        "direction": "340",
+        "highway": "speed_camera",
+        "man_made": "surveillance",
+        "manufacturer": "GATSO",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
       },
       "type": "node"
     },
@@ -11479,6 +11483,16 @@
       "type": "node"
     },
     {
+      "id": 13427509102,
+      "lat": 45.0295331,
+      "lon": -93.2879653,
+      "tags": {
+        "direction": "185;0;92;271;0",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
       "id": 13431067537,
       "lat": 33.0275669,
       "lon": -97.0105623,
@@ -13715,6 +13729,32 @@
       "type": "node"
     },
     {
+      "id": 14055242577,
+      "lat": 45.013193,
+      "lon": -93.2731456,
+      "tags": {
+        "camera:mount": "traffic_signal",
+        "camera:type": "fixed",
+        "direction": "100",
+        "highway": "speed_camera",
+        "manufacturer": "Insight LPR",
+        "operator": "Minneapolis Police Department",
+        "operator:type": "government",
+        "operator:wikidata": "Q6868011"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14055245020,
+      "lat": 45.0129981,
+      "lon": -93.2747782,
+      "tags": {
+        "direction": "280",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
       "id": 14064185974,
       "lat": 42.6464376,
       "lon": -73.7754295,
@@ -14599,26 +14639,6 @@
         "surveillance": "red_light",
         "surveillance:zone": "traffic",
         "website": "https://www.tempe.gov/government/police/traffic-section/photo-enforcement"
-      },
-      "type": "node"
-    },
-    {
-      "id": 14183786155,
-      "lat": 30.1825331,
-      "lon": -85.6776887,
-      "tags": {
-        "direction": "forward",
-        "highway": "speed_camera"
-      },
-      "type": "node"
-    },
-    {
-      "id": 14183786157,
-      "lat": 30.1825093,
-      "lon": -85.6757832,
-      "tags": {
-        "direction": "backward",
-        "highway": "speed_camera"
       },
       "type": "node"
     },
@@ -16010,13 +16030,422 @@
         "highway": "speed_camera"
       },
       "type": "node"
+    },
+    {
+      "id": 14396885921,
+      "lat": 39.6712838,
+      "lon": -75.7532001,
+      "tags": {
+        "direction": "330",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400725564,
+      "lat": 33.800661,
+      "lon": -118.1938421,
+      "tags": {
+        "description": "Newly installed City of Long Beach speed camera. Southbound direction.",
+        "direction": "180",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400725565,
+      "lat": 33.8005896,
+      "lon": -118.1936007,
+      "tags": {
+        "description": "Newly installed City of Long Beach speed camera.",
+        "direction": "0",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400752094,
+      "lat": 33.8043313,
+      "lon": -118.1873009,
+      "tags": {
+        "direction": "90",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400752095,
+      "lat": 33.8045894,
+      "lon": -118.1872819,
+      "tags": {
+        "direction": "270",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400752096,
+      "lat": 33.7667203,
+      "lon": -118.1889552,
+      "tags": {
+        "direction": "90",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14400752097,
+      "lat": 33.7670616,
+      "lon": -118.1896454,
+      "tags": {
+        "direction": "270",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872952,
+      "lat": 47.3153102,
+      "lon": -122.3866248,
+      "tags": {
+        "direction": "255",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872953,
+      "lat": 47.2921285,
+      "lon": -122.3345342,
+      "tags": {
+        "direction": "330",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872954,
+      "lat": 47.2925821,
+      "lon": -122.335007,
+      "tags": {
+        "direction": "155",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872955,
+      "lat": 47.3005701,
+      "lon": -122.3562511,
+      "tags": {
+        "direction": "70",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872956,
+      "lat": 47.3007202,
+      "lon": -122.3534374,
+      "tags": {
+        "direction": "260",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872959,
+      "lat": 47.2981754,
+      "lon": -122.360819,
+      "tags": {
+        "direction": "345",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14401872960,
+      "lat": 47.2983544,
+      "lon": -122.3611075,
+      "tags": {
+        "direction": "160",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14405297702,
+      "lat": 39.2917193,
+      "lon": -76.709444,
+      "tags": {
+        "direction": "65;245",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490028,
+      "lat": 41.6375667,
+      "lon": -88.2032011,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\nRedSpeed USA\nIL Route 59 + W 135th Street\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490029,
+      "lat": 41.6366415,
+      "lon": -88.202839,
+      "tags": {
+        "camera:direction": "0",
+        "description": "Red Light Camera\nRedSpeed USA\nIL Route 59 + W 135th Street\nNorthbound Traffic",
+        "direction": "0",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490030,
+      "lat": 41.5052536,
+      "lon": -88.1243286,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 7 + Moen Avenue\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490031,
+      "lat": 41.8846835,
+      "lon": -88.194328,
+      "tags": {
+        "camera:direction": "0",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59/S Neltnor Boulevard + E Washington Street\nNorthbound Traffic",
+        "direction": "0",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490032,
+      "lat": 41.9159548,
+      "lon": -88.2090434,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59 + IL Route 64/North Avenue\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490033,
+      "lat": 41.9153187,
+      "lon": -88.2095249,
+      "tags": {
+        "camera:direction": "100",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 64/North Avenue + IL Route 59\nWestbound Traffic",
+        "direction": "100",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490034,
+      "lat": 41.9361164,
+      "lon": -88.2088613,
+      "tags": {
+        "camera:direction": "180",
+        "description": "Red Light Camera\n(unknown manufacturer)\nIL Route 59 + Smith Road\nSouthbound Traffic",
+        "direction": "180",
+        "enforcement": "red_light_camera",
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490035,
+      "lat": 41.5876427,
+      "lon": -90.3695598,
+      "tags": {
+        "camera:direction": "350",
+        "description": "Speed Enforcement Camera\nSensys Gatso\nInterstate 80\nWestbound Traffic\nSpeed Limit: 65 MPH (45 MPH minimum)",
+        "direction": "350",
+        "enforcement": "maxspeed",
+        "highway": "speed_camera",
+        "maxspeed": "65 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14410490036,
+      "lat": 41.587643,
+      "lon": -90.3695546,
+      "tags": {
+        "camera:direction": "170",
+        "description": "Speed Enforcement Camera\nSensys Gatso\nInterstate 80\nEastbound Traffic\nSpeed Limit: 65 MPH (45 MPH minimum)",
+        "direction": "170",
+        "enforcement": "maxspeed",
+        "highway": "speed_camera",
+        "maxspeed": "65 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14419310441,
+      "lat": 34.1793114,
+      "lon": -118.4150835,
+      "tags": {
+        "direction": "90",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14419348848,
+      "lat": 34.1722636,
+      "lon": -118.4622886,
+      "tags": {
+        "direction": "270",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14432689130,
+      "lat": 43.428686,
+      "lon": -96.7071096,
+      "tags": {
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14451539696,
+      "lat": 35.8758674,
+      "lon": -106.2544032,
+      "tags": {
+        "check_date": "2026-12-03",
+        "direction": "45-315",
+        "highway": "speed_camera",
+        "image": "https://photos.app.goo.gl/q5ok4J67DRAR42s77",
+        "note": "Mesa Technologies LLC MAC camera system with three PTZ cameras covering both directions. Dual radars, dual IR/visible illuminators, LTE modem."
+      },
+      "type": "node"
+    },
+    {
+      "id": 14456397550,
+      "lat": 42.4761752,
+      "lon": -92.3218178,
+      "tags": {
+        "direction": "340",
+        "highway": "speed_camera",
+        "man_made": "surveillance",
+        "manufacturer": "GATSO",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14456397551,
+      "lat": 42.4882655,
+      "lon": -92.3354797,
+      "tags": {
+        "direction": "150",
+        "highway": "speed_camera",
+        "man_made": "surveillance",
+        "manufacturer": "GATSO",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14458110948,
+      "lat": 39.0425707,
+      "lon": -77.0601417,
+      "tags": {
+        "check_date": "2026-12-06",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14458709388,
+      "lat": 35.9001985,
+      "lon": -106.3158907,
+      "tags": {
+        "description": "Mesa Technologies LLC MAC camera system.  Speed enforcement camera and ALPR.",
+        "highway": "speed_camera",
+        "maxspeed": "40 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14459449799,
+      "lat": 33.8213225,
+      "lon": -118.1676818,
+      "tags": {
+        "direction": "0",
+        "highway": "speed_camera",
+        "maxspeed": "40 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14459449800,
+      "lat": 33.8212738,
+      "lon": -118.1676849,
+      "tags": {
+        "direction": "180",
+        "highway": "speed_camera",
+        "maxspeed": "40 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14459980754,
+      "lat": 33.4286913,
+      "lon": -111.9266633,
+      "tags": {
+        "description": "Red Light & Speed Camera for WB and WB to SB traffic",
+        "direction": "80",
+        "highway": "speed_camera",
+        "maxspeed": "51 mph",
+        "operator": "City of Tempe",
+        "surveillance": "red_light",
+        "surveillance:zone": "traffic",
+        "website": "https://www.tempe.gov/government/police/traffic-section/photo-enforcement"
+      },
+      "type": "node"
     }
   ],
   "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-    "timestamp_areas_base": "2026-11-16T10:33:36Z",
-    "timestamp_osm_base": "2026-11-16T12:35:21Z"
+    "timestamp_areas_base": "2026-12-07T12:37:14Z",
+    "timestamp_osm_base": "2026-12-07T14:56:35Z"
   },
   "version": 0.6
 }

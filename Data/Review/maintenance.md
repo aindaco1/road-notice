@@ -1,14 +1,14 @@
 # Weekly camera maintenance
 
-Generated 2026-11-30T19:51:57Z
+Generated 2026-12-07T15:18:29Z
 
-47 registered sources checked; 2 evidence-based identity matches; 620 unresolved findings.
+47 registered sources checked; 3 evidence-based identity matches; 620 unresolved findings.
 
 New unambiguous agency records and validated coordinate estimates are staged automatically. Ambiguous identities, source removals, changed page layouts, and failed checks retain previous coverage and remain in this queue until reviewed.
 
 | Source or record | Finding |
 |---|---|
-| road-acquisition | 869 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
+| road-acquisition | 860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
 | road-zones | 4 road zones need source rechecks; validated geometry remains active |
 | overture | 31 regions unavailable, retained or deferred; see regional results |
 | abq-documents | Source page changed |
@@ -25,7 +25,9 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | massachusetts | Source page changed |
 | michigan | HTTP Error 403: Forbidden |
 | minneapolis | HTTP Error 403: Forbidden |
+| tampa | Source page changed |
 | hillsborough | Source page changed |
+| denver | Source page changed |
 | iihs-speed | Source page changed |
 | iihs-red | Source page changed |
 | montgomery-md | Source page changed |
@@ -111,7 +113,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | agency-dc-ate-0121 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0124 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0125 | Nearby accepted record; identity/approach review required |
-| agency-dc-ate-0126 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0142 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0145 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0158 | Nearby accepted record; identity/approach review required |
@@ -159,8 +160,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | agency-dc-ate-0512 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0513 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0526 | Nearby accepted record; identity/approach review required |
-| agency-dc-ate-0541 | Nearby accepted record; identity/approach review required |
-| agency-dc-ate-0542 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0547 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0548 | Nearby accepted record; identity/approach review required |
 | agency-dc-ate-0549 | Nearby accepted record; identity/approach review required |
@@ -256,34 +255,36 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-node-14310967264 | New OSM record overlaps accepted agency data; review identity |
 | osm-node-13261832160 | New OSM record overlaps accepted agency data; review identity |
 | chicago-school-park-policy | HTTP Error 403: Forbidden |
-| philadelphia-route13-limits | HTTP Error 503: Service Unavailable |
-| nyc-roads--1485-810 | HTTP Error 500: Server Error |
+| nyc-roads--1485-810 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1484-810 | HTTP Error 503: Service Unavailable |
 | nyc-roads--1484-812 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1484-819 | HTTP Error 503: Service Unavailable |
 | nyc-roads--1483-811 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1483-812 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1483-812 | HTTP Error 500: Server Error |
 | nyc-roads--1482-811 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1480-811 | HTTP Error 503: Service Unavailable |
 | nyc-roads--1480-813 | HTTP Error 503: Service Unavailable |
 | nyc-roads--1480-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1478-814 | Run acquisition time budget reached |
-| nyc-roads--1478-817 | Run acquisition time budget reached |
-| nyc-roads--1477-813 | Run acquisition time budget reached |
-| nyc-roads--1477-814 | Run acquisition time budget reached |
-| nyc-roads--1477-816 | Run acquisition time budget reached |
-| nyc-roads--1476-813 | Run acquisition time budget reached |
-| nyc-roads--1476-814 | Run acquisition time budget reached |
-| nyc-roads--1475-814 | Run acquisition time budget reached |
-| osm-roads-1e9c7fe1f7ba | Run acquisition time budget reached |
-| osm-roads-2ec1f87327c8 | Run acquisition time budget reached |
-| osm-roads-2fadff973307 | Run acquisition time budget reached |
-| osm-roads-30d3b71f0ad9 | Run acquisition time budget reached |
-| osm-roads-310104135cc7 | Run acquisition time budget reached |
-| osm-roads-328e98553b23 | Run acquisition time budget reached |
-| osm-roads-339cc11ecd52 | Run acquisition time budget reached |
-| osm-roads-33c871c1c50d | Run acquisition time budget reached |
-| osm-roads-33e73aa6e025 | Run acquisition time budget reached |
-| osm-roads-357b7b597610 | Run acquisition time budget reached |
-| osm-roads-378ef12d70a9 | Run acquisition time budget reached |
+| nyc-roads--1479-812 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1479-814 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1479-815 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1479-817 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1479-819 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1478-813 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1478-814 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1478-817 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1477-813 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1477-814 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1477-816 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1476-813 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1476-814 | HTTP Error 503: Service Unavailable |
+| nyc-roads--1475-814 | HTTP Error 503: Service Unavailable |
+| osm-roads-027be74c438a | HTTP Error 504: Gateway Time-out |
+| osm-roads-2ec1f87327c8 | HTTP Error 504: Gateway Time-out |
+| osm-roads-30d3b71f0ad9 | HTTP Error 504: Gateway Time-out |
+| osm-roads-310104135cc7 | HTTP Error 504: Gateway Time-out |
+| osm-roads-328e98553b23 | HTTP Error 504: Gateway Time-out |
+| osm-roads-339cc11ecd52 | HTTP Error 504: Gateway Time-out |
+| osm-roads-33c871c1c50d | HTTP Error 504: Gateway Time-out |
 | osm-roads-388cedb81866 | Run acquisition time budget reached |
 | osm-roads-39913a3ce3c6 | Run acquisition time budget reached |
 | osm-roads-39fc835ef7e6 | Run acquisition time budget reached |
@@ -334,6 +335,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-668b509cb457 | Run acquisition time budget reached |
 | osm-roads-66d4d28c1ac5 | Run acquisition time budget reached |
 | osm-roads-682268bbf836 | Run acquisition time budget reached |
+| osm-roads-68b61b990769 | Run acquisition time budget reached |
 | osm-roads-6b66948f1476 | Run acquisition time budget reached |
 | osm-roads-6b7bb57cc93f | Run acquisition time budget reached |
 | osm-roads-6bac910fcc8b | Run acquisition time budget reached |
@@ -425,6 +427,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-bf082071cdc9 | Run acquisition time budget reached |
 | osm-roads-bf37bcd7110a | Run acquisition time budget reached |
 | osm-roads-bfa370cdebbd | Run acquisition time budget reached |
+| osm-roads-c21afd7139f8 | Run acquisition time budget reached |
 | osm-roads-c24b21f53dff | Run acquisition time budget reached |
 | osm-roads-c48a6e83f5f5 | Run acquisition time budget reached |
 | osm-roads-c529152cfe82 | Run acquisition time budget reached |
@@ -451,6 +454,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-d71c3fbbb537 | Run acquisition time budget reached |
 | osm-roads-d8efc9d8fc8d | Run acquisition time budget reached |
 | osm-roads-d94e18db666b | Run acquisition time budget reached |
+| osm-roads-da8c5b0a7f39 | Run acquisition time budget reached |
 | osm-roads-db2a118b5b36 | Run acquisition time budget reached |
 | osm-roads-dc3b7eda1353 | Run acquisition time budget reached |
 | osm-roads-dc70c12e85fc | Run acquisition time budget reached |
@@ -476,7 +480,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-f16d7b340a4b | Run acquisition time budget reached |
 | osm-roads-f20b4bbb71d8 | Run acquisition time budget reached |
 | osm-roads-f3fe5b6c852a | Run acquisition time budget reached |
-| osm-roads-f4ae953ac25d | Run acquisition time budget reached |
 | osm-roads-f5dd467ca300 | Run acquisition time budget reached |
 | osm-roads-f6f8e9704821 | Run acquisition time budget reached |
 | osm-roads-f846ab7a7d34 | Run acquisition time budget reached |
@@ -569,7 +572,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-e7290a55dc49 | Run acquisition time budget reached |
 | osm-roads-e9d85df74ef1 | Run acquisition time budget reached |
 | osm-roads-dd032998864e | Run acquisition time budget reached |
-| osm-roads-d4721e988d72 | Run acquisition time budget reached |
 | osm-roads-ca51be3ea3f2 | Run acquisition time budget reached |
 | osm-roads-cc800efb02f4 | Run acquisition time budget reached |
 | osm-roads-d1331346cd12 | Run acquisition time budget reached |
@@ -589,7 +591,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-c238021253cd | Run acquisition time budget reached |
 | osm-roads-bd00d437913c | Run acquisition time budget reached |
 | osm-roads-af58b4af499b | Run acquisition time budget reached |
-| osm-roads-ae75b99e0234 | Run acquisition time budget reached |
 | osm-roads-a0a11f628e95 | Run acquisition time budget reached |
 | osm-roads-9475703d19b1 | Run acquisition time budget reached |
 | osm-roads-8e97d6fd9b13 | Run acquisition time budget reached |
@@ -623,7 +624,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-269474ddf5a5 | Run acquisition time budget reached |
 | osm-roads-1ad7660d879f | Run acquisition time budget reached |
 | osm-roads-25b8bb5b2653 | Run acquisition time budget reached |
-| osm-roads-26995a028745 | Run acquisition time budget reached |
 | osm-roads-2732090bbe3b | Run acquisition time budget reached |
 | osm-roads-27f4b2564f5a | Run acquisition time budget reached |
 | osm-roads-2a1eb08c5ea3 | Run acquisition time budget reached |

@@ -746,35 +746,6 @@
       "travelBearing": 90
     },
     {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
-      "geometry": [
-        {
-          "latitude": 38.91501,
-          "longitude": -77.01472
-        }
-      ],
-      "id": "agency-dc-ate-0126",
-      "kind": "speed",
-      "label": "200 BLK RHODE ISLAND AVE NW W/B",
-      "locationKey": "200 BLK RHODE ISLAND AVE NW W/B",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "BLK RHODE ISLAND AVE NW W/B"
-      ],
-      "siteID": "agency-dc-ate-0126",
-      "sourceIDs": [
-        "agency/dc/ATE 0126"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0126",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 25.0
-      },
-      "travelBearing": 270
-    },
-    {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
       "geometry": [
         {
@@ -1962,35 +1933,6 @@
         "value": 25.0
       },
       "travelBearing": 180
-    },
-    {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
-      "geometry": [
-        {
-          "latitude": 38.88601,
-          "longitude": -76.95559
-        }
-      ],
-      "id": "agency-dc-ate-0222",
-      "kind": "speed",
-      "label": "3500 BLK MINNESOTA AVE SE N/B",
-      "locationKey": "3500 BLK MINNESOTA AVE SE N/B",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "BLK MINNESOTA AVE SE N/B"
-      ],
-      "siteID": "agency-dc-ate-0222",
-      "sourceIDs": [
-        "agency/dc/ATE 0222"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0222",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 25.0
-      },
-      "travelBearing": 0
     },
     {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
@@ -4041,32 +3983,6 @@
       "travelBearing": 135
     },
     {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
-      "geometry": [
-        {
-          "latitude": 38.95515,
-          "longitude": -77.00706
-        }
-      ],
-      "id": "agency-dc-ate-0516",
-      "kind": "possibleSpeed",
-      "label": "UNIT BLK RIGGS RD NE NE/B",
-      "locationKey": "UNIT BLK RIGGS RD NE NE/B",
-      "positionPrecision": "agency-published-point",
-      "siteID": "agency-dc-ate-0516",
-      "sourceIDs": [
-        "agency/dc/ATE 0516"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0516",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 25.0
-      },
-      "travelBearing": 45
-    },
-    {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
       "geometry": [
         {
@@ -4270,6 +4186,35 @@
       "travelBearing": 315
     },
     {
+      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
+      "geometry": [
+        {
+          "latitude": 38.91168,
+          "longitude": -76.93349
+        }
+      ],
+      "id": "agency-dc-ate-0531",
+      "kind": "possibleSpeed",
+      "label": "1600 BLK EASTERN AVE NE SE/B",
+      "locationKey": "1600 BLK EASTERN AVE NE SE/B",
+      "positionPrecision": "agency-published-point",
+      "roadNames": [
+        "BLK EASTERN AVE NE SE/B"
+      ],
+      "siteID": "agency-dc-ate-0531",
+      "sourceIDs": [
+        "agency/dc/ATE 0531"
+      ],
+      "speedLimitCandidate": {
+        "conditional": false,
+        "sourceID": "agency/dc/ATE 0531",
+        "suppressionApproved": false,
+        "unit": "mph",
+        "value": 25.0
+      },
+      "travelBearing": 135
+    },
+    {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
       "geometry": [
         {
@@ -4384,64 +4329,6 @@
         "value": 25.0
       },
       "travelBearing": 225
-    },
-    {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
-      "geometry": [
-        {
-          "latitude": 38.82454,
-          "longitude": -77.00625
-        }
-      ],
-      "id": "agency-dc-ate-0541",
-      "kind": "possibleSpeed",
-      "label": "4500 BLK SOUTH CAPITOL ST SE N/B",
-      "locationKey": "4500 BLK SOUTH CAPITOL ST SE N/B",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "BLK SOUTH CAPITOL ST SE N/B"
-      ],
-      "siteID": "agency-dc-ate-0541",
-      "sourceIDs": [
-        "agency/dc/ATE 0541"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0541",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 25.0
-      },
-      "travelBearing": 0
-    },
-    {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
-      "geometry": [
-        {
-          "latitude": 38.82355,
-          "longitude": -77.00549
-        }
-      ],
-      "id": "agency-dc-ate-0542",
-      "kind": "possibleSpeed",
-      "label": "4600 BLK SOUTH CAPITOL ST SW S/B",
-      "locationKey": "4600 BLK SOUTH CAPITOL ST SW S/B",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "BLK SOUTH CAPITOL ST SW S/B"
-      ],
-      "siteID": "agency-dc-ate-0542",
-      "sourceIDs": [
-        "agency/dc/ATE 0542"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0542",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 30.0
-      },
-      "travelBearing": 180
     },
     {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
@@ -4729,35 +4616,6 @@
         "value": 25.0
       },
       "travelBearing": 225
-    },
-    {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
-      "geometry": [
-        {
-          "latitude": 38.88225,
-          "longitude": -76.95832
-        }
-      ],
-      "id": "agency-dc-ate-0559",
-      "kind": "possibleSpeed",
-      "label": "3300 BLK MINNESOTA AVE SE N/B",
-      "locationKey": "3300 BLK MINNESOTA AVE SE N/B",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "BLK MINNESOTA AVE SE N/B"
-      ],
-      "siteID": "agency-dc-ate-0559",
-      "sourceIDs": [
-        "agency/dc/ATE 0559"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0559",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 25.0
-      },
-      "travelBearing": 0
     },
     {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
@@ -5970,35 +5828,6 @@
         "value": 30.0
       },
       "travelBearing": 270
-    },
-    {
-      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
-      "geometry": [
-        {
-          "latitude": 38.91811,
-          "longitude": -77.0057
-        }
-      ],
-      "id": "agency-dc-ate-0809",
-      "kind": "possibleSpeed",
-      "label": "100 blk Rhode Island Ave NE ne/b",
-      "locationKey": "100 blk Rhode Island Ave NE ne/b",
-      "positionPrecision": "agency-published-point",
-      "roadNames": [
-        "blk Rhode Island Ave NE ne/b"
-      ],
-      "siteID": "agency-dc-ate-0809",
-      "sourceIDs": [
-        "agency/dc/ATE 0809"
-      ],
-      "speedLimitCandidate": {
-        "conditional": false,
-        "sourceID": "agency/dc/ATE 0809",
-        "suppressionApproved": false,
-        "unit": "mph",
-        "value": 30.0
-      },
-      "travelBearing": 45
     },
     {
       "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/",
@@ -7503,292 +7332,337 @@
         "value": 25.0
       },
       "travelBearing": 90
+    },
+    {
+      "evidence": "DC automated safety cameras: published coordinates, not independently surveyed. Source: https://asc.ddot.dc.gov/ Listed deployment point; equipment presence is not live-confirmed.",
+      "geometry": [
+        {
+          "latitude": 38.93885,
+          "longitude": -77.02464
+        }
+      ],
+      "id": "agency-dc-ate-0900",
+      "kind": "possibleSpeed",
+      "label": "3900 blk Georgia Ave NW n/b",
+      "locationKey": "3900 blk Georgia Ave NW n/b",
+      "positionPrecision": "agency-published-point",
+      "roadNames": [
+        "blk Georgia Ave NW n/b"
+      ],
+      "siteID": "agency-dc-ate-0900",
+      "sourceIDs": [
+        "agency/dc/ATE 0900"
+      ],
+      "speedLimitCandidate": {
+        "conditional": false,
+        "sourceID": "agency/dc/ATE 0900",
+        "suppressionApproved": false,
+        "unit": "mph",
+        "value": 25.0
+      },
+      "travelBearing": 0
     }
   ],
-  "checkedAt": "2026-11-30T15:09:40Z",
+  "checkedAt": "2026-12-07T14:59:58Z",
   "excluded": [
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739401"
+      "sourceRecord": "760846"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739428"
+      "sourceRecord": "764036"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739432"
+      "sourceRecord": "764038"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739447"
+      "sourceRecord": "764057"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739454"
+      "sourceRecord": "764058"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739472"
+      "sourceRecord": "764059"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739473"
+      "sourceRecord": "764061"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739474"
+      "sourceRecord": "764068"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739475"
+      "sourceRecord": "764076"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739476"
+      "sourceRecord": "764077"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764078"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764079"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764090"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764110"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764132"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764137"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764144"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764145"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764148"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764155"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764182"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764207"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764211"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764227"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764234"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764252"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764253"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764254"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764255"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "764256"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739479"
+      "sourceRecord": "764259"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739482"
+      "sourceRecord": "764262"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739483"
+      "sourceRecord": "764263"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739484"
+      "sourceRecord": "764264"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739487"
+      "sourceRecord": "764267"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739489"
+      "sourceRecord": "764269"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739491"
+      "sourceRecord": "764271"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739511"
+      "sourceRecord": "764291"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739538"
+      "sourceRecord": "764317"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739539"
+      "sourceRecord": "764318"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739540"
+      "sourceRecord": "764319"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739541"
+      "sourceRecord": "764320"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739542"
+      "sourceRecord": "764321"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739543"
+      "sourceRecord": "764322"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739544"
+      "sourceRecord": "764323"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739546"
+      "sourceRecord": "764325"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739547"
+      "sourceRecord": "764326"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739552"
+      "sourceRecord": "764331"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739553"
+      "sourceRecord": "764332"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739554"
+      "sourceRecord": "764333"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739557"
+      "sourceRecord": "764336"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739558"
+      "sourceRecord": "764337"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739559"
+      "sourceRecord": "764338"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739560"
+      "sourceRecord": "764339"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739561"
+      "sourceRecord": "764340"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739562"
+      "sourceRecord": "764341"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739563"
+      "sourceRecord": "764343"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739564"
+      "sourceRecord": "764344"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739565"
+      "sourceRecord": "764345"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739566"
+      "sourceRecord": "764346"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739567"
+      "sourceRecord": "764347"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739568"
+      "sourceRecord": "764348"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739569"
+      "sourceRecord": "764349"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739570"
+      "sourceRecord": "764350"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739571"
+      "sourceRecord": "764351"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739572"
+      "sourceRecord": "764352"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739573"
+      "sourceRecord": "764353"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739574"
+      "sourceRecord": "764354"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739575"
+      "sourceRecord": "764355"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "739576"
+      "sourceRecord": "764356"
     },
     {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739581"
+      "reason": "Not operational",
+      "sourceRecord": "764357"
     },
     {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739587"
+      "reason": "Not operational",
+      "sourceRecord": "764358"
     },
     {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739589"
+      "reason": "Not operational",
+      "sourceRecord": "764359"
     },
     {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739608"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739609"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739610"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739612"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739619"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739627"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739628"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739629"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739630"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739641"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739662"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739687"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739692"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739699"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739700"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739703"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "739710"
+      "reason": "Not operational",
+      "sourceRecord": "764360"
     }
   ],
   "id": "dc",
-  "rowCount": 336,
+  "rowCount": 335,
   "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/43"
 }

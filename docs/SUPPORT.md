@@ -1,6 +1,21 @@
-# Supported iOS versions and iPhones
+# Road Notice support and compatibility
 
-Road Notice **1.0.4 requires iOS 17.0 or later** and is available free on the [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105). The supported release families are iOS 17, 18, 26 and 27. There is no Apple Intelligence requirement. The iOS 17 minimum was introduced in 1.0.2 (10); earlier binaries required iOS 27. See [release status](RELEASE.md).
+Road Notice **1.0.8 requires iOS 17.0 or later** and is available free on the [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105). The supported release families are iOS 17, 18, 26 and 27. There is no Apple Intelligence requirement. See the [release record](RELEASE.md).
+
+## Camera database updates
+
+Version 1.0.8 fixes a timeout that could leave an older list on the phone. While parked and online, open Road Notice, go to **Settings → Camera database** and tap **Update now**.
+
+- **Last checked** shows the most recent successful check, even if the phone already had the latest list.
+- **Published** shows when the installed list was created. It can stay the same after an update check. The app and the camera list have separate release schedules.
+
+If a check fails, the saved list remains available offline. Retry on a stable connection. If the error persists, use **Report a problem** and include the error and both dates if available. Reports are public. Leave out your route and personal details.
+
+## Quiet below speed limit
+
+With Quiet on, a speed-camera approach stays quiet at or below a usable limit when the phone has a reliable speed reading. In 1.0.8, a limit checked in person stays active after 30 days. New evidence can change it or put it on hold. Limits from automated sources still have freshness checks.
+
+An uncertain speed, a missing limit or a lower limit in the database can explain an unexpected siren. Quiet leaves red-light and combined cameras enabled. While parked, check the **Alert log** for any limit recorded with the notification. Follow posted signs. See [how Quiet works](SPEED-CHECK.md).
 
 ## Supported models
 
@@ -32,7 +47,7 @@ Continuous location monitoring uses battery. Low Power Mode does not turn monito
 
 ## Toolchain
 
-Version 1.0.2 uses Xcode 26.6 / iOS 26.5 SDK with an iOS 17.0 deployment target. The SDK and the minimum OS are different settings: building with a newer SDK does not require users to install that SDK's OS version. The generated Xcode project and Swift package both target iOS 17, and bundle validation checks the minimum against `project.yml`.
+Build 21 was archived with Xcode 27.2. The generated Xcode project and Swift package both target iOS 17, and bundle validation checks the minimum against `project.yml`.
 
 App Store validation, Apple processing, TestFlight availability and physical acceptance are separate release gates. See [Apple's Xcode requirements](https://developer.apple.com/xcode/system-requirements).
 

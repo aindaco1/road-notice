@@ -1,5 +1,7 @@
 # App Store listing and submission history
 
+**Road Notice 1.0.8 (21)** · [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105) · [Release highlights](https://finemenot.xyz/#release). The entries below record submission events and the copy provided to Apple.
+
 ## 1.0.8 (21) submission — December 14, 2026
 
 Apple confirmed [one item submitted](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/3a368b62-d420-4000-b3b5-87117396e22a) at 11:47 a.m. MST. The item was **Waiting for Review**. The existing automatic release setting and immediate rollout to all users remained selected.
@@ -14,10 +16,7 @@ The reviewer instructions cover Update now in Settings, the difference between P
 
 ## 1.0.7 release copy — November 4, 2026
 
-**1.0.7 (20) is submitted for App Review.** Apple confirmed “1 Item Submitted”
-on November 4. See the [submission and release record](RELEASE.md).
-Version 1.0.6 remains Ready for Distribution; submission does not establish
-approval or public availability of the update.
+Apple confirmed submission of **1.0.7 (20)** on November 4. Version 1.0.7 was Ready for Distribution by the time 1.0.8 was submitted. See the [release record](RELEASE.md).
 
 Quiet now stays silent at or below a usable speed limit. Road-aware approaches
 keep working when database source checks are overdue, and a brief loss of travel

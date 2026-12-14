@@ -1,5 +1,7 @@
 # Release and distribution
 
+The current release is **Road Notice 1.0.8 (21)** for iPhone on iOS 17 or later. See the [release notes](../CHANGELOG.md), [update instructions](SUPPORT.md#camera-database-updates) and [test results](TESTING.md). The dated entries below record the state at each submission.
+
 ## 1.0.8 (21) App Review submission — December 14, 2026
 
 Apple accepted the upload with symbols at 11:35 a.m. MST and processed build
@@ -52,15 +54,22 @@ The local Swift update test installed the live v2 database over the November 3
 cache in 6.8 seconds, reopened it and completed another check. The downloaded
 v2 SHA-256 was `be58b65979e5021673efecffe52a854cecc55fa84a8b4957c5cb5583e1d2998e`.
 
+The [1.0.8 website deployment](https://github.com/aindaco1/road-notice/actions/runs/49366187126) added [update troubleshooting](https://finemenot.xyz/#updates). The [post-deployment check](https://github.com/aindaco1/road-notice/actions/runs/49366670860) verified the page and both feeds. The snapshot versions and record counts stayed the same.
+
+### Local development and cleanup — December 14
+
+The signed 1.0.8 archive and matching symbols passed verification after cleanup. It was the only full Road Notice archive present. Earlier archive paths below are historical. Compare the bundled database to the December 7 immutable snapshot identified above when checking this archive. The weekly publisher updates the `cameras.json` alias independently.
+
+The main checkout retains the development project, pinned support package, test fixtures, immutable snapshots, release receipts and available crash symbols. The two merged, detached checkouts and superseded local build products went to Trash. November’s release and cleanup records are now under `work/release20/` and `work/cleanup-2026-11-04/` in the main checkout. The local move inventory and removed Actions artifact IDs are in `work/cleanup-2026-12-14/`. The merged branch for [PR #8](https://github.com/aindaco1/road-notice/pull/8) was removed. Published releases and TestFlight builds were left intact.
+
 ## 1.0.7 (20) App Review submission — November 4, 2026
 
-**Road Notice 1.0.7 (20) is submitted for App Review.** Apple confirmed
+Apple confirmed the submission of **Road Notice 1.0.7 (20)** with
 “1 Item Submitted” on November 4. The
 [submission](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/3f741866-2eff-4c07-8019-f2f4bf53c6fd)
 contains standard build `fa8bc4b3-b97d-4242-9d64-5542016270ad`.
 Apple validated the binary, confirmed symbols are included and non-exempt
-encryption is not used, and accepted the version for submission. Approval and
-public App Store availability remain pending; 1.0.6 remains Ready for Distribution.
+encryption is not used, and accepted the version for submission. Version 1.0.7 was Ready for Distribution by December 14.
 
 The saved description, What's New and review notes cover Quiet at or below a
 usable limit, persistent road zones, expanded road/direction checks, 701 mapped

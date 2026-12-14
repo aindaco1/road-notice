@@ -52,4 +52,8 @@ by older validators. Both feeds are produced together from the same camera data.
 
 ## November 3 correction
 
-The October 28 regressions and implementation evidence are in [ALERT-FIXES.md](ALERT-FIXES.md). The wire field `validUntil` is retained for compatibility, but is now a source-review deadline, not a runtime geometry cutoff. Earlier binaries still enforce the old cutoff and need an app update. Speed-limit and mobile-camera expiration rules are separate and unchanged.
+The October 28 regressions and implementation evidence are in [ALERT-FIXES.md](ALERT-FIXES.md). Starting in 1.0.7, the road zone’s `validUntil` schedules a source review. The app continues using the validated geometry after that date. Earlier binaries still enforce the old cutoff.
+
+## Speed limits in 1.0.8
+
+Road geometry and [speed-limit evidence](SPEED-CHECK.md) have separate review rules. Field-verified limits remain active until new evidence changes or challenges them. Automated speed-limit sources and mobile camera records retain their expiry rules.

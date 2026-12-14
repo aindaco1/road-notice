@@ -27,7 +27,15 @@ All 40 current city-listed approaches are represented: 20 matched camera points 
 6. Failed, malformed, rollback or >25% source-count-drop responses retain the last good input. The phone verifies a SHA-256 manifest and schema before atomically replacing its offline database; it keeps a backup and bundled fallback.
 7. “Possible speed camera” means an identified deployment area with uncertain equipment presence or a documented fixed-camera site whose exact device point is unverified. Approximate fixed-site areas must follow reviewed road geometry, explicitly say approximate area, retain official direction evidence, and explain the chosen extent. A guessed point is never published as an exact camera. Sites without a defensible road segment remain excluded.
 
-The engine filters accuracy, freshness, movement, approaching direction and repeat encounters. It uses a spatial index and one geometry matcher for points and corridors. The development candidate adds optional, source-connected road zones with separate lateral and along-road checks, plus nearby alternatives. The first rollout covers 54 reviewed metro approaches; missing or expired zones retain existing behavior. This is not full road/lane map matching. See [road-zone evidence, limits and coverage](ROAD-ZONES.md).
+The engine filters accuracy, freshness, movement, approaching direction and repeat encounters. It uses a spatial index and one geometry matcher for points and corridors. When a camera has a [road zone](ROAD-ZONES.md), the app also checks distance along and across that road and considers nearby alternatives. Validated zones keep working offline and after the source review date. Cameras without a zone use the point or corridor matcher.
+
+## Camera updates in 1.0.8
+
+Road Notice reads the [v2 manifest](https://finemenot.xyz/data/v2/manifest.json). The [original feed](https://finemenot.xyz/data/manifest.json) supports versions before 1.0.6. Both come from the same published snapshot. The original feed labels speed-camera polylines as possible speed cameras so older validators can read them. Each manifest gives the filename and SHA-256 digest for its own version.
+
+Build 21 [streams the download](../App/CameraStore.swift) off the main actor to avoid a timeout when reading a large list. The 20-second inactivity and 45-second resource timeouts still apply. The app requires a successful HTTPS response on the same host, limits the manifest to 100,000 bytes and the snapshot to 20,000,000 bytes, and checks the digest, version, record count and snapshot before installation. A failed update leaves the saved list in place. See [how to check an update](SUPPORT.md#camera-database-updates).
+
+The [speed check](SPEED-CHECK.md) keeps a field-verified limit active until later evidence changes or challenges it. A new publication preserves the observation date. Automated sources still have expiry rules.
 
 ## Publishing
 
@@ -43,12 +51,7 @@ Review the public source and geometry, update `Data/Overrides/metro.json`, add a
 
 ## Coors correction — September 14, 2026
 
-**October 1 update:** the owner confirmed both cameras and the posted 45 mph limit
-in field testing. Build 15 classifies both as speed cameras, preserving their IDs,
-road areas and road zones. [Field evidence](COORS-FIELD-VERIFICATION.md) supplies
-the dated speed-limit observations. Speed-camera polylines are accepted by build
-15's validator; older apps reject this snapshot and retain their last good data.
-This candidate stays on its private channel pending public release coordination.
+**December 14 update.** The v2 feed classifies both directions as speed cameras and preserves their reviewed road areas and identifiers. Version 1.0.8 uses the [November 3 observations](COORS-FIELD-VERIFICATION.md) of 45 mph in both directions beyond the December 3 review date. The December clarification confirmed the original reading without adding a new observation. The following paragraphs describe the initial September correction.
 
 The city lists Coors north of St. Joseph in both directions (entries 37/38, dated July 29, 2026). Those entries were inventoried but had no accepted geometry, so earlier bundles omitted them. This is a plausible explanation for the reported missed warning north of I-40, although the exact device passed has not been established.
 
@@ -66,4 +69,4 @@ Regression checks require one published record for every city inventory approach
 
 ## Agency source expansion
 
-The September 14 expansion adds 876 records, for 2,653 total. Eight source adapters preserve active status, monitored direction and provenance. `Data/Overrides/agency-aliases.json` holds explicit reviewed identity matches; missing records are retained pending retirement evidence. [Metro coverage and maintenance](METRO-COVERAGE.md) documents the five top-20 MSAs with new coordinate ingestion and the gaps in the other fifteen. [Optional speed check](SPEED-CHECK.md) is a follow-up specification, not an enabled feature.
+The September 14 expansion added 876 records, for 2,653 total at that time. Eight source adapters preserve active status, monitored direction and provenance. `Data/Overrides/agency-aliases.json` holds explicit reviewed identity matches. Missing records are retained pending retirement evidence. [Metro coverage and maintenance](METRO-COVERAGE.md) documents the five top-20 MSAs with new coordinate ingestion and the gaps in the other fifteen. See the [current speed-limit coverage](../Data/Review/speed-limit-coverage.md).

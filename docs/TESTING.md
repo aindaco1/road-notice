@@ -1,5 +1,14 @@
 # Test and acceptance record
 
+## 1.0.8 (21) camera updates and Quiet — December 14, 2026
+
+All 48 Swift package tests, 98 pipeline tests and five road-extract tests passed. Both iOS 18.0 and 27.0 passed 18 app tests, including a 15 MB transfer and rejection of a bad checksum.
+
+- **Upgrade from an older list.** A separate iOS 18.0 simulator test installed 2,922 records over the November 3 list of 2,728 in 19.9 seconds. It verified the backup, reopened the saved list and checked again. A local Swift test using the December 14 production feed completed the upgrade in 6.8 seconds.
+- **Field evidence.** Replays in both directions on Coors used the November 3 observation of 45 mph, including 180 days after publication. At 40, 44 and 45 mph the siren stayed quiet with reliable speed. At 46 mph or with unknown accuracy it sounded. Tests also covered the older feed with an observation but no selected limit.
+
+For a physical check, park, tap **Update now** and confirm **Last checked** advances. Repeat with the same list and confirm **Published** stays the same. Check offline reopening with the saved list. Physical iPhone and road acceptance for this release remain open. See the [release verification](RELEASE.md#verification).
+
 ## 1.0.7 (20) alert corrections — November 3, 2026
 
 **96 Python pipeline tests, five regional-extract tests, 46 Swift package tests (40 camera + six support),

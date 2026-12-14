@@ -5,6 +5,8 @@ DerivedData/
 *.ipa
 *.dSYM/
 *.xcresult/
+*.xctestproducts/
+.wrangler/
 xcuserdata/
 .env
 .env.*

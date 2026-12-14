@@ -6,12 +6,12 @@ The current database enriches existing camera identities with agency camera limi
 
 ## What can silence a siren
 
-The existing app requires a usable GPS fix no more than three seconds old, a measured nonnegative speed, speed uncertainty of 0–2 m/s, and an unexpired approved value. Measured speed must be **at or below** that value. The uncertainty gate determines whether the measurement is usable; it no longer adds a margin to the posted threshold. Displacement-derived speed cannot suppress a warning. Accelerating before reaching the camera can still trigger its siren; a quiet approach does not consume its alert cooldown.
+The existing app requires a usable GPS fix no more than three seconds old, a measured nonnegative speed, speed uncertainty of 0–2 m/s, and an approved value that is still active. Measured speed must be **at or below** that value. The uncertainty gate determines whether the measurement is usable; it no longer adds a margin to the posted threshold. Displacement-derived speed cannot suppress a warning. Accelerating before reaching the camera can still trigger its siren; a quiet approach does not consume its alert cooldown.
 
 An approved value has one of five evidence bases:
 
 - **Agency posted:** a current camera-ID or exact reviewed location join to an agency's posted-limit field/table.
-- **Field verified:** a dated observation of the posted limit for one reviewed approach, with source and evidence retained. It expires after 30 days and is not renewed by publishing. The November 3 Coors northbound/southbound observations are 45 mph; see [field verification](COORS-FIELD-VERIFICATION.md).
+- **Field verified:** a dated observation of the posted limit for one reviewed approach, with source and evidence retained. It remains active until new evidence changes or challenges it. Publication preserves the original observation date. The November 3 Coors northbound/southbound observations are 45 mph; see [field verification](COORS-FIELD-VERIFICATION.md).
 - **OSM posted:** an explicit numeric maxspeed on the camera or its enforcement relation. Bare OSM numbers mean km/h; explicit mph remains mph.
 - **Road matched:** an estimate from the named, aligned monitored road or explicit OSM membership. This is not a field-verified sign reading. NMDOT's unit is recorded as an inference from its US roadway/HPMS convention, rather than asserted as an explicit field declaration.
 - **Conservative lower bound:** the minimum of fully parsed alternatives or an established reduced school/park limit. For example, a school camera with a 20 mph reduced limit can use 20 throughout the day; this does not assert that its beacon is on. Conflicting credible 30/35 mph values use a 30 mph bound, not an asserted 35 mph limit.
@@ -28,7 +28,11 @@ Fresh direct OSM ways supersede older OSM-derived Overture mirrors. Mirrors are 
 
 GitHub Actions queries agency pages/feeds, camera-local OSM roads, NMDOT, Seattle and NYC streets on **Sunday at 21:00 America/Denver**, before Monday's midnight publication. It also checks Overture's latest public release and rebuilds resumable regional camera-local extracts when the release or camera geometry changes. Each region keeps its own evidence date; failed regions cannot discard successful ones. Overture releases are monthly; weekly checks do not invent weekly map observations. Requests contain public camera coordinates only.
 
-Limits expire 30 days after their evidence check. Overture additionally has a hard expiry 45 days after its release date. Source edit dates, release dates and source lineage remain in the evidence report: a successful download is not a new sign inspection. Failed, incomplete, rate-limited or suspiciously smaller responses retain the last successful source without advancing its date. Acquisition has time, response-size, memory and scratch-disk limits; the maintenance report records failures and backoff.
+**Field observations.** A reviewed approach carries a dated `speedLimitObservation` with a `field/` source ID, HTTPS evidence link, description, value and unit. The publisher keeps the exact date and selects the field value when other evidence is missing, stale or agrees. A higher automated value prompts review and cannot raise the threshold. A credible lower value limits suppression to the lower bound while that source remains current. An unresolved variable or conditional limit prevents suppression.
+
+The publisher records lower or unresolved evidence in `fieldLimitHolds` in the publisher state. A failed or stale source check cannot restore the old higher value. The maintenance queue flags the approach for review. A newer dated field observation can replace the old one once the conflict is resolved. Removing the observation from the override withdraws that field value.
+
+**Automated sources.** Agency, OSM, road-matched and conservative bounds expire 30 days after their evidence check. Overture additionally has a hard expiry 45 days after its release date. Source edit dates, release dates and source lineage remain in the evidence report: a successful download is not a new sign inspection. Failed, incomplete, rate-limited or suspiciously smaller responses retain the last successful source without advancing its date. Acquisition has time, response-size, memory and scratch-disk limits; the maintenance report records failures and backoff.
 
 Chicago's current school/park policy was also reviewed in the browser because its automated code endpoint returned HTTP 403. The recorded review date is not renewed by a failed fetch; that policy will expire if regular retrieval remains unavailable. HPMS timed out during repeated probes, and Mapillary sign-feature access needs authenticated API access; neither is silently represented as an active fallback.
 
@@ -38,7 +42,9 @@ Albuquerque city currently has two unresolved areas: southbound Carlisle between
 
 Build 7 already decodes these optional `speedLimit` values and ignores the added evidence metadata. `conditional: false` describes an unconditional **suppression bound** when `semantics` is `conservative-suppression-bound`; it does not claim the original posted limit is unconditional. Unknown actual conditions are never sent to the app as an approved higher limit.
 
-No new TestFlight binary is required for this data update. Open Settings and tap **Update now** to download it. Offline operation uses the downloaded snapshot. A phone that has not downloaded it still has its previous coverage.
+Version **1.0.8 (21)** is required for persistent field limits. Schema 1 retains `validUntil` so older apps can still read the feed and apply their original expiry rule. For approved `field-verified` limits with a field source ID, build 21 treats that date as a review date. Other limits still expire. Temporary camera deadlines are separate.
+
+Older feeds such as December 7 could retain a reviewed observation after dropping the selected limit. Build 21 can recover it when no selected limit is present. A published selection always wins, even when that selection has expired. The revised publisher omits rejected observations from the public camera record so the fallback cannot undo a conflict decision. The evidence ledger retains the candidates for review.
 
 Pipeline tests exercise units, variable/conditional values, source expiry/removal/movement, street names, direction, grade separation, ambiguous parallel roads, full corridors, conflicting values and separate identities. Swift tests decode the actual published snapshot with the app's current schema and verify that red-light/combined cameras remain unsuppressed. These checks do not replace real-device driving/audio acceptance.
 

@@ -232,7 +232,9 @@ def publish(root, now, fetched=None):
     source_version = '-'.join(d['osm3s']['timestamp_osm_base'] for d in documents)
     complete = all(r['status'] == 'downloaded' for r in (fetched or [])) and source_version != prior_state.get('sourceVersion')
     records, state, review = reconcile(records, overrides, previous, prior_state, now, complete)
-    records, limit_sources, limit_report = enrich(root, records, documents, now)
+    holds = prior_state.get('fieldLimitHolds', {})
+    records, limit_sources, limit_report = enrich(root, records, documents, now, field_holds=holds)
+    if holds: state['fieldLimitHolds'] = holds
     records = enrich_zones(root, records, now)
     validate(records); issues += review
     coverage_report(root, records, now)

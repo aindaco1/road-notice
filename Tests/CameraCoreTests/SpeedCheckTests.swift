@@ -89,3 +89,54 @@ private func fix(speed: Double = 10, uncertainty: Double? = 0.5, age: Double = 0
         #expect(!SpeedCheck.shouldSuppress(camera, fix: observed(40, uncertainty: nil), now: snapshot.generatedAt))
     }
 }
+
+@Test func onlyReviewedFieldLimitsSurviveTheirReviewDate() throws {
+    let observed = now.addingTimeInterval(-730 * 86400)
+    func old(_ basis: String?, source: String = "field/test/nb", conditional: Bool = false) -> SpeedLimit {
+        SpeedLimit(value: 45, unit: "mph", sourceID: source, verifiedAt: observed,
+                   validUntil: observed.addingTimeInterval(30 * 86400), conditional: conditional, basis: basis)
+    }
+    let field = old("field-verified")
+    #expect(field.metersPerSecond(at: field.validUntil) == 45 * 0.44704)
+    #expect(field.metersPerSecond(at: now) == 45 * 0.44704)
+    #expect(field.metersPerSecond(at: observed.addingTimeInterval(-1)) == nil)
+    for stale in [old(nil), old("agency-posted"), old("road-matched"), old("osm-posted"),
+                  old("conservative-lower-bound"), old("field-verified", source: "agency/test"),
+                  old("field-verified", conditional: true)] {
+        #expect(stale.metersPerSecond(at: now) == nil)
+    }
+    let roundTrip = try JSONDecoder().decode(SpeedLimit.self, from: JSONEncoder().encode(field))
+    #expect(roundTrip == field)
+}
+
+@Test func legacyObservationCannotOverrideReplacementOrExpiredBound() throws {
+    let observation: [String: Any] = [
+        "value": 45, "unit": "mph", "sourceID": "field/test/nb", "sourceURL": "https://example.org/field",
+        "evidence": "Approach sign", "verifiedAt": "2024-01-01T00:00:00Z"
+    ]
+    func decode(_ raw: [String: Any]?, selected: SpeedLimit? = nil) throws -> Camera {
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        var record = try #require(JSONSerialization.jsonObject(with: encoder.encode(camera(limit: selected))) as? [String: Any])
+        record["speedLimitObservation"] = raw
+        let decoder = JSONDecoder()
+        decoder.dateDecodingStrategy = .iso8601
+        return try decoder.decode(Camera.self, from: JSONSerialization.data(withJSONObject: record))
+    }
+    let legacy = try decode(observation)
+    #expect(legacy.speedLimit?.isFieldVerified == true)
+    #expect(SpeedCheck.shouldSuppress(legacy, fix: fix(speed: 45 * 0.44704), now: now))
+    #expect(!SpeedCheck.shouldSuppress(legacy, fix: fix(speed: 45.01 * 0.44704), now: now))
+    #expect(!SpeedCheck.shouldSuppress(legacy, fix: fix(uncertainty: nil), now: now))
+    for change: [String: Any] in [["conditional": true], ["sourceID": "osm/node/1"], ["evidence": ""],
+                                 ["sourceURL": ""], ["unit": "knots"], ["verifiedAt": "2099-01-01T00:00:00Z"]] {
+        let invalid = try decode(observation.merging(change) { _, new in new })
+        #expect(!SpeedCheck.shouldSuppress(invalid, fix: fix(), now: now))
+    }
+    let withdrawn = try decode(nil)
+    #expect(withdrawn.speedLimit == nil)
+    let changed = try decode(observation, selected: limit(35))
+    #expect(!SpeedCheck.shouldSuppress(changed, fix: fix(speed: 40 * 0.44704), now: now))
+    let expired = try decode(observation, selected: limit(35, expiry: now))
+    #expect(!SpeedCheck.shouldSuppress(expired, fix: fix(), now: now))
+}

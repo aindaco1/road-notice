@@ -293,7 +293,7 @@ final class MonitoringWakeTests: XCTestCase {
                 let defaults = try XCTUnwrap(UserDefaults(suiteName: suite))
                 defaults.set(true, forKey: "warnings.enabled")
                 let source = Source(), presenter = Presenter(), clock = Clock()
-                clock.date = try XCTUnwrap(store.snapshot?.generatedAt)
+                clock.date = try XCTUnwrap(store.snapshot?.generatedAt).addingTimeInterval(180 * 86400)
                 let controller = MonitoringController(store: store, presenter: presenter, defaults: defaults,
                     locationService: source, now: { clock.date })
                 controller.start()

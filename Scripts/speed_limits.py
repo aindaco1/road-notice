@@ -86,7 +86,9 @@ def tag_limit(tags):
 
 
 def fresh(at,now,days=30):
-    try:return dt.timedelta(0)<=now-dt.datetime.fromisoformat(at.replace('Z','+00:00'))<dt.timedelta(days=days)
+    try:
+        age=now-dt.datetime.fromisoformat(at.replace('Z','+00:00'))
+        return age>=dt.timedelta(0) and (days is None or age<dt.timedelta(days=days))
     except (ValueError,AttributeError,TypeError):return False
 
 
@@ -313,7 +315,8 @@ def road_candidates(camera,index,now):
     return list({(x['sourceID'],x['value'],x['unit']):x for x in result}.values()),reasons
 
 
-def enrich(root,records,documents,now):
+def enrich(root,records,documents,now,field_holds=None):
+    if field_holds is None:field_holds={}
     nodes={};rechecks={}
     for d in documents:
         for e in d['elements']:
@@ -333,13 +336,19 @@ def enrich(root,records,documents,now):
     for c in records:
         c.pop('speedLimitEvidenceIDs',None)
         c.pop('speedLimit',None)  # Recompute; removed/changed evidence must not survive as approval.
+        # Older snapshots included the observation even when the selected
+        # limit had aged out. Never expose a rejected observation as a fallback.
+        observation=c.pop('speedLimitObservation',None) or {}
         if c['kind'] not in SPEED_KINDS:continue
         candidates=[];blocks=[]
-        observation=c.get('speedLimitObservation',{})
         observed=numeric(observation.get('value'),observation.get('unit'))
-        if observed and observation.get('sourceID') and observation.get('sourceURL') and observation.get('evidence'):
-            candidates.append(evidence(observed,observation['sourceID'],observation['sourceURL'],
-                observation.get('verifiedAt'),'field-verified',observation['evidence']))
+        field=None
+        if (observed and observation.get('conditional',False) is False and observation.get('unit')==observed['unit']
+            and re.fullmatch(r'field/\S+',observation.get('sourceID') or '')
+            and (observation.get('sourceURL') or '').startswith('https://') and (observation.get('evidence') or '').strip()):
+            field=evidence(observed,observation['sourceID'],observation['sourceURL'],
+                observation.get('verifiedAt'),'field-verified',observation['evidence'])
+            candidates.append(field)
         for sid in c['sourceIDs']:
             e=nodes.get(sid)
             if not e or e['type']=='way':continue
@@ -392,19 +401,43 @@ def enrich(root,records,documents,now):
         candidates+=nearby
         if 'Matched road has unresolved conditional/variable limit' in road_blocks:
             blocks.append('Matched road has unresolved conditional/variable limit')
-        active=[x for x in candidates if fresh(x.get('checkedAt'),now)]
+        active=[x for x in candidates if fresh(x.get('checkedAt'),now,days=None if x is field else 30)]
         reasons=sorted(set(blocks+road_blocks))
         # Unknown conditional/variable camera tags block even otherwise valid roads.
         eligible=active if not blocks else []
         # School camera metadata must never be replaced with a higher ordinary-road limit.
         known_school=agency_source in ('seattle','arlington','chicago-speed') or (agency_source=='tacoma' and not candidate) or (candidate or {}).get('conditional')
         if known_school and not any(x['basis']=='conservative-lower-bound' for x in active):eligible=[];reasons.append('School limit evidence unavailable')
+        field_review=None
+        if field and field in active:
+            # A lower bound or unresolved condition must not disappear merely
+            # because a later automated source check fails or ages out.
+            key=c['id']
+            if not eligible or any(mps(x)<mps(field) for x in eligible):
+                field_holds[key]=max(field_holds.get(key,''),field['checkedAt'])
+            elif field_holds.get(key,'')>=field['checkedAt']:
+                eligible=[]
+                reasons.append('Field observation needs review after conflicting evidence')
+            else:
+                field_holds.pop(key,None)
+            if key in field_holds:
+                field_review='Conflicting speed-limit evidence. Review the field observation from '+field_holds[key]
         selected=None
         if eligible:
-            selected=min(eligible,key=lambda x:(mps(x),x['sourceID'])).copy()
+            selected=min(eligible,key=lambda x:(mps(x),x is not field,x['sourceID'])).copy()
             different=len({round(mps(x),2) for x in eligible})>1
-            if different:selected['basis']='conservative-lower-bound';selected['reason']+='; lower of credible alternatives'
-            at=selected['checkedAt'] if selected['basis']=='field-verified' else min(x['checkedAt'] for x in eligible)
+            if different and selected['basis']!='field-verified':
+                selected['basis']='conservative-lower-bound';selected['reason']+='; lower of credible alternatives'
+            # Keep the schema-1 date for old clients. For field evidence it is
+            # a review date. Mixed bounds depend on the expiring sources.
+            if selected['basis']=='field-verified':
+                # A higher automated value cannot increase the confirmed
+                # threshold or move its observation date forward.
+                at=field['checkedAt']
+                c['speedLimitObservation']=observation
+                if different:field_review='Higher automated limit needs field review'
+            else:
+                at=min(x['checkedAt'] for x in eligible if x is not field)
             end=dt.datetime.fromisoformat(at.replace('Z','+00:00'))+dt.timedelta(days=30)
             expiry=min([stamp(end)]+[x['expiresAt'] for x in eligible if x.get('expiresAt')])
             c['speedLimit']={k:selected[k] for k in ('value','unit','sourceID','basis')}
@@ -422,6 +455,7 @@ def enrich(root,records,documents,now):
         ledger.append({'id':c['id'],'label':c['label'],'kind':c['kind'],
             'status':'eligible' if selected else ('candidate-only' if candidates else 'unknown'),
             'selected':selected,'candidates':candidates,'unavailableReasons':reasons})
+        if field_review:ledger[-1]['fieldReview']=field_review
     counts=collections.Counter(row['status'] for row in ledger)
     bases=collections.Counter(row['selected']['basis'] for row in ledger if row['selected'])
     report={'generatedAt':stamp(now),'totalCameras':len(records),'speedCameras':len(ledger),

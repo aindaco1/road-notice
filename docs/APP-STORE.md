@@ -1,5 +1,15 @@
 # App Store listing and submission history
 
+## 1.0.8 (21) draft
+
+### What's New
+
+Fixed a timeout that could prevent camera database updates. Quiet below speed limit now keeps using field-verified limits after 30 days. You’ll still get a warning when your speed is uncertain or above the limit.
+
+### Review notes
+
+Open Settings and tap Update now. A successful check updates Last checked. Published shows when the database was generated and stays the same when the installed copy is current. No account is required. This update keeps the existing permissions and privacy practices.
+
 ## 1.0.7 release copy — November 4, 2026
 
 **1.0.7 (20) is submitted for App Review.** Apple confirmed “1 Item Submitted”

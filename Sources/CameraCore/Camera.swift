@@ -35,8 +35,38 @@ public struct Camera: Codable, Identifiable, Hashable, Sendable {
     public let sourceIDs: [String]
     public let evidence: String
     public let validUntil: Date?
-    public let speedLimit: SpeedLimit?
+    private let publishedSpeedLimit: SpeedLimit?
+    private let speedLimitObservation: FieldObservation?
     public let roadZone: RoadZone?
+
+    private enum CodingKeys: String, CodingKey {
+        case id, siteID, label, kind, geometry, travelBearing, sourceIDs, evidence, validUntil, roadZone
+        case publishedSpeedLimit = "speedLimit"
+        case speedLimitObservation
+    }
+
+    public var speedLimit: SpeedLimit? {
+        // Older feeds dropped the selected limit after 30 days but kept the
+        // reviewed observation. A publisher decision always takes precedence.
+        if let publishedSpeedLimit { return publishedSpeedLimit }
+        guard kind == .speed || kind == .possibleSpeed else { return nil }
+        return speedLimitObservation?.limit
+    }
+
+    private struct FieldObservation: Codable, Hashable, Sendable {
+        let value: Double
+        let unit, sourceID, sourceURL, evidence: String
+        let verifiedAt: Date
+        let conditional: Bool?
+
+        var limit: SpeedLimit? {
+            guard conditional != true, !evidence.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty,
+                  let url = URL(string: sourceURL), url.scheme == "https", url.host != nil else { return nil }
+            let result = SpeedLimit(value: value, unit: unit, sourceID: sourceID, verifiedAt: verifiedAt,
+                                    validUntil: verifiedAt.addingTimeInterval(30 * 86400), basis: "field-verified")
+            return result.isFieldVerified ? result : nil
+        }
+    }
 
     public init(id: String, siteID: String? = nil, label: String, kind: CameraKind,
                 geometry: [Coordinate], travelBearing: Double? = nil,
@@ -45,7 +75,8 @@ public struct Camera: Codable, Identifiable, Hashable, Sendable {
         self.id = id; self.siteID = siteID ?? id; self.label = label; self.kind = kind
         self.geometry = geometry; self.travelBearing = travelBearing
         self.sourceIDs = sourceIDs; self.evidence = evidence; self.validUntil = validUntil
-        self.speedLimit = speedLimit
+        self.publishedSpeedLimit = speedLimit
+        self.speedLimitObservation = nil
         self.roadZone = roadZone
     }
 }

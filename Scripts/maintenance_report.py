@@ -12,6 +12,7 @@ def generate(root=ROOT):
     limit_fetch=read(root/'Data/Review/speed-limit-fetch.json',{})
     overture=read(root/'Data/Review/overture-fetch.json',{})
     items=[]
+    items += [{'id':row['id'],'reason':row['fieldReview']} for row in limits.get('records',[]) if row.get('fieldReview')]
     zones=read(root/'Data/Review/road-zone-coverage.json',{})
     acquisition=limit_fetch.get('directionalCoverage',{})
     if acquisition.get('complete',0)<acquisition.get('candidates',0):
@@ -47,7 +48,7 @@ def generate(root=ROOT):
         '| Census metro | Speed approaches | With limit/bound |','|---|---:|---:|']
     for m in metro.get('metros',[]):
         coverage_lines.append(f"| {m['name']} | {m.get('speedCameraApproaches',0)} | {m.get('withSuppressionLimit',0)} |")
-    coverage_lines+=['','Values are not field-verified sign readings. Agency camera values, OSM tags, matched-road estimates and conservative school/conflict bounds are distinct evidence categories in speed-limit-coverage.json. Red-light/combined cameras are excluded. Unknown, expired or unresolved variable limits continue warning.','']
+    coverage_lines+=['','Field-verified limits remain active until changed or challenged by other evidence. Agency camera values, OSM tags, matched-road estimates and conservative bounds retain their source deadlines. Red-light and combined cameras always warn. Unknown, expired or unresolved variable limits continue warning.','']
     (root/'Data/Review/speed-limit-coverage.md').write_text('\n'.join(coverage_lines))
     (root/'Data/Review/maintenance.md').write_text('\n'.join(lines))
     print(f'{len(items)} unresolved maintenance findings.')

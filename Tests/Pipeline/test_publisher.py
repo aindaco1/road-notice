@@ -2,6 +2,7 @@ import sys
 import pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / 'Scripts'))
 import csv, math, copy, datetime as dt, hashlib, importlib.util, json, pathlib, tempfile, unittest
+import maintenance_report
 spec = importlib.util.spec_from_file_location('publisher', pathlib.Path(__file__).resolve().parents[2] / 'Scripts/publish_cameras.py')
 p = importlib.util.module_from_spec(spec); spec.loader.exec_module(p)
 NOW = dt.datetime(2026, 9, 14, 7, tzinfo=dt.timezone.utc)
@@ -105,14 +106,37 @@ class PublisherTests(unittest.TestCase):
             # refreshes may regenerate current zones without moving the camera.
             self.assertEqual(field_verified[identifier]['roadZone'],old[identifier]['roadZone'])
             p.validate_zone(c['roadZone'])
-            # Pin the historical field edit, not a limit that can legitimately
-            # expire or be replaced by newer source evidence in current output.
+            # Pin the historical field edit. New evidence can replace it.
             observed=field_verified[identifier]['speedLimit']
             self.assertEqual(observed['value'],45)
             self.assertEqual(observed['unit'],'mph')
             self.assertEqual(observed['verifiedAt'],'2026-10-01T06:00:00Z')
             self.assertEqual(observed['basis'],'field-verified')
         p.validate(current['cameras'])
+
+    def test_conflicting_sign_evidence_survives_weekly_publication_until_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=pathlib.Path(tmp)
+            for name in p.QUERIES:
+                p.write(root/f'Data/Sources/osm-us-{name}.json',document([node(highway='speed_camera',maxspeed='35 mph')]))
+            approach=camera()
+            observation={'value':45,'unit':'mph','verifiedAt':'2025-01-01T00:00:00Z',
+                         'sourceID':'field/test/nb','sourceURL':'https://example.org/field','evidence':'Approach sign'}
+            approach['speedLimitObservation']=observation
+            p.write(root/'Data/Overrides/metro.json',{'cameras':[approach]})
+            first=p.publish(root,NOW)['cameras'][0]
+            self.assertEqual(first['speedLimit']['value'],35)
+            later=NOW+dt.timedelta(days=60)
+            held=p.publish(root,later)['cameras'][0]
+            self.assertNotIn('speedLimit',held)
+            self.assertNotIn('speedLimitObservation',held)
+            self.assertTrue(any(item['id']==approach['id'] for item in maintenance_report.generate(root)['items']))
+            observation.update(value=35,verifiedAt=p.stamp(later))
+            p.write(root/'Data/Overrides/metro.json',{'cameras':[approach]})
+            reviewed=p.publish(root,later+dt.timedelta(days=180))['cameras'][0]
+            self.assertEqual(reviewed['speedLimit']['verifiedAt'],p.stamp(later))
+            self.assertEqual(reviewed['speedLimit']['value'],35)
+            self.assertNotIn('fieldLimitHolds',p.read(root/'Data/Review/publisher-state.json'))
 
     def test_publication_is_immutable_and_checksum_matches(self):
         with tempfile.TemporaryDirectory() as tmp:

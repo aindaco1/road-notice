@@ -27,7 +27,10 @@ final class AppServices {
         func number(_ value: Double?, unit: String) -> String {
             value.map { String(format: "%.1f %@", $0, unit) } ?? "unavailable"
         }
-        let postedLimit = match.speedLimit.map { "\($0.value) \($0.unit) · \($0.sourceID) · expires \($0.validUntil.formatted())" } ?? "unknown"
+        let postedLimit = match.speedLimit.map { limit in
+            let date = limit.isFieldVerified ? "field verified \(limit.verifiedAt.formatted())" : "expires \(limit.validUntil.formatted())"
+            return "\(limit.value) \(limit.unit) · \(limit.sourceID) · \(date)"
+        } ?? "unknown"
         let refresh: String
         switch UIApplication.shared.backgroundRefreshStatus {
         case .available: refresh = "available"

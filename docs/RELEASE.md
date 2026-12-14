@@ -1,5 +1,29 @@
 # Release and distribution
 
+## 1.0.8 (21) local release candidate — December 14, 2026
+
+Prepared a signed iPhone archive with Xcode 27.2, minimum iOS 17.0 and the public
+`/data/v2/` feed. The archive includes the December 7 public snapshot
+`2026-12-07-cb3d88262c86-06e43e5e` with 2,922 records. It retains the November 3
+observations for both Coors approaches. No new sign inspection was recorded.
+The [listing copy](APP-STORE.md) is a draft. The app and revised publisher
+are local pending distribution and deployment.
+
+The update reader streams bytes outside the main actor. Request inactivity
+and resource timeouts remain 20 and 45 seconds. The size limits, same-host
+HTTPS check, checksum, snapshot validation, rollback check and atomic cache
+replacement remain in effect. [Field limits](SPEED-CHECK.md) now stay active
+past their review dates. The reader also supports the observation-only form
+in the December 7 feed.
+
+### Verification
+
+- All 48 Swift package tests, 98 pipeline tests and 5 road-extract tests passed.
+- iOS 18.0 passed 18 app tests and an additional live upgrade test in an isolated copy with the November 3 database. The update from 2,728 to 2,922 records took 19.9 seconds. The previous database was backed up, the downloaded copy reopened successfully, and a second check succeeded.
+- iOS 27.0 passed all 18 app tests with the December 7 bundle. Tests exercise a 15 MB transfer and checksum failure. Both directions on Coors stayed quiet at 40, 44 and 45 mph and warned at 46 mph or with unknown speed accuracy, 180 days after publication. Separate replays checked 25 mph and the former cutoff, including December 2028.
+- A local publication and staging run passed digest, record-count and approach checks for both feed formats. Both limits are 45 mph, dated November 3. A lower value or unresolved condition can prevent the previous higher value from returning after automated evidence expires.
+- Release bundle, signature and symbol checks passed. The binary and dSYM share UUID `42134EED-0125-3411-8180-EB2421F22F6D`. Build outside iCloud for reliable strict signature checks. Physical iPhone and on-road acceptance remain outstanding.
+
 ## 1.0.7 (20) App Review submission — November 4, 2026
 
 **Road Notice 1.0.7 (20) is submitted for App Review.** Apple confirmed
@@ -369,10 +393,14 @@ Use Xcode 26.6 or a newer compatible release toolchain. `project.yml` is the pro
 ```sh
 swift test
 python3 -m unittest discover -s Tests/Pipeline -v
+archive="$HOME/Library/Developer/Xcode/Archives/$(date +%F)/RoadNotice-$(date +%H%M%S).xcarchive"
 xcodebuild -project FineMeNot.xcodeproj -scheme FineMeNot \
   -configuration Release -destination 'generic/platform=iOS' \
-  -archivePath work/FineMeNot.xcarchive -allowProvisioningUpdates archive
-python3 Scripts/check_bundle.py work/FineMeNot.xcarchive/Products/Applications/FineMeNot.app --release
+  -derivedDataPath "$HOME/Library/Developer/Xcode/DerivedData/RoadNoticeRelease" \
+  -archivePath "$archive" -allowProvisioningUpdates archive
+app="$archive/Products/Applications/FineMeNot.app"
+python3 Scripts/check_bundle.py "$app" --release
+codesign --verify --deep --strict --verbose=2 "$app"
 ```
 
 Simulator and distribution builds must use the deployment target in `project.yml`; do not add a minimum-OS override. Increment the build number for each uploaded binary. Xcode's saved account may create/refresh team signing assets; credentials and provisioning files are never committed.

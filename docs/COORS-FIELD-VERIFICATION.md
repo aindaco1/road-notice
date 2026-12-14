@@ -18,10 +18,8 @@ the IDs is an identity key, not the current classification. Device coordinates
 were not surveyed; the labels continue to identify an approximate area.
 
 Each record carries a dated, approach-specific `speedLimitObservation` and
-`presenceVerifiedAt`. The speed-limit resolver accepts field observations through
-the same evidence, conflict and 30-day expiry rules as other limits. Republishing
-does not renew a field observation. Unknown speed, excessive GPS uncertainty,
-expired limits and speeds inside the existing uncertainty margin still warn.
+`presenceVerifiedAt`. The original release applied a 30-day expiry to the
+observations. Version 1.0.8 keeps reviewed limits active as described below.
 
 This is the owner's field report, not an independent survey or a measured battery
 test. It does not establish physical acceptance for other cities or devices.
@@ -41,3 +39,7 @@ show their saved speed-check limit to make the loaded data visible.
 ## November 3 confirmation and threshold correction
 
 The owner explicitly confirmed that **both Coors north of St. Joseph approaches remain posted at 45 mph**. New dated speed-limit observations use November 3, 2026 (00:00 MST / 07:00 UTC), retaining camera identities and warning-area geometry. This is a new owner observation, not an automatic extension of October evidence. The corrected Quiet rule suppresses usable measured speeds at or below 45 mph and warns above it; unknown/expired limits and unusable measurements still warn. Road geometry itself no longer stops working when a source recheck becomes due. See [the implementation record](ALERT-FIXES.md).
+
+## December 14 policy change
+
+The owner clarified the original recollection. The observation date stays November 3. Both approaches retain the confirmed **45 mph** value. Version 1.0.8 uses it past the December 3 review date, including from the December 7 database that retained the observations but omitted the selected limits. New evidence can still replace or suspend a limit. See [Quiet below speed limit](SPEED-CHECK.md).

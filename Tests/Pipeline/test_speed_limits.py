@@ -82,7 +82,7 @@ class Matching(unittest.TestCase):
         self.assertFalse(self.match([road(expiresAt='2026-09-01T00:00:00Z')])[0])
 
 class Enrichment(unittest.TestCase):
-    def test_field_observation_is_approach_specific_expires_and_respects_conflicts(self):
+    def test_field_observation_survives_review_without_changing_its_date(self):
         observation={'value':45,'unit':'mph','sourceID':'field/test/nb','sourceURL':'https://example.org/field',
                      'verifiedAt':AT,'evidence':'Owner verified posted limit for this approach'}
         with tempfile.TemporaryDirectory() as t:
@@ -94,16 +94,48 @@ class Enrichment(unittest.TestCase):
             self.assertEqual(out['speedLimit']['verifiedAt'],AT)
             self.assertEqual(out['speedLimit']['validUntil'],'2026-10-14T00:00:00Z')
             self.assertNotIn('speedLimit',self.run_enrich(camera(id='opposite'),{},root))
-            self.assertNotIn('speedLimit',self.run_enrich(copy.deepcopy(c),{},root,NOW+dt.timedelta(days=31)))
+            for age in (29,31,180,730):
+                later=self.run_enrich(copy.deepcopy(c),{},root,NOW+dt.timedelta(days=age))
+                self.assertEqual(later['speedLimit'],out['speedLimit'])
+                self.assertEqual(later['speedLimitObservation'],observation)
+            self.assertEqual(self.run_enrich(copy.deepcopy(c),{'maxspeed':'45 mph'},root)['speedLimit'],out['speedLimit'])
             self.assertNotIn('speedLimit',self.run_enrich(copy.deepcopy(c),{},root,NOW-dt.timedelta(days=2)))
             self.assertEqual(self.run_enrich(copy.deepcopy(c),{'maxspeed':'35 mph'},root)['speedLimit']['value'],35)
-            self.assertNotIn('speedLimit',self.run_enrich(copy.deepcopy(c),{'maxspeed':'signals'},root))
-            c['speedLimitObservation']['unit']='knots'
-            self.assertNotIn('speedLimit',self.run_enrich(c,{},root))
+            for tags,change in [({'maxspeed':'signals'},{}),({},dict(unit='knots')),({},dict(verifiedAt='invalid')),
+                                ({},dict(conditional=True)),({},dict(evidence='')),({},dict(sourceID='agency/test'))]:
+                rejected=self.run_enrich(camera(speedLimitObservation={**observation,**change}),tags,root)
+                self.assertNotIn('speedLimit',rejected)
+                self.assertNotIn('speedLimitObservation',rejected)
+            out.pop('speedLimitObservation')
+            self.assertNotIn('speedLimit',self.run_enrich(out,{},root))
 
-    def run_enrich(self,c,tags,root,now=NOW,roads=None):
+    def test_new_lower_evidence_prevents_old_field_limit_returning_after_source_expiry(self):
+        old={'value':45,'unit':'mph','sourceID':'field/test/nb','sourceURL':'https://example.org/field',
+             'verifiedAt':'2025-01-01T00:00:00Z','evidence':'Approach sign'}
+        holds={}
+        with tempfile.TemporaryDirectory() as t:
+            root=pathlib.Path(t)
+            higher=self.run_enrich(camera(speedLimitObservation=old),{'maxspeed':'55 mph'},root,holds=holds)
+            self.assertEqual(higher['speedLimit']['value'],45)
+            self.assertEqual(higher['speedLimit']['verifiedAt'],old['verifiedAt'])
+            c=self.run_enrich(camera(speedLimitObservation=old),{'maxspeed':'35 mph'},root,holds=holds)
+            self.assertEqual(c['speedLimit']['basis'],'conservative-lower-bound')
+            self.assertEqual(c['speedLimit']['value'],35)
+            self.assertEqual(c['speedLimit']['verifiedAt'],AT)
+            self.assertNotIn('speedLimitObservation',c)
+            later=NOW+dt.timedelta(days=90)
+            stale=self.run_enrich(camera(speedLimitObservation=old),{'maxspeed':'35 mph'},root,later,holds=holds)
+            self.assertNotIn('speedLimit',stale)
+            self.assertNotIn('speedLimitObservation',stale)
+            replacement={**old,'value':35,'verifiedAt':AT}
+            updated=self.run_enrich(camera(speedLimitObservation=replacement),{},root,later,holds=holds)
+            self.assertEqual(updated['speedLimit']['value'],35)
+            self.assertEqual(updated['speedLimit']['basis'],'field-verified')
+            self.assertFalse(holds)
+
+    def run_enrich(self,c,tags,root,now=NOW,roads=None,holds=None):
         docs=[{'osm3s':{'timestamp_osm_base':AT},'elements':[{'type':'node','id':1,'tags':tags}]}]
-        with patch.object(s,'load_roads',return_value=roads or []):return s.enrich(root,[c],docs,now)[0][0]
+        with patch.object(s,'load_roads',return_value=roads or []):return s.enrich(root,[c],docs,now,field_holds=holds)[0][0]
     def test_provenance_is_reproducible_and_retains_oldest_shared_source_check(self):
         cameras=[camera(),camera(id='osm-node-2',sourceIDs=['osm/node/2'],geometry=[{'latitude':35.,'longitude':-105.}])]
         second=road(id='road/2',checkedAt='2026-09-13T00:00:00Z',geometry=[{'latitude':34.999,'longitude':-105.},{'latitude':35.001,'longitude':-105.}])

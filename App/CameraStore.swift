@@ -27,7 +27,8 @@ final class CameraStore: MonitoringCameraStore {
     private var lastAttempt: Date?
 
     init(defaults: UserDefaults = .standard, baseURL: URL = AppLinks.database,
-         supportDirectory: URL = .applicationSupportDirectory) {
+         supportDirectory: URL = .applicationSupportDirectory,
+         configuration: URLSessionConfiguration = .ephemeral) {
         self.defaults = defaults
         self.baseURL = baseURL
         // A newer saved public snapshot must not replace a private candidate's
@@ -35,10 +36,9 @@ final class CameraStore: MonitoringCameraStore {
         let channel = SHA256.hash(data: Data(baseURL.absoluteString.utf8)).map { String(format: "%02x", $0) }.joined()
         let cache = baseURL == AppLinks.publicDatabase ? "FineMeNot" : "FineMeNot-\(channel.prefix(12))"
         directory = supportDirectory.appending(path: cache, directoryHint: .isDirectory)
-        let config = URLSessionConfiguration.ephemeral
-        config.timeoutIntervalForRequest = 20
-        config.timeoutIntervalForResource = 45
-        session = URLSession(configuration: config)
+        configuration.timeoutIntervalForRequest = 20
+        configuration.timeoutIntervalForResource = 45
+        session = URLSession(configuration: configuration)
         lastCheck = defaults.object(forKey: "database.lastCheck") as? Date
         do { try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true) }
         catch { updateError = "Couldn't prepare the offline database." }
@@ -109,7 +109,9 @@ final class CameraStore: MonitoringCameraStore {
         snapshot = value; index = CameraIndex(cameras: value.cameras)
     }
 
-    private func fetch(_ url: URL, maximumBytes: Int) async throws -> Data {
+    // Iterating AsyncBytes on MainActor can exhaust the request timeout just
+    // hopping between executors. Keep the streaming size cap off the UI actor.
+    @concurrent private func fetch(_ url: URL, maximumBytes: Int) async throws -> Data {
         var request = URLRequest(url: url)
         request.cachePolicy = .reloadIgnoringLocalCacheData
         request.setValue("FineMeNot/0.1", forHTTPHeaderField: "User-Agent")
@@ -118,7 +120,9 @@ final class CameraStore: MonitoringCameraStore {
               response.url?.scheme == "https", response.url?.host == baseURL.host,
               response.expectedContentLength <= maximumBytes else { throw DatabaseError.invalidManifest }
         var data = Data()
+        if response.expectedContentLength > 0 { data.reserveCapacity(Int(response.expectedContentLength)) }
         for try await byte in bytes {
+            if data.count.isMultiple(of: 65_536) { try Task.checkCancellation() }
             guard data.count < maximumBytes else { throw DatabaseError.invalidSnapshot }
             data.append(byte)
         }

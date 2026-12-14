@@ -48,7 +48,7 @@ Upstream source checks run Sunday at 9 p.m. Denver time, with automatic reconcil
 
 Code, original icon and siren: [MIT](LICENSE). Camera database: [ODbL 1.0](Data/LICENSE.md), © OpenStreetMap contributors, with source-linked municipal facts.
 
-The **Quiet below speed limit** setting is on by default. It suppresses speed-camera warnings at or below a usable limit when the measured speed is reliable; unknown limits and red-light cameras still warn. See [speed check](docs/SPEED-CHECK.md), [geocoding and identity](docs/GEOCODING-AND-IDENTITY.md), and [source maintenance](docs/MAINTENANCE.md).
+The **Quiet below speed limit** setting is on by default. It suppresses speed-camera warnings at or below a usable limit when the measured speed is reliable. Field-verified limits stay active until new evidence changes or challenges them. Unknown limits and red-light cameras still warn. See [speed check](docs/SPEED-CHECK.md), [geocoding and identity](docs/GEOCODING-AND-IDENTITY.md), and [source maintenance](docs/MAINTENANCE.md).
 
 ## Problem reports
 

@@ -21,6 +21,8 @@ against the generated coverage report rather than an obsolete minimum count.
 
 ## Review queue
 
+Field-verified limits keep their original observation dates. Review any conflicting speed-limit findings in the weekly report. A lower or unresolved limit places the old observation on hold across publications, even if the conflicting source later goes offline. Record a new dated observation only after checking the actual approach. See [the field evidence rules](SPEED-CHECK.md#freshness-and-maintenance).
+
 Start with [maintenance.md](../Data/Review/maintenance.md) and its full [JSON](../Data/Review/maintenance.json). Each workflow retains a 30-day artifact. Git history preserves earlier reports and source caches. Source changes, added/removed list entries, unresolved coordinates, aliases and failures remain inspectable. The Sunday job summary links those findings; monitoring does not automatically certify a whole metro.
 
 The Albuquerque page monitor compares the sorted camera-location list, so unrelated navigation changes and list reordering do not cause false changes. Other page/document monitors detect text, map-link or PDF changes. Deterministic readers handle the supported feeds and Philadelphia/Hillsborough lists; newly discovered website formats still require adding a reader or reviewing source evidence. The workflow does not invent a camera from arbitrary changed prose.

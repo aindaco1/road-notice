@@ -2,7 +2,7 @@ import Foundation
 
 /// An approved posted limit or conservative suppression bound for this approach.
 /// The publisher may reduce fully known conditional limits to their minimum;
-/// unresolved conditions, unknown units and expired evidence still warn.
+/// unresolved conditions, unknown units and expired automated evidence still warn.
 public struct SpeedLimit: Codable, Hashable, Sendable {
     public let value: Double
     public let unit: String
@@ -10,16 +10,23 @@ public struct SpeedLimit: Codable, Hashable, Sendable {
     public let verifiedAt: Date
     public let validUntil: Date
     public let conditional: Bool
+    public let basis: String?
 
     public init(value: Double, unit: String, sourceID: String, verifiedAt: Date,
-                validUntil: Date, conditional: Bool = false) {
+                validUntil: Date, conditional: Bool = false, basis: String? = nil) {
         self.value = value; self.unit = unit; self.sourceID = sourceID
         self.verifiedAt = verifiedAt; self.validUntil = validUntil; self.conditional = conditional
+        self.basis = basis
+    }
+
+    // Schema 1 still carries the old review date for earlier app versions.
+    public var isFieldVerified: Bool {
+        basis == "field-verified" && sourceID.hasPrefix("field/") && sourceID.count > 6
     }
 
     public func metersPerSecond(at now: Date) -> Double? {
         guard !conditional, !sourceID.isEmpty, value.isFinite,
-              verifiedAt <= now, now < validUntil,
+              verifiedAt <= now, verifiedAt < validUntil, isFieldVerified || now < validUntil,
               validUntil.timeIntervalSince(verifiedAt) <= 90 * 86400 else { return nil }
         switch unit {
         case "mph" where (5...85).contains(value): return value * 0.44704

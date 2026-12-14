@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.8 (21) — December 14, 2026 release candidate
+
+- Fix a timeout in camera database updates by reading downloads off the main thread. Keep the existing download limits and checks before replacing saved cameras.
+- Keep field-verified speed limits active until new evidence changes or challenges them. Recover the November 3 observations for both Coors approaches from the December 7 feed.
+- Keep Quiet silent through 45 mph on those approaches when GPS speed is reliable. Speeds above 45 mph and uncertain readings still trigger warnings.
+
 ## 1.0.7 — November 3, 2026
 
 - Keep validated road zones active when source rechecks are overdue; partial refreshes retain existing road constraints.

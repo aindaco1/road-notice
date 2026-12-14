@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-14T18:57:34Z",
+  "generatedAt": "2026-12-14T21:01:11Z",
   "items": [
     {
-      "reason": "860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
+      "reason": "851 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
       "source": "road-acquisition"
     },
     {
@@ -53,6 +53,14 @@
       "removed": [],
       "source": "long-beach",
       "url": "https://longbeach.gov/pw/projects/automated-speed-enforcement-system/"
+    },
+    {
+      "added": [],
+      "lastGoodAt": null,
+      "reason": "Source page changed",
+      "removed": [],
+      "source": "culver-city",
+      "url": "https://www.culvercitypd.gov/Bureau-Information/Patrol-Bureau/Photo-Enforcement"
     },
     {
       "added": [],
@@ -2647,159 +2655,24 @@
       "source": "chicago-school-park-policy"
     },
     {
-      "lastGoodAt": "2026-11-23T14:22:28Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1485-810"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:15:35Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1484-810"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:22:48Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1484-812"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:23:06Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1483-811"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:23:29Z",
-      "reason": "HTTP Error 500: Server Error",
-      "source": "nyc-roads--1483-812"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:23:40Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1482-811"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:18:37Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1480-811"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:24:32Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1480-813"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:24:54Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1480-814"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:21:30Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1479-812"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:22:45Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1479-814"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:24:29Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1479-815"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:25:12Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1479-817"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:25:30Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1479-819"
-    },
-    {
-      "lastGoodAt": "2026-11-30T15:27:02Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1478-813"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:27:01Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1478-814"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:27:29Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1478-817"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:27:58Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1477-813"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:28:34Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1477-814"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:28:46Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1477-816"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:29:11Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1476-813"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:29:27Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1476-814"
-    },
-    {
-      "lastGoodAt": "2026-11-23T14:29:38Z",
-      "reason": "HTTP Error 503: Service Unavailable",
-      "source": "nyc-roads--1475-814"
-    },
-    {
       "lastGoodAt": null,
       "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-027be74c438a"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-2ec1f87327c8"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-30d3b71f0ad9"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-310104135cc7"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-328e98553b23"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-339cc11ecd52"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-33c871c1c50d"
+      "source": "osm-roads-05644c1602c6"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-388cedb81866"
+      "source": "osm-roads-268336daa99c"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-324866d84c52"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-38cce1aca109"
     },
     {
       "lastGoodAt": null,
@@ -2820,11 +2693,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-3aaac3ccdecd"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-3b987989b91b"
     },
     {
       "lastGoodAt": null,
@@ -2889,17 +2757,22 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-43d12a7e18a3"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-464637396b1d"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-4675427e00b0"
+      "source": "osm-roads-46857f912293"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-46857f912293"
+      "source": "osm-roads-4775f9c0d148"
     },
     {
       "lastGoodAt": null,
@@ -2929,6 +2802,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-4e72fe0d19f0"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-4f4738e24489"
     },
     {
@@ -2954,6 +2832,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-529e9c509b06"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-5325e684f01e"
     },
     {
@@ -2964,22 +2847,17 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-548c2de1cc42"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-552d19089f4e"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-56ad14c17f29"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-57947f583800"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-5a9d3c069728"
     },
     {
       "lastGoodAt": null,
@@ -3005,6 +2883,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-5f9701192886"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-601e148a01e4"
     },
     {
       "lastGoodAt": null,
@@ -3044,7 +2927,7 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-682268bbf836"
+      "source": "osm-roads-67851330981d"
     },
     {
       "lastGoodAt": null,
@@ -3139,6 +3022,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-78f23a259ef1"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-790322cb2d26"
     },
     {
@@ -3175,6 +3063,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-81348e5d76eb"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-824659b0ace2"
     },
     {
       "lastGoodAt": null,
@@ -3219,6 +3112,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-85cef90fc177"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-863f382b5994"
     },
     {
@@ -3244,6 +3142,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-8adfa4adf66e"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-8c28b736794a"
     },
     {
@@ -3255,11 +3158,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-8cc7e6c6bcd8"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-8d336e67c8fa"
     },
     {
       "lastGoodAt": null,
@@ -3330,11 +3228,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-9698f2d02d94"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-9717d1eda1a6"
     },
     {
       "lastGoodAt": null,
@@ -3449,6 +3342,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-b0ab611ffac6"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-b0adf5ba6147"
     },
     {
@@ -3475,6 +3373,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-b6fbbd33e848"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-b734f4c746a7"
     },
     {
       "lastGoodAt": null,
@@ -3519,17 +3422,17 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-c3ce551394b5"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-c48a6e83f5f5"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-c529152cfe82"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-c67c33c8f32b"
     },
     {
       "lastGoodAt": null,
@@ -3569,6 +3472,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-cc22d81f2b0e"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-cde04e7c802c"
     },
     {
@@ -3594,6 +3502,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-d29196762a55"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-d2d687640cae"
     },
     {
@@ -3614,12 +3527,12 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-d60a0a71c7ae"
+      "source": "osm-roads-d5c75c384e06"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-d694f612241f"
+      "source": "osm-roads-d60a0a71c7ae"
     },
     {
       "lastGoodAt": null,
@@ -3694,6 +3607,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-e022ba2fe6ca"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-e1630bd9671f"
     },
     {
@@ -3739,11 +3657,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-ebfe36c850f4"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-ec9cd8558f41"
     },
     {
@@ -3760,16 +3673,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-f16d7b340a4b"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-f20b4bbb71d8"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-f3fe5b6c852a"
     },
     {
       "lastGoodAt": null,
@@ -3819,11 +3722,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-fd41d8490f8f"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-fe39964288b3"
     },
     {
@@ -3849,11 +3747,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-7e352e52a4d6"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-83f985a5f81a"
     },
     {
@@ -3870,11 +3763,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-9f146c59a4ac"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-a4f74d69ae64"
     },
     {
       "lastGoodAt": null,
@@ -4249,22 +4137,12 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-c92f08700212"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-b2c0c68883a7"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-ab0336f3f687"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-9cdc0874cd1f"
     },
     {
       "lastGoodAt": null,
@@ -4354,22 +4232,12 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-87ff0984853d"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-8132c759f0a2"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-8227c90d116b"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-65c63575cf13"
     },
     {
       "lastGoodAt": null,
@@ -4459,11 +4327,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-212c51d39fdc"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-245bb57964fe"
     },
     {
@@ -4484,16 +4347,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-1ad7660d879f"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-25b8bb5b2653"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-2732090bbe3b"
     },
     {
@@ -4510,7 +4363,72 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-2bcf4c78b3a2"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-027be74c438a"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-1e9c7fe1f7ba"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-2ec1f87327c8"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-2fadff973307"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-30d3b71f0ad9"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-310104135cc7"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-328e98553b23"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-339cc11ecd52"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-33c871c1c50d"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-33e73aa6e025"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-357b7b597610"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-378ef12d70a9"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-388cedb81866"
     }
   ],
-  "reviewCount": 620
+  "reviewCount": 603
 }

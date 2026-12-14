@@ -1,12 +1,12 @@
 # Source checks
 
-Checked: 2026-12-07T14:59:58Z
+Checked: 2026-12-14T20:39:38Z
 
 | Source | Status | Records | Review |
 |---|---|---:|---|
 | [Chicago speed cameras](https://data.cityofchicago.org/resource/4i42-qv3h.json) | ok | 326 | — |
 | [Chicago red-light cameras](https://data.cityofchicago.org/resource/thvf-6diy.json) | ok | 300 | — |
-| [DC automated safety cameras](https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/43) | changed | 261 | — |
+| [DC automated safety cameras](https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Public_Safety_WebMercator/MapServer/43) | ok | 261 | — |
 | [Seattle active safety cameras](https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Automatic_Traffic_Safety_Cameras_(ATSC)_view/FeatureServer/0) | ok | 100 | — |
 | [Arlington photo speed cameras](https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_DES_Signal_PhotoSpeed_Cameras_pnt/FeatureServer/0) | ok | 31 | — |
 | [Tacoma automated enforcement](https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/AutomatedEnforcementLocations_Tacoma/FeatureServer/0) | ok | 14 | — |
@@ -19,7 +19,7 @@ Checked: 2026-12-07T14:59:58Z
 | [New York City automated enforcement](https://www.nyc.gov/html/dot/html/motorist/vision-zero-safe-driving.shtml) | failed | — | Required |
 | [Los Angeles speed safety rollout](https://ladot.lacity.gov/speed-safety-system) | changed | 0 | Required |
 | [Long Beach speed safety rollout](https://longbeach.gov/pw/projects/automated-speed-enforcement-system/) | changed | 0 | Required |
-| [Culver City photo enforcement](https://www.culvercitypd.gov/Bureau-Information/Patrol-Bureau/Photo-Enforcement) | ok | 0 | — |
+| [Culver City photo enforcement](https://www.culvercitypd.gov/Bureau-Information/Patrol-Bureau/Photo-Enforcement) | changed | 0 | Required |
 | [Texas current photo enforcement reports and exceptions](https://www.txdot.gov/safety/traffic-signs-signals/red-light-cameras/annual-reports.html) | changed | 0 | Required |
 | [Gwinnett school camera locations](https://www.gwinnettcounty.com/government/departments/police/school-zone-safety) | ok | 0 | — |
 | [Miami-Dade school camera locations](https://www.miamidade.gov/global/transportation/public-works/redspeed-initiative.page) | failed | — | Required |

@@ -150,17 +150,6 @@
       "type": "node"
     },
     {
-      "id": 176190348,
-      "lat": 39.6238352,
-      "lon": -104.9041,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals",
-        "traffic_signals": "traffic_lights"
-      },
-      "type": "node"
-    },
-    {
       "id": 176196343,
       "lat": 39.609497,
       "lon": -104.904155,
@@ -375,17 +364,6 @@
         "highway": "traffic_signals",
         "note": "photo-enforced",
         "traffic_signals": "signal"
-      },
-      "type": "node"
-    },
-    {
-      "id": 567264153,
-      "lat": 39.6240061,
-      "lon": -104.903971,
-      "tags": {
-        "enforcement": "red_light_camera",
-        "highway": "traffic_signals",
-        "traffic_signals": "traffic_lights"
       },
       "type": "node"
     },
@@ -667,24 +645,50 @@
       "type": "node"
     },
     {
-      "id": 4666462947,
-      "lat": 39.6240176,
-      "lon": -104.904096,
+      "id": 4666462982,
+      "lat": 39.62416,
+      "lon": -104.904093,
       "tags": {
         "enforcement": "red_light_camera",
         "highway": "traffic_signals",
-        "traffic_signals": "traffic_lights"
+        "traffic_signals": "traffic_lights",
+        "traffic_signals:direction": "forward"
       },
       "type": "node"
     },
     {
-      "id": 4666462974,
-      "lat": 39.6238246,
-      "lon": -104.903976,
+      "id": 4666463292,
+      "lat": 39.6238558,
+      "lon": -104.9042847,
       "tags": {
         "enforcement": "red_light_camera",
         "highway": "traffic_signals",
-        "traffic_signals": "traffic_lights"
+        "traffic_signals": "traffic_lights",
+        "traffic_signals:direction": "forward"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4666463303,
+      "lat": 39.6236807,
+      "lon": -104.9039759,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "traffic_lights",
+        "traffic_signals:direction": "forward"
+      },
+      "type": "node"
+    },
+    {
+      "id": 4666463308,
+      "lat": 39.6239941,
+      "lon": -104.9037919,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "traffic_lights",
+        "traffic_signals:direction": "forward"
       },
       "type": "node"
     },
@@ -2148,6 +2152,50 @@
       "type": "node"
     },
     {
+      "id": 14068824216,
+      "lat": 41.8973864,
+      "lon": -87.8837002,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14068824217,
+      "lat": 41.897204,
+      "lon": -87.8833334,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14068824218,
+      "lat": 41.8969388,
+      "lon": -87.8834947,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14068824219,
+      "lat": 41.8971326,
+      "lon": -87.8838754,
+      "tags": {
+        "enforcement": "red_light_camera",
+        "highway": "traffic_signals",
+        "traffic_signals": "signal"
+      },
+      "type": "node"
+    },
+    {
       "id": 14093574701,
       "lat": 38.483221,
       "lon": -107.8385173,
@@ -2258,8 +2306,8 @@
   "generator": "Overpass API 0.7.62.4 2390de5a",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-    "timestamp_areas_base": "2026-11-30T12:31:51Z",
-    "timestamp_osm_base": "2026-11-30T15:08:04Z"
+    "timestamp_areas_base": "2026-12-14T18:53:11Z",
+    "timestamp_osm_base": "2026-12-14T20:38:36Z"
   },
   "version": 0.6
 }

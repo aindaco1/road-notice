@@ -1,14 +1,14 @@
 # Weekly camera maintenance
 
-Generated 2026-12-14T18:57:34Z
+Generated 2026-12-14T21:01:11Z
 
-47 registered sources checked; 3 evidence-based identity matches; 620 unresolved findings.
+47 registered sources checked; 3 evidence-based identity matches; 603 unresolved findings.
 
 New unambiguous agency records and validated coordinate estimates are staged automatically. Ambiguous identities, source removals, changed page layouts, and failed checks retain previous coverage and remain in this queue until reviewed.
 
 | Source or record | Finding |
 |---|---|
-| road-acquisition | 860 / 1074 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
+| road-acquisition | 851 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
 | road-zones | 701 road zones need source rechecks; validated geometry remains active |
 | overture | 31 regions unavailable, retained or deferred; see regional results |
 | abq-documents | Source page changed |
@@ -16,6 +16,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | nyc | HTTP Error 403: Forbidden |
 | la | Source page changed |
 | long-beach | Source page changed |
+| culver-city | Source page changed |
 | texas | Source page changed |
 | miami-dade | HTTP Error 403: Forbidden |
 | boynton-beach | Source page changed |
@@ -255,42 +256,14 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-node-14310967264 | New OSM record overlaps accepted agency data; review identity |
 | osm-node-13261832160 | New OSM record overlaps accepted agency data; review identity |
 | chicago-school-park-policy | HTTP Error 403: Forbidden |
-| nyc-roads--1485-810 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1484-810 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1484-812 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1483-811 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1483-812 | HTTP Error 500: Server Error |
-| nyc-roads--1482-811 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1480-811 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1480-813 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1480-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1479-812 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1479-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1479-815 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1479-817 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1479-819 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1478-813 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1478-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1478-817 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1477-813 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1477-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1477-816 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1476-813 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1476-814 | HTTP Error 503: Service Unavailable |
-| nyc-roads--1475-814 | HTTP Error 503: Service Unavailable |
-| osm-roads-027be74c438a | HTTP Error 504: Gateway Time-out |
-| osm-roads-2ec1f87327c8 | HTTP Error 504: Gateway Time-out |
-| osm-roads-30d3b71f0ad9 | HTTP Error 504: Gateway Time-out |
-| osm-roads-310104135cc7 | HTTP Error 504: Gateway Time-out |
-| osm-roads-328e98553b23 | HTTP Error 504: Gateway Time-out |
-| osm-roads-339cc11ecd52 | HTTP Error 504: Gateway Time-out |
-| osm-roads-33c871c1c50d | HTTP Error 504: Gateway Time-out |
-| osm-roads-388cedb81866 | Run acquisition time budget reached |
+| osm-roads-05644c1602c6 | HTTP Error 504: Gateway Time-out |
+| osm-roads-268336daa99c | Run acquisition time budget reached |
+| osm-roads-324866d84c52 | Run acquisition time budget reached |
+| osm-roads-38cce1aca109 | Run acquisition time budget reached |
 | osm-roads-39913a3ce3c6 | Run acquisition time budget reached |
 | osm-roads-39fc835ef7e6 | Run acquisition time budget reached |
 | osm-roads-3a74659006b3 | Run acquisition time budget reached |
 | osm-roads-3aaac3ccdecd | Run acquisition time budget reached |
-| osm-roads-3b987989b91b | Run acquisition time budget reached |
 | osm-roads-3d51ae8164fe | Run acquisition time budget reached |
 | osm-roads-3d6a06497eaf | Run acquisition time budget reached |
 | osm-roads-3e3303441db1 | Run acquisition time budget reached |
@@ -303,30 +276,33 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-420593e74521 | Run acquisition time budget reached |
 | osm-roads-429f769d2902 | Run acquisition time budget reached |
 | osm-roads-4309daef80ca | Run acquisition time budget reached |
+| osm-roads-43d12a7e18a3 | Run acquisition time budget reached |
 | osm-roads-464637396b1d | Run acquisition time budget reached |
-| osm-roads-4675427e00b0 | Run acquisition time budget reached |
 | osm-roads-46857f912293 | Run acquisition time budget reached |
+| osm-roads-4775f9c0d148 | Run acquisition time budget reached |
 | osm-roads-47bb17d5e86d | Run acquisition time budget reached |
 | osm-roads-4a5e1d4e108a | Run acquisition time budget reached |
 | osm-roads-4ae431170d82 | Run acquisition time budget reached |
 | osm-roads-4c5b2411b391 | Run acquisition time budget reached |
 | osm-roads-4d46da63c186 | Run acquisition time budget reached |
+| osm-roads-4e72fe0d19f0 | Run acquisition time budget reached |
 | osm-roads-4f4738e24489 | Run acquisition time budget reached |
 | osm-roads-50b0caf4178d | Run acquisition time budget reached |
 | osm-roads-51a78a5bd71b | Run acquisition time budget reached |
 | osm-roads-525391e7d9d5 | Run acquisition time budget reached |
 | osm-roads-52809d7de876 | Run acquisition time budget reached |
+| osm-roads-529e9c509b06 | Run acquisition time budget reached |
 | osm-roads-5325e684f01e | Run acquisition time budget reached |
 | osm-roads-539d159e3aed | Run acquisition time budget reached |
-| osm-roads-548c2de1cc42 | Run acquisition time budget reached |
-| osm-roads-552d19089f4e | Run acquisition time budget reached |
 | osm-roads-56ad14c17f29 | Run acquisition time budget reached |
 | osm-roads-57947f583800 | Run acquisition time budget reached |
+| osm-roads-5a9d3c069728 | Run acquisition time budget reached |
 | osm-roads-5c03c4be36da | Run acquisition time budget reached |
 | osm-roads-5c67e9c4a50c | Run acquisition time budget reached |
 | osm-roads-5ca0ce3d5568 | Run acquisition time budget reached |
 | osm-roads-5e432e691cc8 | Run acquisition time budget reached |
 | osm-roads-5f9701192886 | Run acquisition time budget reached |
+| osm-roads-601e148a01e4 | Run acquisition time budget reached |
 | osm-roads-61c7b9adbccc | Run acquisition time budget reached |
 | osm-roads-6305551fb7ec | Run acquisition time budget reached |
 | osm-roads-64df6247a304 | Run acquisition time budget reached |
@@ -334,7 +310,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-668175f7f116 | Run acquisition time budget reached |
 | osm-roads-668b509cb457 | Run acquisition time budget reached |
 | osm-roads-66d4d28c1ac5 | Run acquisition time budget reached |
-| osm-roads-682268bbf836 | Run acquisition time budget reached |
+| osm-roads-67851330981d | Run acquisition time budget reached |
 | osm-roads-68b61b990769 | Run acquisition time budget reached |
 | osm-roads-6b66948f1476 | Run acquisition time budget reached |
 | osm-roads-6b7bb57cc93f | Run acquisition time budget reached |
@@ -353,6 +329,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-77285883518f | Run acquisition time budget reached |
 | osm-roads-77825ef701b9 | Run acquisition time budget reached |
 | osm-roads-785822a667cb | Run acquisition time budget reached |
+| osm-roads-78f23a259ef1 | Run acquisition time budget reached |
 | osm-roads-790322cb2d26 | Run acquisition time budget reached |
 | osm-roads-79befaf81809 | Run acquisition time budget reached |
 | osm-roads-7b4fa967ceb9 | Run acquisition time budget reached |
@@ -361,6 +338,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-8013e976cb0e | Run acquisition time budget reached |
 | osm-roads-80783e5af94e | Run acquisition time budget reached |
 | osm-roads-81348e5d76eb | Run acquisition time budget reached |
+| osm-roads-824659b0ace2 | Run acquisition time budget reached |
 | osm-roads-82637843eaf4 | Run acquisition time budget reached |
 | osm-roads-830d4de91e39 | Run acquisition time budget reached |
 | osm-roads-832c2af59fba | Run acquisition time budget reached |
@@ -369,15 +347,16 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-84866e0f5987 | Run acquisition time budget reached |
 | osm-roads-85558a439367 | Run acquisition time budget reached |
 | osm-roads-85adf1bdea87 | Run acquisition time budget reached |
+| osm-roads-85cef90fc177 | Run acquisition time budget reached |
 | osm-roads-863f382b5994 | Run acquisition time budget reached |
 | osm-roads-868c83e68340 | Run acquisition time budget reached |
 | osm-roads-8779a280f34e | Run acquisition time budget reached |
 | osm-roads-886ad316040a | Run acquisition time budget reached |
 | osm-roads-89e50ea5dec4 | Run acquisition time budget reached |
+| osm-roads-8adfa4adf66e | Run acquisition time budget reached |
 | osm-roads-8c28b736794a | Run acquisition time budget reached |
 | osm-roads-8c87e615f032 | Run acquisition time budget reached |
 | osm-roads-8cc7e6c6bcd8 | Run acquisition time budget reached |
-| osm-roads-8d336e67c8fa | Run acquisition time budget reached |
 | osm-roads-8d539c2a1be7 | Run acquisition time budget reached |
 | osm-roads-8dbb542c670a | Run acquisition time budget reached |
 | osm-roads-8e18e8d3fe0d | Run acquisition time budget reached |
@@ -392,7 +371,6 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-960a194c1943 | Run acquisition time budget reached |
 | osm-roads-9690e88675b6 | Run acquisition time budget reached |
 | osm-roads-9698f2d02d94 | Run acquisition time budget reached |
-| osm-roads-9717d1eda1a6 | Run acquisition time budget reached |
 | osm-roads-97833916863f | Run acquisition time budget reached |
 | osm-roads-989e15630c3b | Run acquisition time budget reached |
 | osm-roads-98feed6cd00d | Run acquisition time budget reached |
@@ -415,12 +393,14 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-af2e4fa2ab2a | Run acquisition time budget reached |
 | osm-roads-af33a38c4981 | Run acquisition time budget reached |
 | osm-roads-b07caeed3837 | Run acquisition time budget reached |
+| osm-roads-b0ab611ffac6 | Run acquisition time budget reached |
 | osm-roads-b0adf5ba6147 | Run acquisition time budget reached |
 | osm-roads-b0c1efa63494 | Run acquisition time budget reached |
 | osm-roads-b3af58771197 | Run acquisition time budget reached |
 | osm-roads-b53a658616f2 | Run acquisition time budget reached |
 | osm-roads-b5770c2ee6d7 | Run acquisition time budget reached |
 | osm-roads-b6fbbd33e848 | Run acquisition time budget reached |
+| osm-roads-b734f4c746a7 | Run acquisition time budget reached |
 | osm-roads-b846c78ded27 | Run acquisition time budget reached |
 | osm-roads-b9815763669c | Run acquisition time budget reached |
 | osm-roads-ba0d328afefd | Run acquisition time budget reached |
@@ -429,9 +409,9 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-bfa370cdebbd | Run acquisition time budget reached |
 | osm-roads-c21afd7139f8 | Run acquisition time budget reached |
 | osm-roads-c24b21f53dff | Run acquisition time budget reached |
+| osm-roads-c3ce551394b5 | Run acquisition time budget reached |
 | osm-roads-c48a6e83f5f5 | Run acquisition time budget reached |
 | osm-roads-c529152cfe82 | Run acquisition time budget reached |
-| osm-roads-c67c33c8f32b | Run acquisition time budget reached |
 | osm-roads-c6b8a4f8a12f | Run acquisition time budget reached |
 | osm-roads-c751de18f45a | Run acquisition time budget reached |
 | osm-roads-c8515b932182 | Run acquisition time budget reached |
@@ -439,17 +419,19 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-c93ccff7fdbf | Run acquisition time budget reached |
 | osm-roads-c964e7dbd792 | Run acquisition time budget reached |
 | osm-roads-c9bd980dafc5 | Run acquisition time budget reached |
+| osm-roads-cc22d81f2b0e | Run acquisition time budget reached |
 | osm-roads-cde04e7c802c | Run acquisition time budget reached |
 | osm-roads-cea17c5f0470 | Run acquisition time budget reached |
 | osm-roads-ced309f49ae1 | Run acquisition time budget reached |
 | osm-roads-d26f1adc8ae3 | Run acquisition time budget reached |
 | osm-roads-d28d945d8447 | Run acquisition time budget reached |
+| osm-roads-d29196762a55 | Run acquisition time budget reached |
 | osm-roads-d2d687640cae | Run acquisition time budget reached |
 | osm-roads-d2f7c4523a68 | Run acquisition time budget reached |
 | osm-roads-d479ebb9bbfc | Run acquisition time budget reached |
 | osm-roads-d555f7d39828 | Run acquisition time budget reached |
+| osm-roads-d5c75c384e06 | Run acquisition time budget reached |
 | osm-roads-d60a0a71c7ae | Run acquisition time budget reached |
-| osm-roads-d694f612241f | Run acquisition time budget reached |
 | osm-roads-d69892064593 | Run acquisition time budget reached |
 | osm-roads-d71c3fbbb537 | Run acquisition time budget reached |
 | osm-roads-d8efc9d8fc8d | Run acquisition time budget reached |
@@ -464,6 +446,7 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-dea3aad7c812 | Run acquisition time budget reached |
 | osm-roads-deba87e68361 | Run acquisition time budget reached |
 | osm-roads-dfd2d529d0d4 | Run acquisition time budget reached |
+| osm-roads-e022ba2fe6ca | Run acquisition time budget reached |
 | osm-roads-e1630bd9671f | Run acquisition time budget reached |
 | osm-roads-e17933e3d00b | Run acquisition time budget reached |
 | osm-roads-e2f4d6a0866e | Run acquisition time budget reached |
@@ -473,13 +456,10 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-ea376773914b | Run acquisition time budget reached |
 | osm-roads-eb3156fc1935 | Run acquisition time budget reached |
 | osm-roads-ebb509a3d1e8 | Run acquisition time budget reached |
-| osm-roads-ebfe36c850f4 | Run acquisition time budget reached |
 | osm-roads-ec9cd8558f41 | Run acquisition time budget reached |
 | osm-roads-ee1d20e035c9 | Run acquisition time budget reached |
 | osm-roads-ee8138569ef6 | Run acquisition time budget reached |
 | osm-roads-f16d7b340a4b | Run acquisition time budget reached |
-| osm-roads-f20b4bbb71d8 | Run acquisition time budget reached |
-| osm-roads-f3fe5b6c852a | Run acquisition time budget reached |
 | osm-roads-f5dd467ca300 | Run acquisition time budget reached |
 | osm-roads-f6f8e9704821 | Run acquisition time budget reached |
 | osm-roads-f846ab7a7d34 | Run acquisition time budget reached |
@@ -489,18 +469,15 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-fac974798ca6 | Run acquisition time budget reached |
 | osm-roads-fae8070ab2d3 | Run acquisition time budget reached |
 | osm-roads-fbe49bb04638 | Run acquisition time budget reached |
-| osm-roads-fd41d8490f8f | Run acquisition time budget reached |
 | osm-roads-fe39964288b3 | Run acquisition time budget reached |
 | osm-roads-09cbd7731b03 | Run acquisition time budget reached |
 | osm-roads-104a47bcdb75 | Run acquisition time budget reached |
 | osm-roads-11a0014b2f8b | Run acquisition time budget reached |
 | osm-roads-6ef57a2ed3b7 | Run acquisition time budget reached |
-| osm-roads-7e352e52a4d6 | Run acquisition time budget reached |
 | osm-roads-83f985a5f81a | Run acquisition time budget reached |
 | osm-roads-861bf02b0227 | Run acquisition time budget reached |
 | osm-roads-92ecab4328bf | Run acquisition time budget reached |
 | osm-roads-9f146c59a4ac | Run acquisition time budget reached |
-| osm-roads-a4f74d69ae64 | Run acquisition time budget reached |
 | osm-roads-a61a8345e672 | Run acquisition time budget reached |
 | osm-roads-a7e2417beddc | Run acquisition time budget reached |
 | osm-roads-a954c7bdb405 | Run acquisition time budget reached |
@@ -575,10 +552,8 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-ca51be3ea3f2 | Run acquisition time budget reached |
 | osm-roads-cc800efb02f4 | Run acquisition time budget reached |
 | osm-roads-d1331346cd12 | Run acquisition time budget reached |
-| osm-roads-c92f08700212 | Run acquisition time budget reached |
 | osm-roads-b2c0c68883a7 | Run acquisition time budget reached |
 | osm-roads-ab0336f3f687 | Run acquisition time budget reached |
-| osm-roads-9cdc0874cd1f | Run acquisition time budget reached |
 | osm-roads-938e52154a64 | Run acquisition time budget reached |
 | osm-roads-896b2a56a577 | Run acquisition time budget reached |
 | osm-roads-8a9aaa42c9ca | Run acquisition time budget reached |
@@ -596,10 +571,8 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-8e97d6fd9b13 | Run acquisition time budget reached |
 | osm-roads-832138688848 | Run acquisition time budget reached |
 | osm-roads-84a02a0f8827 | Run acquisition time budget reached |
-| osm-roads-87ff0984853d | Run acquisition time budget reached |
 | osm-roads-8132c759f0a2 | Run acquisition time budget reached |
 | osm-roads-8227c90d116b | Run acquisition time budget reached |
-| osm-roads-65c63575cf13 | Run acquisition time budget reached |
 | osm-roads-7e9a859e1b32 | Run acquisition time budget reached |
 | osm-roads-09cf34c7ca40 | Run acquisition time budget reached |
 | osm-roads-4a07f017f78d | Run acquisition time budget reached |
@@ -617,17 +590,27 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | osm-roads-11b42ce6509d | Run acquisition time budget reached |
 | osm-roads-206434df4f9a | Run acquisition time budget reached |
 | osm-roads-206d024e4b15 | Run acquisition time budget reached |
-| osm-roads-212c51d39fdc | Run acquisition time budget reached |
 | osm-roads-245bb57964fe | Run acquisition time budget reached |
 | osm-roads-25e163b63a4f | Run acquisition time budget reached |
 | osm-roads-2649c5e7adec | Run acquisition time budget reached |
 | osm-roads-269474ddf5a5 | Run acquisition time budget reached |
-| osm-roads-1ad7660d879f | Run acquisition time budget reached |
-| osm-roads-25b8bb5b2653 | Run acquisition time budget reached |
 | osm-roads-2732090bbe3b | Run acquisition time budget reached |
 | osm-roads-27f4b2564f5a | Run acquisition time budget reached |
 | osm-roads-2a1eb08c5ea3 | Run acquisition time budget reached |
 | osm-roads-2bcf4c78b3a2 | Run acquisition time budget reached |
+| osm-roads-027be74c438a | Run acquisition time budget reached |
+| osm-roads-1e9c7fe1f7ba | Run acquisition time budget reached |
+| osm-roads-2ec1f87327c8 | Run acquisition time budget reached |
+| osm-roads-2fadff973307 | Run acquisition time budget reached |
+| osm-roads-30d3b71f0ad9 | Run acquisition time budget reached |
+| osm-roads-310104135cc7 | Run acquisition time budget reached |
+| osm-roads-328e98553b23 | Run acquisition time budget reached |
+| osm-roads-339cc11ecd52 | Run acquisition time budget reached |
+| osm-roads-33c871c1c50d | Run acquisition time budget reached |
+| osm-roads-33e73aa6e025 | Run acquisition time budget reached |
+| osm-roads-357b7b597610 | Run acquisition time budget reached |
+| osm-roads-378ef12d70a9 | Run acquisition time budget reached |
+| osm-roads-388cedb81866 | Run acquisition time budget reached |
 
 Full added/removed facts, nearby candidates, and evidence are in maintenance.json and the source-specific reports.
 

@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-07T15:15:41Z",
-  "completeRegions": 136,
+  "checkedAt": "2026-12-14T20:55:19Z",
+  "completeRegions": 141,
   "error": "31 regions unavailable, retained or deferred; see regional results",
-  "records": 27749,
+  "records": 28093,
   "regions": [
     {
       "id": "79dd4274b9005814",
@@ -35,20 +35,20 @@
       ]
     },
     {
-      "id": "57d1725caf45722c",
-      "queryPoints": 1,
-      "records": 8,
-      "status": "cached",
+      "id": "1ca9e4ad403bc344",
+      "queryPoints": 3,
+      "records": 16,
+      "status": "downloaded",
       "tile": [
         71,
         -213
       ]
     },
     {
-      "id": "05d455e79b254418",
-      "queryPoints": 206,
-      "records": 3764,
-      "status": "cached",
+      "id": "adceaeac025056a5",
+      "queryPoints": 207,
+      "records": 3777,
+      "status": "downloaded",
       "tile": [
         77,
         -155
@@ -85,10 +85,10 @@
       ]
     },
     {
-      "id": "282d318ae852c810",
-      "queryPoints": 87,
-      "records": 1528,
-      "status": "cached",
+      "id": "d2307a2aafc09fc3",
+      "queryPoints": 88,
+      "records": 1537,
+      "status": "downloaded",
       "tile": [
         78,
         -154
@@ -105,10 +105,10 @@
       ]
     },
     {
-      "id": "98978dfe594a4a12",
-      "queryPoints": 60,
-      "records": 838,
-      "status": "cached",
+      "id": "2fe733c308a9d74a",
+      "queryPoints": 61,
+      "records": 858,
+      "status": "downloaded",
       "tile": [
         78,
         -155
@@ -135,13 +135,23 @@
       ]
     },
     {
-      "id": "f88e897891d28ae4",
-      "queryPoints": 47,
-      "records": 506,
-      "status": "cached",
+      "id": "83044001b846855d",
+      "queryPoints": 49,
+      "records": 524,
+      "status": "downloaded",
       "tile": [
         68,
         -237
+      ]
+    },
+    {
+      "id": "aa34491d77afcfcb",
+      "queryPoints": 36,
+      "records": 335,
+      "status": "downloaded",
+      "tile": [
+        94,
+        -245
       ]
     },
     {
@@ -155,16 +165,6 @@
       ]
     },
     {
-      "id": "0e483193c30d5498",
-      "queryPoints": 29,
-      "records": 290,
-      "status": "cached",
-      "tile": [
-        94,
-        -245
-      ]
-    },
-    {
       "id": "ba0820ff195b62fd",
       "queryPoints": 25,
       "records": 190,
@@ -175,13 +175,23 @@
       ]
     },
     {
-      "id": "e5d507b8707f1ca8",
-      "queryPoints": 22,
+      "id": "1e347e5af9cb6e69",
+      "queryPoints": 23,
       "records": 245,
-      "status": "cached",
+      "status": "downloaded",
       "tile": [
         66,
         -224
+      ]
+    },
+    {
+      "id": "9ad7255e1184fcea",
+      "queryPoints": 22,
+      "records": 301,
+      "status": "downloaded",
+      "tile": [
+        67,
+        -237
       ]
     },
     {
@@ -262,16 +272,6 @@
       "tile": [
         89,
         -187
-      ]
-    },
-    {
-      "id": "2e357b601242e32c",
-      "queryPoints": 14,
-      "records": 192,
-      "status": "cached",
-      "tile": [
-        67,
-        -237
       ]
     },
     {
@@ -745,6 +745,16 @@
       ]
     },
     {
+      "id": "b88657fa8c17cdb8",
+      "queryPoints": 3,
+      "records": 45,
+      "status": "downloaded",
+      "tile": [
+        79,
+        -152
+      ]
+    },
+    {
       "id": "89c3024a5350e901",
       "queryPoints": 3,
       "records": 3,
@@ -802,6 +812,16 @@
       "tile": [
         89,
         -246
+      ]
+    },
+    {
+      "id": "26b41f424d268889",
+      "queryPoints": 3,
+      "records": 29,
+      "status": "downloaded",
+      "tile": [
+        90,
+        -187
       ]
     },
     {
@@ -1075,16 +1095,6 @@
       ]
     },
     {
-      "id": "2c4d5d269b69e83e",
-      "queryPoints": 2,
-      "records": 31,
-      "status": "cached",
-      "tile": [
-        79,
-        -152
-      ]
-    },
-    {
       "id": "ddfb01e74c74f13f",
       "queryPoints": 2,
       "records": 3,
@@ -1115,6 +1125,16 @@
       ]
     },
     {
+      "id": "510344776ae1857b",
+      "queryPoints": 2,
+      "records": 13,
+      "status": "downloaded",
+      "tile": [
+        83,
+        -181
+      ]
+    },
+    {
       "error": "Region lost more than 25%; retained for review",
       "id": "679ef78d8516cb53",
       "queryPoints": 2,
@@ -1132,6 +1152,16 @@
       "tile": [
         83,
         -145
+      ]
+    },
+    {
+      "id": "3e31196633f17cd2",
+      "queryPoints": 2,
+      "records": 43,
+      "status": "downloaded",
+      "tile": [
+        84,
+        -185
       ]
     },
     {
@@ -1515,6 +1545,16 @@
       ]
     },
     {
+      "id": "db7cc3d85531b104",
+      "queryPoints": 1,
+      "records": 14,
+      "status": "downloaded",
+      "tile": [
+        82,
+        -145
+      ]
+    },
+    {
       "id": "642e1af1f41a2c1c",
       "queryPoints": 1,
       "records": 6,
@@ -1545,16 +1585,6 @@
       ]
     },
     {
-      "id": "1fe1f392db2fc616",
-      "queryPoints": 1,
-      "records": 7,
-      "status": "cached",
-      "tile": [
-        83,
-        -181
-      ]
-    },
-    {
       "id": "27f64b1981a62e28",
       "queryPoints": 1,
       "records": 14,
@@ -1572,6 +1602,26 @@
       "tile": [
         84,
         -193
+      ]
+    },
+    {
+      "id": "7b84a700916321fe",
+      "queryPoints": 1,
+      "records": 6,
+      "status": "downloaded",
+      "tile": [
+        85,
+        -185
+      ]
+    },
+    {
+      "id": "e26293d9a6b6e3a4",
+      "queryPoints": 1,
+      "records": 10,
+      "status": "downloaded",
+      "tile": [
+        86,
+        -194
       ]
     },
     {
@@ -1678,5 +1728,5 @@
   "release": "2026-11-18.0",
   "source": "overture",
   "status": "partial",
-  "totalRegions": 167
+  "totalRegions": 172
 }

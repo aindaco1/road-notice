@@ -1,14 +1,16 @@
 # App Store listing and submission history
 
-## 1.0.8 (21) draft
+## 1.0.8 (21) submission — December 14, 2026
+
+Apple confirmed [one item submitted](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/3a368b62-d420-4000-b3b5-87117396e22a) at 11:47 a.m. MST. The item was **Waiting for Review**. The existing automatic release setting and immediate rollout to all users remained selected.
 
 ### What's New
 
-Fixed a timeout that could prevent camera database updates. Quiet below speed limit now keeps using field-verified limits after 30 days. You’ll still get a warning when your speed is uncertain or above the limit.
+Fixed a timeout that could prevent the camera database from updating. Quiet below speed limit now keeps using field-verified limits after 30 days. Updated evidence can still change or suspend a limit.
 
-### Review notes
+### Review notes summary
 
-Open Settings and tap Update now. A successful check updates Last checked. Published shows when the database was generated and stays the same when the installed copy is current. No account is required. This update keeps the existing permissions and privacy practices.
+The reviewer instructions cover Update now in Settings, the difference between Published and Last checked, persistent field limits, offline operation, parked audio testing, location permissions and privacy. The description and TestFlight groups were unchanged. The exact submitted text is retained in the local release record.
 
 ## 1.0.7 release copy — November 4, 2026
 

@@ -1,13 +1,23 @@
 # Release and distribution
 
-## 1.0.8 (21) local release candidate — December 14, 2026
+## 1.0.8 (21) App Review submission — December 14, 2026
+
+Apple accepted the upload with symbols at 11:35 a.m. MST and processed build
+`ad38b217-581d-4a12-acf7-44f812da7cb9`. The
+[App Review receipt](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/3a368b62-d420-4000-b3b5-87117396e22a)
+confirmed one item, **iOS App 1.0.8 (21), Waiting for Review**, at 11:47 a.m.
+MST. Automatic release after approval and immediate rollout remained selected.
+At submission, 1.0.7 was Ready for Distribution. The
+[submitted release notes](APP-STORE.md) describe both fixes.
 
 Prepared a signed iPhone archive with Xcode 27.2, minimum iOS 17.0 and the public
 `/data/v2/` feed. The archive includes the December 7 public snapshot
 `2026-12-07-cb3d88262c86-06e43e5e` with 2,922 records. It retains the November 3
 observations for both Coors approaches. No new sign inspection was recorded.
-The [listing copy](APP-STORE.md) is a draft. The app and revised publisher
-are local pending distribution and deployment.
+The [app source and publisher](https://github.com/aindaco1/road-notice/commit/5457ff443fe4329fe0d359beed80acf59b9a51de)
+passed [build and source tests](https://github.com/aindaco1/road-notice/actions/runs/49361773674).
+The archive is in `~/Library/Developer/Xcode/Archives/2026-12-14/RoadNotice-1.0.8-21.xcarchive`.
+The ignored `work/release21/` directory contains upload, submission and test records.
 
 The update reader streams bytes outside the main actor. Request inactivity
 and resource timeouts remain 20 and 45 seconds. The size limits, same-host
@@ -23,6 +33,24 @@ in the December 7 feed.
 - iOS 27.0 passed all 18 app tests with the December 7 bundle. Tests exercise a 15 MB transfer and checksum failure. Both directions on Coors stayed quiet at 40, 44 and 45 mph and warned at 46 mph or with unknown speed accuracy, 180 days after publication. Separate replays checked 25 mph and the former cutoff, including December 2028.
 - A local publication and staging run passed digest, record-count and approach checks for both feed formats. Both limits are 45 mph, dated November 3. A lower value or unresolved condition can prevent the previous higher value from returning after automated evidence expires.
 - Release bundle, signature and symbol checks passed. The binary and dSYM share UUID `42134EED-0125-3411-8180-EB2421F22F6D`. Build outside iCloud for reliable strict signature checks. Physical iPhone and on-road acceptance remain outstanding.
+
+### Production database and website
+
+The [December 14 deployment](https://github.com/aindaco1/road-notice/actions/runs/49364175595)
+published `2026-12-14-a583dce0e3cb-aa7bdc4c` and its legacy variant. Both
+had 2,922 records and 923 of 1,932 speed-camera approaches with an eligible
+limit or bound. Both Coors approaches carried their original November 3
+field evidence at 45 mph. The publisher reused the staged source checks,
+including the last good OSM aliases data after an upstream HTTP 504.
+
+Two earlier Pages attempts could not find the site immediately after upload.
+The [workflow change](https://github.com/aindaco1/road-notice/commit/912567daf8052c3be45bedcfb6548d3c9b0244ba)
+separates deployment from publication and waits for the exact artifact ID.
+The [independent HTTPS check](https://github.com/aindaco1/road-notice/actions/runs/49364847349)
+passed for the site, both manifests, immutable files, aliases and coverage.
+The local Swift update test installed the live v2 database over the November 3
+cache in 6.8 seconds, reopened it and completed another check. The downloaded
+v2 SHA-256 was `be58b65979e5021673efecffe52a854cecc55fa84a8b4957c5cb5583e1d2998e`.
 
 ## 1.0.7 (20) App Review submission — November 4, 2026
 

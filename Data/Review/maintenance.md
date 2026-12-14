@@ -1,6 +1,6 @@
 # Weekly camera maintenance
 
-Generated 2026-12-14T18:36:34Z
+Generated 2026-12-14T18:40:05Z
 
 47 registered sources checked; 3 evidence-based identity matches; 620 unresolved findings.
 

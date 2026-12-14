@@ -100,15 +100,10 @@
   </section>
 
   <section id="release" aria-labelledby="release-title">
-    <h2 id="release-title">What’s new.</h2>
-    <ul>
-      <li>Quiet stays silent at the limit, as well as below it, when speed and limit information are usable.</li>
-      <li>Road zones keep their road and direction checks when an update is overdue, addressing nearby-highway warnings.</li>
-      <li>A brief loss of travel direction no longer triggers the opposite-direction camera.</li>
-      <li>Road-following zones now cover 701 camera directions, including 321 red-light cameras and one combined speed/red-light camera. Approach length follows the road’s sourced speed, with longer mapped approaches kept wherever available. Warnings target about 15 seconds ahead, within 150–600 metres.</li>
-      <li>Source refreshes retain working road zones when a replacement is incomplete.</li>
-    </ul>
-    <p>Some older zones have shorter mapped approaches, and some cameras have no road zone. Actual warning timing depends on GPS, camera-location accuracy and iOS background delivery. <a href="https://github.com/aindaco1/road-notice/blob/main/CHANGELOG.md">Full release notes</a>.</p>
+    <h2 id="release-title">What’s new in 1.0.8</h2>
+    <p><strong>Camera list updates.</strong> This update fixes a timeout that could leave your iPhone using an older list. If you saw that error, open Road Notice while parked and tap <strong>Update now</strong> under Camera database.</p>
+    <p><strong>Quiet below speed limit.</strong> Speed limits checked in person no longer expire after 30 days. Quiet keeps using them until new evidence calls them into question or confirms a change.</p>
+    <p><a href="#updates">How to check your update</a> · <a href="https://github.com/aindaco1/road-notice/blob/main/CHANGELOG.md">Full release notes</a></p>
   </section>
 
   <section id="setup" aria-labelledby="setup-title">
@@ -139,7 +134,7 @@
       </li>
       <li>
         <h3>Check the list and Status.</h3>
-        <p>Tap <strong>Update now</strong> while connected. Confirm the database shows warning locations and a publication date. Status should show <strong>Monitoring</strong> or <strong>Ready · waiting for movement</strong> once a usable location is available. Resolve permission or database messages first. Then leave Camera warnings on.</p>
+        <p>Tap <strong>Update now</strong> while connected. Look for a recent <strong>Last checked</strong> time and a count of warning locations. Status should show <strong>Monitoring</strong> or <strong>Ready · waiting for movement</strong> once a usable location is available. Resolve permission or database messages first. Then leave Camera warnings on.</p>
       </li>
     </ol>
     <p class="small">The app needs location and notifications. It does not request camera, microphone, contacts, photos, or Motion &amp; Fitness access. Ordinary car-audio playback has no separate Bluetooth permission prompt.</p>
@@ -152,6 +147,9 @@
 
   <section id="support" aria-labelledby="support-title">
     <h2 id="support-title">Something not working?</h2>
+    <h3 id="updates">Did my camera list update?</h3>
+    <p>In Road Notice, find <strong>Camera database</strong> in Settings. <strong>Last checked</strong> shows when your phone last checked successfully. <strong>Published</strong> is the date of the list on your phone. If you already have the latest list, only Last checked changes.</p>
+    <p>If an update times out, your saved list still works offline. While parked, check your connection and tap <strong>Update now</strong> again. If it keeps timing out on 1.0.8, <a href="#reporting">report the problem</a> with both dates, if shown.</p>
     <details>
       <summary>Alerts don’t come through with Do Not Disturb on.</summary>
       <p>Focus can silence notifications unless you allow Road Notice through. Enable Time Sensitive Notifications for Road Notice and check the allowed apps in the Focus you use. Road Notice has no Critical Alerts override.</p>
@@ -167,7 +165,7 @@
     </details>
     <details>
       <summary>I’m below the posted limit but it still warns.</summary>
-      <p>The app may have an uncertain speed, an unknown limit or a lower estimate for the road. School-zone cameras may use the reduced limit throughout the day. Red-light and combined cameras always warn. Follow posted signs; a siren does not establish that you were speeding.</p>
+      <p>Check that <strong>Quiet below speed limit</strong> is on. It keeps speed-camera warnings quiet at or below the limit when your phone has a reliable speed reading and a usable limit. You may still hear a warning if your speed is uncertain, the limit is missing or the app has a lower limit for that road. School-zone cameras may use the reduced limit throughout the day. Quiet does not silence red-light or combined cameras. Always follow posted signs.</p>
     </details>
     <details>
       <summary>How do I stop it?</summary>
@@ -186,9 +184,9 @@
     <p>Road Notice combines OpenStreetMap with public city, county and transportation-agency records. Albuquerque and its surrounding metro get particular attention, alongside selected major U.S. metros. Coverage is incomplete and varies by place.</p>
     <p><strong>Possible speed camera</strong> means the position or current equipment presence is uncertain. Some records cover a stretch of road or a known mobile-camera deployment area. They are not live sightings. Separate travel directions can count as separate warning locations.</p>
     <div class="coverage"><p><!-- speed-limit-coverage --></p></div>
-    <p>Limits come from agency records, community data and matching cameras to roads. Some are estimates. Where several supported limits might apply, the app uses the lower one to decide whether to stay quiet. It cannot see school beacons, temporary signs or changing road conditions.</p>
+    <p>Limits come from checks of posted signs, agency records, community data and matching cameras to roads. Some are estimates. Where several supported limits might apply, the app uses the lower one to decide whether to stay quiet. It cannot see school beacons, temporary signs or changing road conditions.</p>
     <p>Source checks run <strong>Sunday at 9 p.m. Mountain Time</strong>, before publication at <strong>midnight as Sunday becomes Monday</strong>. The schedule follows Denver daylight saving time. Your phone catches up when iOS and its connection allow it. Failed downloads keep the saved list in place.</p>
-    <p><a href="https://github.com/aindaco1/road-notice/blob/main/Data/Review/speed-limit-coverage.md">Coverage by metro</a> · <a href="https://github.com/aindaco1/road-notice/blob/main/docs/ALBUQUERQUE.md">Albuquerque locations</a> · <a href="data/cameras.json">Download the list</a></p>
+    <p><a href="https://github.com/aindaco1/road-notice/blob/main/Data/Review/speed-limit-coverage.md">Coverage by metro</a> · <a href="https://github.com/aindaco1/road-notice/blob/main/docs/ALBUQUERQUE.md">Albuquerque locations</a> · <a href="data/v2/cameras.json">Download the list</a></p>
     <details>
       <summary>Sources and licenses</summary>
       <p>Camera data includes © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Road data also includes <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation and its contributing sources</a>, including OpenStreetMap and TomTom where identified.</p>

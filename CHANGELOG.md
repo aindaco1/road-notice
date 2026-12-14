@@ -1,6 +1,6 @@
 # Release notes
 
-## 1.0.8 (21) — Submitted for App Review on December 14, 2026
+## 1.0.8 (21) — Current release
 
 - Fix a timeout in camera database updates by reading downloads off the main thread. Keep the existing download limits and checks before replacing saved cameras.
 - Keep field-verified speed limits active until new evidence changes or challenges them. Recover the November 3 observations for both Coors approaches from the December 7 feed.

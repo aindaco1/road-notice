@@ -1,12 +1,12 @@
 # Speed-limit coverage
 
-Snapshot 2026-12-07-cb3d88262c86-06e43e5e
+Snapshot 2026-12-14-a583dce0e3cb-aa7bdc4c
 
-921 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
+923 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
 
 | Census metro | Speed approaches | With limit/bound |
 |---|---:|---:|
-| Albuquerque, NM | 72 | 37 |
+| Albuquerque, NM | 72 | 39 |
 | New York-Newark-Jersey City, NY-NJ | 89 | 37 |
 | Los Angeles-Long Beach-Anaheim, CA | 76 | 60 |
 | Chicago-Naperville-Elgin, IL-IN | 315 | 12 |
@@ -28,4 +28,4 @@ Snapshot 2026-12-07-cb3d88262c86-06e43e5e
 | Denver-Aurora-Centennial, CO | 2 | 2 |
 | Orlando-Kissimmee-Sanford, FL | 1 | 1 |
 
-Values are not field-verified sign readings. Agency camera values, OSM tags, matched-road estimates and conservative school/conflict bounds are distinct evidence categories in speed-limit-coverage.json. Red-light/combined cameras are excluded. Unknown, expired or unresolved variable limits continue warning.
+Field-verified limits remain active until changed or challenged by other evidence. Agency camera values, OSM tags, matched-road estimates and conservative bounds retain their source deadlines. Red-light and combined cameras always warn. Unknown, expired or unresolved variable limits continue warning.

@@ -13272,6 +13272,21 @@
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/182464508"
       ],
+      "speedLimit": {
+        "basis": "field-verified",
+        "conditional": false,
+        "confidence": "field-verified",
+        "semantics": "posted-limit",
+        "sourceID": "field/coors-st-joseph-2026-11-03/nb",
+        "sourceURL": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md",
+        "unit": "mph",
+        "validUntil": "2026-12-03T07:00:00Z",
+        "value": 45.0,
+        "verifiedAt": "2026-11-03T07:00:00Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "field/coors-st-joseph-2026-11-03/nb"
+      ],
       "speedLimitObservation": {
         "evidence": "Project owner confirmed on 2026-11-03 that both Coors north of St. Joseph approaches are posted at 45 mph. No surveyed camera position or revised warning geometry supplied.",
         "sourceID": "field/coors-st-joseph-2026-11-03/nb",
@@ -14828,6 +14843,21 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/102368561"
+      ],
+      "speedLimit": {
+        "basis": "field-verified",
+        "conditional": false,
+        "confidence": "field-verified",
+        "semantics": "posted-limit",
+        "sourceID": "field/coors-st-joseph-2026-11-03/sb",
+        "sourceURL": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md",
+        "unit": "mph",
+        "validUntil": "2026-12-03T07:00:00Z",
+        "value": 45.0,
+        "verifiedAt": "2026-11-03T07:00:00Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "field/coors-st-joseph-2026-11-03/sb"
       ],
       "speedLimitObservation": {
         "evidence": "Project owner confirmed on 2026-11-03 that both Coors north of St. Joseph approaches are posted at 45 mph. No surveyed camera position or revised warning geometry supplied.",
@@ -528081,13 +528111,12 @@
         "sourceID": "osm/relation/3379991",
         "sourceURL": "https://www.openstreetmap.org/relation/3379991",
         "unit": "mph",
-        "validUntil": "2026-12-09T12:59:36Z",
+        "validUntil": "2027-01-06T14:57:39Z",
         "value": 20.0,
-        "verifiedAt": "2026-11-09T12:59:36Z"
+        "verifiedAt": "2026-12-07T14:57:39Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/relation/3379991",
-        "osm/way/251947741"
+        "osm/relation/3379991"
       ]
     },
     {
@@ -549605,7 +549634,7 @@
     }
   ],
   "coverage": "U.S. community data plus reviewed Albuquerque and agency supplements in Census metros. Coverage is incomplete; see Sources.",
-  "generatedAt": "2026-12-07T20:22:08Z",
+  "generatedAt": "2026-12-14T18:34:56Z",
   "schemaVersion": 1,
   "sources": [
     {
@@ -549735,6 +549764,14 @@
       "name": "Speed-limit evidence",
       "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
       "url": "https://docs.overturemaps.org/guides/transportation/roads/"
+    },
+    {
+      "checkedAt": "2026-11-03T07:00:00Z",
+      "id": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md"
     },
     {
       "checkedAt": "2026-12-07T14:59:58Z",
@@ -555321,14 +555358,6 @@
       "url": "https://www.openstreetmap.org/way/1540865754"
     },
     {
-      "checkedAt": "2026-11-09T12:59:36Z",
-      "id": "https://www.openstreetmap.org/way/251947741",
-      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
-      "name": "Speed-limit evidence",
-      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
-      "url": "https://www.openstreetmap.org/way/251947741"
-    },
-    {
       "checkedAt": "2026-12-07T15:09:00Z",
       "id": "https://www.openstreetmap.org/way/419001737",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555505,5 +555534,5 @@
       "url": "https://www.sfmta.com/projects/speed-safety-cameras"
     }
   ],
-  "version": "2026-12-07-cb3d88262c86-06e43e5e"
+  "version": "2026-12-14-a583dce0e3cb-aa7bdc4c"
 }

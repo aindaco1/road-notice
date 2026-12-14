@@ -2,7 +2,7 @@
   "approachPolicy": "15 seconds at sourced approach speed, 150–600 m; retain up to 650 m of available geometry",
   "eligible": 702,
   "generated": 702,
-  "generatedAt": "2026-12-07T20:22:08Z",
+  "generatedAt": "2026-12-14T18:34:56Z",
   "records": [
     {
       "approachMeters": 650.0,

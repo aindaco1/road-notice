@@ -1,20 +1,21 @@
 {
   "albuquerqueCity": {
-    "eligible": 19,
+    "eligible": 21,
     "speedCameras": 40
   },
   "byBasis": {
     "agency-posted": 207,
     "conservative-lower-bound": 163,
+    "field-verified": 2,
     "osm-posted": 525,
     "road-matched": 26
   },
-  "candidateOnly": 314,
-  "coveragePercent": 47.7,
-  "eligible": 921,
-  "generatedAt": "2026-12-07T20:22:08Z",
+  "candidateOnly": 312,
+  "coveragePercent": 47.8,
+  "eligible": 923,
+  "generatedAt": "2026-12-14T18:34:56Z",
   "speedCameras": 1932,
   "totalCameras": 2922,
   "unknown": 697,
-  "version": "2026-12-07-cb3d88262c86-06e43e5e"
+  "version": "2026-12-14-a583dce0e3cb-aa7bdc4c"
 }

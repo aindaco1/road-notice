@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:22:08Z",
+  "generatedAt": "2026-12-14T18:34:56Z",
   "metros": [
     {
       "agencyPoints": 0,
@@ -28,7 +28,7 @@
       "rank": null,
       "speedCameraApproaches": 72,
       "warningRecords": 72,
-      "withSuppressionLimit": 37
+      "withSuppressionLimit": 39
     },
     {
       "agencyPoints": 0,

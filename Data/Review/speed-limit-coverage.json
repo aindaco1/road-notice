@@ -1,18 +1,19 @@
 {
   "albuquerqueCity": {
-    "eligible": 19,
+    "eligible": 21,
     "speedCameras": 40
   },
   "byBasis": {
     "agency-posted": 207,
     "conservative-lower-bound": 163,
+    "field-verified": 2,
     "osm-posted": 525,
     "road-matched": 26
   },
-  "candidateOnly": 314,
-  "coveragePercent": 47.7,
-  "eligible": 921,
-  "generatedAt": "2026-12-07T20:22:08Z",
+  "candidateOnly": 312,
+  "coveragePercent": 47.8,
+  "eligible": 923,
+  "generatedAt": "2026-12-14T18:34:56Z",
   "records": [
     {
       "candidates": [
@@ -408,8 +409,16 @@
       "id": "abq-coors-st-joseph-possible-nb",
       "kind": "speed",
       "label": "Coors north of St. Joseph · NB · approximate area",
-      "selected": null,
-      "status": "candidate-only",
+      "selected": {
+        "basis": "field-verified",
+        "checkedAt": "2026-11-03T07:00:00Z",
+        "reason": "Project owner confirmed on 2026-11-03 that both Coors north of St. Joseph approaches are posted at 45 mph. No surveyed camera position or revised warning geometry supplied.",
+        "sourceID": "field/coors-st-joseph-2026-11-03/nb",
+        "sourceURL": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md",
+        "unit": "mph",
+        "value": 45.0
+      },
+      "status": "eligible",
       "unavailableReasons": [
         "Matched road has unknown or stale limit"
       ]
@@ -429,8 +438,16 @@
       "id": "abq-coors-st-joseph-possible-sb",
       "kind": "speed",
       "label": "Coors north of St. Joseph · SB · approximate area",
-      "selected": null,
-      "status": "candidate-only",
+      "selected": {
+        "basis": "field-verified",
+        "checkedAt": "2026-11-03T07:00:00Z",
+        "reason": "Project owner confirmed on 2026-11-03 that both Coors north of St. Joseph approaches are posted at 45 mph. No surveyed camera position or revised warning geometry supplied.",
+        "sourceID": "field/coors-st-joseph-2026-11-03/sb",
+        "sourceURL": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md",
+        "unit": "mph",
+        "value": 45.0
+      },
+      "status": "eligible",
       "unavailableReasons": [
         "Matched road has unknown or stale limit"
       ]
@@ -60354,27 +60371,6 @@
           "sourceURL": "https://www.openstreetmap.org/relation/3379991",
           "unit": "mph",
           "value": 20.0
-        },
-        {
-          "alternatives": [
-            {
-              "unit": "mph",
-              "value": 20.0
-            }
-          ],
-          "basis": "road-matched",
-          "checkedAt": "2026-11-09T12:59:36Z",
-          "conditional": false,
-          "expiresAt": null,
-          "lineage": null,
-          "matchDistanceMeters": 0.0,
-          "reason": "Camera member of road",
-          "sourceID": "osm/way/251947741",
-          "sourceURL": "https://www.openstreetmap.org/way/251947741",
-          "sourceUpdatedAt": "2026-06-08T18:11:55Z",
-          "unit": "mph",
-          "unitBasis": null,
-          "value": 20.0
         }
       ],
       "id": "osm-node-2580906916",
@@ -60402,7 +60398,9 @@
         "value": 20.0
       },
       "status": "eligible",
-      "unavailableReasons": []
+      "unavailableReasons": [
+        "Matched road has unknown or stale limit"
+      ]
     },
     {
       "candidates": [],
@@ -68417,5 +68415,5 @@
   "speedCameras": 1932,
   "totalCameras": 2922,
   "unknown": 697,
-  "version": "2026-12-07-cb3d88262c86-06e43e5e"
+  "version": "2026-12-14-a583dce0e3cb-aa7bdc4c"
 }

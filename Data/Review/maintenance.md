@@ -1,6 +1,6 @@
 # Weekly camera maintenance
 
-Generated 2026-12-14T21:01:11Z
+Generated 2026-12-15T03:01:11Z
 
 47 registered sources checked; 3 evidence-based identity matches; 603 unresolved findings.
 
@@ -616,8 +616,8 @@ Full added/removed facts, nearby candidates, and evidence are in maintenance.jso
 
 ## Speed-limit coverage
 
-923 / 1932 speed-camera approaches can suppress (47.8%). Red-light and combined cameras are excluded from this denominator.
+933 / 1932 speed-camera approaches can suppress (48.3%). Red-light and combined cameras are excluded from this denominator.
 
-Evidence: {'agency-posted': 207, 'conservative-lower-bound': 163, 'field-verified': 2, 'osm-posted': 525, 'road-matched': 26}. 312 candidate-only; 697 unknown.
+Evidence: {'agency-posted': 207, 'conservative-lower-bound': 166, 'field-verified': 2, 'osm-posted': 523, 'road-matched': 35}. 312 candidate-only; 687 unknown.
 
 Per-camera values, sources, timestamps, inferred lower bounds and missing-data reasons: speed-limit-coverage.json.

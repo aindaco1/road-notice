@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:56:17Z",
+  "generatedAt": "2026-12-15T02:59:28Z",
   "metros": [
     {
       "agencyPoints": 0,
@@ -150,7 +150,7 @@
       "rank": 2,
       "speedCameraApproaches": 76,
       "warningRecords": 100,
-      "withSuppressionLimit": 60
+      "withSuppressionLimit": 61
     },
     {
       "agencyPoints": 566,
@@ -214,7 +214,7 @@
       "possibleAreas": 0,
       "rank": 3,
       "speedCameraApproaches": 315,
-      "warningRecords": 651,
+      "warningRecords": 655,
       "withSuppressionLimit": 12
     },
     {
@@ -990,7 +990,7 @@
       "possibleAreas": 0,
       "rank": 19,
       "speedCameraApproaches": 2,
-      "warningRecords": 25,
+      "warningRecords": 29,
       "withSuppressionLimit": 2
     },
     {

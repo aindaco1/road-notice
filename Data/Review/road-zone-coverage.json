@@ -2,7 +2,7 @@
   "approachPolicy": "15 seconds at sourced approach speed, 150–600 m; retain up to 650 m of available geometry",
   "eligible": 702,
   "generated": 702,
-  "generatedAt": "2026-12-14T18:56:17Z",
+  "generatedAt": "2026-12-15T02:59:28Z",
   "records": [
     {
       "approachMeters": 650.0,
@@ -23466,6 +23466,54 @@
     },
     {
       "approachMeters": null,
+      "id": "osm-node-14068824216",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-14068824217",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-14068824218",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-14068824219",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
       "id": "osm-node-14069174914",
       "kind": "speed",
       "label": "Mapped camera",
@@ -29754,6 +29802,54 @@
     },
     {
       "approachMeters": null,
+      "id": "osm-node-4666462982",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-4666463292",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-4666463303",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
+      "id": "osm-node-4666463308",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "leadBasis": null,
+      "reason": "Unknown monitored direction",
+      "requiredApproachMeters": null,
+      "sourceCheckDue": false,
+      "status": "fallback",
+      "vertices": 0
+    },
+    {
+      "approachMeters": null,
       "id": "osm-node-471263986",
       "kind": "redLight",
       "label": "Mapped camera",
@@ -35070,8 +35166,8 @@
     }
   ],
   "retained": 0,
-  "reviewed": 2922,
+  "reviewed": 2930,
   "scope": "All camera kinds and regions",
   "sourceChecksDue": 701,
-  "totalCameras": 2922
+  "totalCameras": 2930
 }

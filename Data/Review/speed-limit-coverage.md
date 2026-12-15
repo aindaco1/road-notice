@@ -1,14 +1,14 @@
 # Speed-limit coverage
 
-Snapshot 2026-12-14-a583dce0e3cb-aa7bdc4c
+Snapshot 2026-12-14-d3dda1f95c9a-3a78dffa
 
-923 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
+933 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
 
 | Census metro | Speed approaches | With limit/bound |
 |---|---:|---:|
 | Albuquerque, NM | 72 | 39 |
 | New York-Newark-Jersey City, NY-NJ | 89 | 37 |
-| Los Angeles-Long Beach-Anaheim, CA | 76 | 60 |
+| Los Angeles-Long Beach-Anaheim, CA | 76 | 61 |
 | Chicago-Naperville-Elgin, IL-IN | 315 | 12 |
 | Dallas-Fort Worth-Arlington, TX | 95 | 66 |
 | Houston-Pasadena-The Woodlands, TX | 1 | 0 |

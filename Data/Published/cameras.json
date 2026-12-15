@@ -2443,9 +2443,9 @@
         "sourceID": "abq-limit/abq-broadway-iron-sb",
         "sourceURL": "https://www.cabq.gov/automated-speed-enforcement/camera-data",
         "unit": "mph",
-        "validUntil": "2027-01-06T15:00:15Z",
+        "validUntil": "2027-01-13T20:39:54Z",
         "value": 30,
-        "verifiedAt": "2026-12-07T15:00:15Z"
+        "verifiedAt": "2026-12-14T20:39:54Z"
       },
       "speedLimitEvidenceIDs": [
         "abq-limit/abq-broadway-iron-sb"
@@ -34145,9 +34145,9 @@
         "sourceID": "abq-limit/abq-wyoming-academy-nb",
         "sourceURL": "https://www.cabq.gov/automated-speed-enforcement/camera-data",
         "unit": "mph",
-        "validUntil": "2027-01-06T15:00:15Z",
+        "validUntil": "2027-01-13T20:39:54Z",
         "value": 40,
-        "verifiedAt": "2026-12-07T15:00:15Z"
+        "verifiedAt": "2026-12-14T20:39:54Z"
       },
       "speedLimitEvidenceIDs": [
         "abq-limit/abq-wyoming-academy-nb"
@@ -35719,9 +35719,9 @@
         "sourceID": "agency/arlington/ACSP003",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -36208,9 +36208,9 @@
         "sourceID": "agency/arlington/ACSP014",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -36253,9 +36253,9 @@
         "sourceID": "agency/arlington/ACSP015",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -36298,9 +36298,9 @@
         "sourceID": "agency/arlington/ACSP017",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -36749,9 +36749,9 @@
         "sourceID": "agency/arlington/ACSP019",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -38054,9 +38054,9 @@
         "sourceID": "agency/arlington/ACSP021",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -38911,9 +38911,9 @@
         "sourceID": "agency/arlington/ACSP027",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -39976,9 +39976,9 @@
         "sourceID": "agency/arlington/ACSP028",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -40791,9 +40791,9 @@
         "sourceID": "agency/arlington/ACSP029",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -41512,9 +41512,9 @@
         "sourceID": "agency/arlington/ACSP030",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -43851,9 +43851,9 @@
         "sourceID": "agency/arlington/ACSP031",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -44518,9 +44518,9 @@
         "sourceID": "agency/arlington/ACSP032",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -45723,9 +45723,9 @@
         "sourceID": "agency/arlington/ACSP034",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -46474,9 +46474,9 @@
         "sourceID": "agency/arlington/ACSP035",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -47593,9 +47593,9 @@
         "sourceID": "agency/arlington/ACSP036",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -49123,9 +49123,9 @@
         "sourceID": "agency/arlington/ACSP041",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -49627,9 +49627,9 @@
         "sourceID": "agency/arlington/ACSP044",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": true,
@@ -396327,9 +396327,9 @@
         "sourceID": "agency/dc/ATE 0008",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396372,9 +396372,9 @@
         "sourceID": "agency/dc/ATE 0037",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396417,9 +396417,9 @@
         "sourceID": "agency/dc/ATE 0038",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396462,9 +396462,9 @@
         "sourceID": "agency/dc/ATE 0042",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396507,9 +396507,9 @@
         "sourceID": "agency/dc/ATE 0044",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396552,9 +396552,9 @@
         "sourceID": "agency/dc/ATE 0045",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396597,9 +396597,9 @@
         "sourceID": "agency/dc/ATE 0054",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396642,9 +396642,9 @@
         "sourceID": "agency/dc/ATE 0057",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396687,9 +396687,9 @@
         "sourceID": "agency/dc/ATE 0064",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396732,9 +396732,9 @@
         "sourceID": "agency/dc/ATE 0079",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396807,9 +396807,9 @@
         "sourceID": "agency/dc/ATE 0100",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396852,9 +396852,9 @@
         "sourceID": "agency/dc/ATE 0106",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396897,9 +396897,9 @@
         "sourceID": "agency/dc/ATE 0113",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396942,9 +396942,9 @@
         "sourceID": "agency/dc/ATE 0127",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -396987,9 +396987,9 @@
         "sourceID": "agency/dc/ATE 0129",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397032,9 +397032,9 @@
         "sourceID": "agency/dc/ATE 0137",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397077,9 +397077,9 @@
         "sourceID": "agency/dc/ATE 0138",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397122,9 +397122,9 @@
         "sourceID": "agency/dc/ATE 0140",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397167,9 +397167,9 @@
         "sourceID": "agency/dc/ATE 0141",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397212,9 +397212,9 @@
         "sourceID": "agency/dc/ATE 0144",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397257,9 +397257,9 @@
         "sourceID": "agency/dc/ATE 0147",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397302,9 +397302,9 @@
         "sourceID": "agency/dc/ATE 0148",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397347,9 +397347,9 @@
         "sourceID": "agency/dc/ATE 0150",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397392,9 +397392,9 @@
         "sourceID": "agency/dc/ATE 0155",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397437,9 +397437,9 @@
         "sourceID": "agency/dc/ATE 0160",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397482,9 +397482,9 @@
         "sourceID": "agency/dc/ATE 0162",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397527,9 +397527,9 @@
         "sourceID": "agency/dc/ATE 0166",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397572,9 +397572,9 @@
         "sourceID": "agency/dc/ATE 0170",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397617,9 +397617,9 @@
         "sourceID": "agency/dc/ATE 0171",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397662,9 +397662,9 @@
         "sourceID": "agency/dc/ATE 0173",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397707,9 +397707,9 @@
         "sourceID": "agency/dc/ATE 0183",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397752,9 +397752,9 @@
         "sourceID": "agency/dc/ATE 0199",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 40.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397797,9 +397797,9 @@
         "sourceID": "agency/dc/ATE 0200",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397842,9 +397842,9 @@
         "sourceID": "agency/dc/ATE 0204",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397887,9 +397887,9 @@
         "sourceID": "agency/dc/ATE 0206",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397932,9 +397932,9 @@
         "sourceID": "agency/dc/ATE 0207",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -397977,9 +397977,9 @@
         "sourceID": "agency/dc/ATE 0209",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398022,9 +398022,9 @@
         "sourceID": "agency/dc/ATE 0211",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398067,9 +398067,9 @@
         "sourceID": "agency/dc/ATE 0212",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 45.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398112,9 +398112,9 @@
         "sourceID": "agency/dc/ATE 0218",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398187,9 +398187,9 @@
         "sourceID": "agency/dc/ATE 0238",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398232,9 +398232,9 @@
         "sourceID": "agency/dc/ATE 0240",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398277,9 +398277,9 @@
         "sourceID": "agency/dc/ATE 0241",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398322,9 +398322,9 @@
         "sourceID": "agency/dc/ATE 0247",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398367,9 +398367,9 @@
         "sourceID": "agency/dc/ATE 0248",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398412,9 +398412,9 @@
         "sourceID": "agency/dc/ATE 0253",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398457,9 +398457,9 @@
         "sourceID": "agency/dc/ATE 0264",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398502,9 +398502,9 @@
         "sourceID": "agency/dc/ATE 0278",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398547,9 +398547,9 @@
         "sourceID": "agency/dc/ATE 0285",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398592,9 +398592,9 @@
         "sourceID": "agency/dc/ATE 0290",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398637,9 +398637,9 @@
         "sourceID": "agency/dc/ATE 0291",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398682,9 +398682,9 @@
         "sourceID": "agency/dc/ATE 0300",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398727,9 +398727,9 @@
         "sourceID": "agency/dc/ATE 0308",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398772,9 +398772,9 @@
         "sourceID": "agency/dc/ATE 0309",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398817,9 +398817,9 @@
         "sourceID": "agency/dc/ATE 0313",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398862,9 +398862,9 @@
         "sourceID": "agency/dc/ATE 0317",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398907,9 +398907,9 @@
         "sourceID": "agency/dc/ATE 0320",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398952,9 +398952,9 @@
         "sourceID": "agency/dc/ATE 0326",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -398997,9 +398997,9 @@
         "sourceID": "agency/dc/ATE 0327",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399042,9 +399042,9 @@
         "sourceID": "agency/dc/ATE 0330",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399087,9 +399087,9 @@
         "sourceID": "agency/dc/ATE 0333",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399132,9 +399132,9 @@
         "sourceID": "agency/dc/ATE 0335",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399177,9 +399177,9 @@
         "sourceID": "agency/dc/ATE 0337",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399222,9 +399222,9 @@
         "sourceID": "agency/dc/ATE 0338",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399267,9 +399267,9 @@
         "sourceID": "agency/dc/ATE 0340",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399312,9 +399312,9 @@
         "sourceID": "agency/dc/ATE 0341",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399357,9 +399357,9 @@
         "sourceID": "agency/dc/ATE 0345",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399402,9 +399402,9 @@
         "sourceID": "agency/dc/ATE 0352",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399447,9 +399447,9 @@
         "sourceID": "agency/dc/ATE 0356",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399492,9 +399492,9 @@
         "sourceID": "agency/dc/ATE 0364",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399537,9 +399537,9 @@
         "sourceID": "agency/dc/ATE 0365",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399582,9 +399582,9 @@
         "sourceID": "agency/dc/ATE 0369",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399627,9 +399627,9 @@
         "sourceID": "agency/dc/ATE 0381",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -399672,9 +399672,9 @@
         "sourceID": "agency/dc/ATE 0383",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -400912,9 +400912,9 @@
         "sourceID": "agency/dc/ATE 0413",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 50.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -400954,9 +400954,9 @@
         "sourceID": "agency/dc/ATE 0416",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 50.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -400996,9 +400996,9 @@
         "sourceID": "agency/dc/ATE 0462",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402199,9 +402199,9 @@
         "sourceID": "agency/dc/ATE 0492",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 40.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402301,9 +402301,9 @@
         "sourceID": "agency/dc/ATE 0523",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402346,9 +402346,9 @@
         "sourceID": "agency/dc/ATE 0524",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402391,9 +402391,9 @@
         "sourceID": "agency/dc/ATE 0525",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402436,9 +402436,9 @@
         "sourceID": "agency/dc/ATE 0527",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402481,9 +402481,9 @@
         "sourceID": "agency/dc/ATE 0528",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402526,9 +402526,9 @@
         "sourceID": "agency/dc/ATE 0530",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402571,9 +402571,9 @@
         "sourceID": "agency/dc/ATE 0531",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402616,9 +402616,9 @@
         "sourceID": "agency/dc/ATE 0532",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402661,9 +402661,9 @@
         "sourceID": "agency/dc/ATE 0536",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402706,9 +402706,9 @@
         "sourceID": "agency/dc/ATE 0538",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402751,9 +402751,9 @@
         "sourceID": "agency/dc/ATE 0539",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402796,9 +402796,9 @@
         "sourceID": "agency/dc/ATE 0545",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402841,9 +402841,9 @@
         "sourceID": "agency/dc/ATE 0551",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402886,9 +402886,9 @@
         "sourceID": "agency/dc/ATE 0552",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402931,9 +402931,9 @@
         "sourceID": "agency/dc/ATE 0553",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -402976,9 +402976,9 @@
         "sourceID": "agency/dc/ATE 0554",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403048,9 +403048,9 @@
         "sourceID": "agency/dc/ATE 0556",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403153,9 +403153,9 @@
         "sourceID": "agency/dc/ATE 0560",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403198,9 +403198,9 @@
         "sourceID": "agency/dc/ATE 0576",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403243,9 +403243,9 @@
         "sourceID": "agency/dc/ATE 0578",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403288,9 +403288,9 @@
         "sourceID": "agency/dc/ATE 0579",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -403393,9 +403393,9 @@
         "sourceID": "agency/dc/ATE 0584",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -413902,9 +413902,9 @@
         "sourceID": "agency/dc/ATE 0704",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -413947,9 +413947,9 @@
         "sourceID": "agency/dc/ATE 0705",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -413992,9 +413992,9 @@
         "sourceID": "agency/dc/ATE 0706",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -414037,9 +414037,9 @@
         "sourceID": "agency/dc/ATE 0707",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -417140,9 +417140,9 @@
         "sourceID": "agency/dc/ATE 0785",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -417642,9 +417642,9 @@
         "sourceID": "agency/dc/ATE 0808",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419161,9 +419161,9 @@
         "sourceID": "agency/dc/ATE 0823",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419206,9 +419206,9 @@
         "sourceID": "agency/dc/ATE 0824",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419251,9 +419251,9 @@
         "sourceID": "agency/dc/ATE 0827",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419296,9 +419296,9 @@
         "sourceID": "agency/dc/ATE 0828",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419341,9 +419341,9 @@
         "sourceID": "agency/dc/ATE 0831",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419386,9 +419386,9 @@
         "sourceID": "agency/dc/ATE 0832",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419431,9 +419431,9 @@
         "sourceID": "agency/dc/ATE 0833",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419476,9 +419476,9 @@
         "sourceID": "agency/dc/ATE 0834",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419521,9 +419521,9 @@
         "sourceID": "agency/dc/ATE 0835",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419566,9 +419566,9 @@
         "sourceID": "agency/dc/ATE 0837",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419611,9 +419611,9 @@
         "sourceID": "agency/dc/ATE 0838",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419656,9 +419656,9 @@
         "sourceID": "agency/dc/ATE 0839",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419701,9 +419701,9 @@
         "sourceID": "agency/dc/ATE 0840",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419746,9 +419746,9 @@
         "sourceID": "agency/dc/ATE 0841",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419791,9 +419791,9 @@
         "sourceID": "agency/dc/ATE 0842",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419836,9 +419836,9 @@
         "sourceID": "agency/dc/ATE 0843",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419881,9 +419881,9 @@
         "sourceID": "agency/dc/ATE 0844",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419926,9 +419926,9 @@
         "sourceID": "agency/dc/ATE 0848",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -419971,9 +419971,9 @@
         "sourceID": "agency/dc/ATE 0849",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420016,9 +420016,9 @@
         "sourceID": "agency/dc/ATE 0850",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420061,9 +420061,9 @@
         "sourceID": "agency/dc/ATE 0851",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420106,9 +420106,9 @@
         "sourceID": "agency/dc/ATE 0853",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420151,9 +420151,9 @@
         "sourceID": "agency/dc/ATE 0854",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420196,9 +420196,9 @@
         "sourceID": "agency/dc/ATE 0863",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420241,9 +420241,9 @@
         "sourceID": "agency/dc/ATE 0865",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420286,9 +420286,9 @@
         "sourceID": "agency/dc/ATE 0869",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420331,9 +420331,9 @@
         "sourceID": "agency/dc/ATE 0870",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420376,9 +420376,9 @@
         "sourceID": "agency/dc/ATE 0874",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420421,9 +420421,9 @@
         "sourceID": "agency/dc/ATE 0883",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420466,9 +420466,9 @@
         "sourceID": "agency/dc/ATE 0887",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420511,9 +420511,9 @@
         "sourceID": "agency/dc/ATE 0888",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420556,9 +420556,9 @@
         "sourceID": "agency/dc/ATE 0891",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -420601,9 +420601,9 @@
         "sourceID": "agency/dc/ATE 0892",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -421602,9 +421602,9 @@
         "sourceID": "agency/dc/ATE 0900",
         "sourceURL": "https://asc.ddot.dc.gov/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -426166,9 +426166,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-100-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-100-n-broad-street"
@@ -426206,9 +426206,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-100-s-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-100-s-broad-street"
@@ -426246,9 +426246,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-1200-s-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-1200-s-broad-street"
@@ -426286,9 +426286,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-1700-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-1700-n-broad-street"
@@ -426370,9 +426370,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-2200-s-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-2200-s-broad-street"
@@ -426410,9 +426410,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-2500-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-2500-n-broad-street"
@@ -426450,9 +426450,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-2800-s-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-2800-s-broad-street"
@@ -426531,9 +426531,9 @@
         "sourceID": "philadelphia-route13/agency-philadelphia-addresses-3100-levick-street",
         "sourceURL": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-route13/agency-philadelphia-addresses-3100-levick-street"
@@ -426571,9 +426571,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-3300-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-3300-n-broad-street"
@@ -426652,9 +426652,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-4100-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-4100-n-broad-street"
@@ -426815,9 +426815,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-4900-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-4900-n-broad-street"
@@ -426896,9 +426896,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-5700-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-5700-n-broad-street"
@@ -426977,9 +426977,9 @@
         "sourceID": "philadelphia-route13/agency-philadelphia-addresses-6400-frankford-avenue",
         "sourceURL": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-route13/agency-philadelphia-addresses-6400-frankford-avenue"
@@ -427017,9 +427017,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-6500-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-6500-n-broad-street"
@@ -427057,9 +427057,9 @@
         "sourceID": "philadelphia-route13/agency-philadelphia-addresses-7000-frankford-avenue",
         "sourceURL": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-route13/agency-philadelphia-addresses-7000-frankford-avenue"
@@ -427097,9 +427097,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-7000-old-york-road",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-7000-old-york-road"
@@ -427137,9 +427137,9 @@
         "sourceID": "philadelphia-report/agency-philadelphia-addresses-800-n-broad-street",
         "sourceURL": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-report/agency-philadelphia-addresses-800-n-broad-street"
@@ -427177,9 +427177,9 @@
         "sourceID": "philadelphia-route13/agency-philadelphia-addresses-8300-frankford-avenue",
         "sourceURL": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-route13/agency-philadelphia-addresses-8300-frankford-avenue"
@@ -427217,9 +427217,9 @@
         "sourceID": "philadelphia-route13/agency-philadelphia-addresses-9900-frankford-avenue",
         "sourceURL": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "philadelphia-route13/agency-philadelphia-addresses-9900-frankford-avenue"
@@ -432060,9 +432060,9 @@
         "sourceID": "seattle-school/agency-seattle-se45",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se45"
@@ -433214,9 +433214,9 @@
         "sourceID": "seattle-school/agency-seattle-se46",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se46"
@@ -433763,9 +433763,9 @@
         "sourceID": "seattle-school/agency-seattle-se47",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se47"
@@ -434158,9 +434158,9 @@
         "sourceID": "seattle-school/agency-seattle-se48",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se48"
@@ -434193,12 +434193,12 @@
         "sourceID": "seattle-school/agency-seattle-se49",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
-        "seattle-roads/12353875/0",
+        "seattle-roads/12449431/0",
         "seattle-school/agency-seattle-se49"
       ],
       "travelBearing": 0
@@ -434229,15 +434229,15 @@
         "sourceID": "seattle-school/agency-seattle-se50",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
-        "seattle-roads/12344941/0",
-        "seattle-roads/12344942/0",
-        "seattle-roads/12344943/0",
-        "seattle-roads/12354928/0",
+        "seattle-roads/12440497/0",
+        "seattle-roads/12440498/0",
+        "seattle-roads/12440499/0",
+        "seattle-roads/12450484/0",
         "seattle-school/agency-seattle-se50"
       ],
       "travelBearing": 180
@@ -434898,9 +434898,9 @@
         "sourceID": "seattle-school/agency-seattle-se51",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se51"
@@ -435920,9 +435920,9 @@
         "sourceID": "seattle-school/agency-seattle-se52",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se52"
@@ -436424,9 +436424,9 @@
         "sourceID": "seattle-school/agency-seattle-se57",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se57"
@@ -437009,9 +437009,9 @@
         "sourceID": "seattle-school/agency-seattle-se58",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se58"
@@ -437746,9 +437746,9 @@
         "sourceID": "seattle-school/agency-seattle-se60",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se60"
@@ -438407,9 +438407,9 @@
         "sourceID": "seattle-school/agency-seattle-se61",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se61"
@@ -438839,9 +438839,9 @@
         "sourceID": "seattle-school/agency-seattle-se62",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se62"
@@ -439430,9 +439430,9 @@
         "sourceID": "seattle-school/agency-seattle-se63",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se63"
@@ -440557,9 +440557,9 @@
         "sourceID": "seattle-school/agency-seattle-se64",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se64"
@@ -441124,9 +441124,9 @@
         "sourceID": "seattle-school/agency-seattle-se65",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se65"
@@ -442004,9 +442004,9 @@
         "sourceID": "seattle-school/agency-seattle-se67",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se67"
@@ -442039,9 +442039,9 @@
         "sourceID": "seattle-school/agency-seattle-se70",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se70"
@@ -443467,9 +443467,9 @@
         "sourceID": "seattle-school/agency-seattle-se71",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se71"
@@ -443502,9 +443502,9 @@
         "sourceID": "seattle-school/agency-seattle-se73",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se73"
@@ -443537,9 +443537,9 @@
         "sourceID": "seattle-school/agency-seattle-se74",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se74"
@@ -444181,9 +444181,9 @@
         "sourceID": "seattle-school/agency-seattle-se75",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se75"
@@ -444647,9 +444647,9 @@
         "sourceID": "seattle-school/agency-seattle-se79",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se79"
@@ -445157,9 +445157,9 @@
         "sourceID": "seattle-school/agency-seattle-se80",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se80"
@@ -446058,9 +446058,9 @@
         "sourceID": "seattle-school/agency-seattle-se81",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se81"
@@ -446516,9 +446516,9 @@
         "sourceID": "seattle-school/agency-seattle-se82",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se82"
@@ -447084,9 +447084,9 @@
         "sourceID": "seattle-school/agency-seattle-se83",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se83"
@@ -447119,9 +447119,9 @@
         "sourceID": "seattle-school/agency-seattle-se84",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se84"
@@ -447154,9 +447154,9 @@
         "sourceID": "seattle-school/agency-seattle-se85",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se85"
@@ -447189,9 +447189,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf086",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf086"
@@ -447223,9 +447223,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf087",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf087"
@@ -447257,9 +447257,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf088",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf088"
@@ -447291,9 +447291,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf089",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf089"
@@ -447325,9 +447325,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf090",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf090"
@@ -447359,9 +447359,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf091",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf091"
@@ -447393,9 +447393,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf092",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf092"
@@ -447427,9 +447427,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf093",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf093"
@@ -447461,9 +447461,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf094",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf094"
@@ -447495,9 +447495,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf095",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf095"
@@ -447529,9 +447529,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf096",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf096"
@@ -447563,9 +447563,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf097",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf097"
@@ -447597,9 +447597,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf098",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf098"
@@ -447631,9 +447631,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf099",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf099"
@@ -447665,9 +447665,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf102",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf102"
@@ -447699,9 +447699,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf103",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf103"
@@ -447733,9 +447733,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf104",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf104"
@@ -447767,9 +447767,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf105",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf105"
@@ -447801,9 +447801,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf106",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf106"
@@ -447835,9 +447835,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf107",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf107"
@@ -447869,9 +447869,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf108",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf108"
@@ -447903,9 +447903,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf109",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf109"
@@ -447937,9 +447937,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf110",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf110"
@@ -447971,9 +447971,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf111",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf111"
@@ -448005,9 +448005,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf112",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf112"
@@ -448039,9 +448039,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf113",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf113"
@@ -448073,9 +448073,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf114",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf114"
@@ -448107,9 +448107,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf115",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf115"
@@ -448141,9 +448141,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf117",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf117"
@@ -448175,9 +448175,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf118",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf118"
@@ -448209,9 +448209,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf119",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf119"
@@ -448243,9 +448243,9 @@
         "sourceID": "seattle-school/agency-seattle-seaf121",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-seaf121"
@@ -448277,9 +448277,9 @@
         "sourceID": "agency/sf/1",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448318,9 +448318,9 @@
         "sourceID": "agency/sf/10",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448359,9 +448359,9 @@
         "sourceID": "agency/sf/11",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448400,9 +448400,9 @@
         "sourceID": "agency/sf/12",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448441,9 +448441,9 @@
         "sourceID": "agency/sf/14",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448482,9 +448482,9 @@
         "sourceID": "agency/sf/15",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448523,9 +448523,9 @@
         "sourceID": "agency/sf/16",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448564,9 +448564,9 @@
         "sourceID": "agency/sf/17",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448605,9 +448605,9 @@
         "sourceID": "agency/sf/18",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448647,9 +448647,9 @@
         "sourceID": "agency/sf/2",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448688,9 +448688,9 @@
         "sourceID": "agency/sf/20",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448729,9 +448729,9 @@
         "sourceID": "agency/sf/21",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448770,9 +448770,9 @@
         "sourceID": "agency/sf/22",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448811,9 +448811,9 @@
         "sourceID": "agency/sf/23",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448852,9 +448852,9 @@
         "sourceID": "agency/sf/24",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448893,9 +448893,9 @@
         "sourceID": "agency/sf/25",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448935,9 +448935,9 @@
         "sourceID": "agency/sf/26",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -448977,9 +448977,9 @@
         "sourceID": "agency/sf/27",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449018,9 +449018,9 @@
         "sourceID": "agency/sf/28",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449059,9 +449059,9 @@
         "sourceID": "agency/sf/29",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449100,9 +449100,9 @@
         "sourceID": "agency/sf/3",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449141,9 +449141,9 @@
         "sourceID": "agency/sf/30",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449182,9 +449182,9 @@
         "sourceID": "agency/sf/31",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449223,9 +449223,9 @@
         "sourceID": "agency/sf/32",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449264,9 +449264,9 @@
         "sourceID": "agency/sf/33",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449305,9 +449305,9 @@
         "sourceID": "agency/sf/4",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449346,9 +449346,9 @@
         "sourceID": "agency/sf/5",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 30.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449387,9 +449387,9 @@
         "sourceID": "agency/sf/6",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449428,9 +449428,9 @@
         "sourceID": "agency/sf/7",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449469,9 +449469,9 @@
         "sourceID": "agency/sf/8",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 25.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449510,9 +449510,9 @@
         "sourceID": "agency/sf/9",
         "sourceURL": "https://www.sfmta.com/projects/speed-safety-cameras",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -449554,9 +449554,9 @@
         "sourceID": "agency/tacoma/WATCFS01",
         "sourceURL": "https://www.arcgis.com/home/item.html?id=ed8eb6a8c87643faa3ea1c6864301c05",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 35.0,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitCandidate": {
         "conditional": false,
@@ -454205,9 +454205,9 @@
         "sourceID": "tacoma-school/agency-tacoma-watcsz03",
         "sourceURL": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "tacoma-school/agency-tacoma-watcsz03"
@@ -454243,9 +454243,9 @@
         "sourceID": "tacoma-school/agency-tacoma-watcsz04",
         "sourceURL": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "tacoma-school/agency-tacoma-watcsz04"
@@ -454281,9 +454281,9 @@
         "sourceID": "tacoma-school/agency-tacoma-watcsz05",
         "sourceURL": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "tacoma-school/agency-tacoma-watcsz05"
@@ -454319,9 +454319,9 @@
         "sourceID": "tacoma-school/agency-tacoma-watcsz06",
         "sourceURL": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "tacoma-school/agency-tacoma-watcsz06"
@@ -461439,7 +461439,8 @@
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/10015123533"
+        "osm/node/10015123533",
+        "osm/way/83128395"
       ]
     },
     {
@@ -494437,9 +494438,9 @@
         "sourceID": "seattle-school/agency-seattle-se43",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se43"
@@ -495179,9 +495180,9 @@
         "sourceID": "seattle-school/agency-seattle-se44",
         "sourceURL": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:59:58Z",
+        "validUntil": "2027-01-13T20:39:38Z",
         "value": 20,
-        "verifiedAt": "2026-12-07T14:59:58Z"
+        "verifiedAt": "2026-12-14T20:39:38Z"
       },
       "speedLimitEvidenceIDs": [
         "seattle-school/agency-seattle-se44"
@@ -503968,9 +503969,9 @@
         "sourceID": "osm/node/12409994870",
         "sourceURL": "https://www.openstreetmap.org/node/12409994870",
         "unit": "mph",
-        "validUntil": "2026-12-16T12:46:34Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-16T12:46:34Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/12409994870",
@@ -504003,9 +504004,9 @@
         "sourceID": "osm/node/12409994871",
         "sourceURL": "https://www.openstreetmap.org/node/12409994871",
         "unit": "mph",
-        "validUntil": "2026-12-16T12:46:34Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-16T12:46:34Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/12409994871",
@@ -510545,7 +510546,8 @@
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/13073384769"
+        "osm/node/13073384769",
+        "osm/way/83128398"
       ]
     },
     {
@@ -515946,9 +515948,9 @@
         "sourceID": "osm/node/13673213796",
         "sourceURL": "https://www.openstreetmap.org/node/13673213796",
         "unit": "mph",
-        "validUntil": "2026-12-16T12:46:34Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-16T12:46:34Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/13673213796",
@@ -515981,9 +515983,9 @@
         "sourceID": "osm/node/13673213797",
         "sourceURL": "https://www.openstreetmap.org/node/13673213797",
         "unit": "mph",
-        "validUntil": "2026-12-16T12:46:34Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-16T12:46:34Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/13673213797",
@@ -520089,6 +520091,70 @@
       "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
       "geometry": [
         {
+          "latitude": 41.8973864,
+          "longitude": -87.8837002
+        }
+      ],
+      "id": "osm-node-14068824216",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-14068824216",
+      "sourceIDs": [
+        "osm/node/14068824216"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 41.897204,
+          "longitude": -87.8833334
+        }
+      ],
+      "id": "osm-node-14068824217",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-14068824217",
+      "sourceIDs": [
+        "osm/node/14068824217"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 41.8969388,
+          "longitude": -87.8834947
+        }
+      ],
+      "id": "osm-node-14068824218",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-14068824218",
+      "sourceIDs": [
+        "osm/node/14068824218"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 41.8971326,
+          "longitude": -87.8838754
+        }
+      ],
+      "id": "osm-node-14068824219",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-14068824219",
+      "sourceIDs": [
+        "osm/node/14068824219"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
           "latitude": 39.7640826,
           "longitude": -105.1096641
         }
@@ -521997,9 +522063,9 @@
         "sourceID": "overture/14d431e5-d936-4f0a-b684-1fb90fe2fa45",
         "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 45.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14253944643",
@@ -522966,15 +523032,16 @@
         "sourceID": "osm/node/14307310401",
         "sourceURL": "https://www.openstreetmap.org/node/14307310401",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307310401",
         "osm/relation/21748597",
-        "overture/79bb3ec2-f79e-433e-a15d-e0dcfa6cbd22",
-        "overture/d45334ef-1609-44f5-a38a-0b0c58950db8"
+        "osm/way/1052054027",
+        "osm/way/1375772498",
+        "osm/way/1375772499"
       ],
       "travelBearing": 218.3
     },
@@ -523002,18 +523069,14 @@
         "sourceID": "osm/node/14307328213",
         "sourceURL": "https://www.openstreetmap.org/node/14307328213",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307328213",
         "osm/relation/21748611",
-        "overture/0cf61725-00dd-4410-99c9-d8b3b4f83ac1",
-        "overture/73c61740-6bbd-4a3a-81f8-ac3f42ed0ae6",
-        "overture/96a6afa5-6887-48e1-9b50-b77107094d3f",
-        "overture/b7d8dba9-4b51-473c-875f-d8e386232978",
-        "overture/be1ba28e-b06e-40e5-9587-462eb08d1447"
+        "osm/way/684812637"
       ],
       "travelBearing": 19.3
     },
@@ -523041,14 +523104,14 @@
         "sourceID": "osm/node/14307328216",
         "sourceURL": "https://www.openstreetmap.org/node/14307328216",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307328216",
         "osm/relation/21748612",
-        "overture/e1641d07-0280-4d8f-99a4-44c5169e48ab"
+        "osm/way/684812635"
       ],
       "travelBearing": 177.1
     },
@@ -523222,14 +523285,14 @@
         "sourceID": "osm/node/14307774795",
         "sourceURL": "https://www.openstreetmap.org/node/14307774795",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307774795",
         "osm/relation/21751878",
-        "overture/3c7adf31-853c-4c3e-a3ec-e2dee3f7d14a"
+        "osm/way/786543929"
       ],
       "travelBearing": 300.8
     },
@@ -523257,15 +523320,14 @@
         "sourceID": "osm/node/14307774798",
         "sourceURL": "https://www.openstreetmap.org/node/14307774798",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307774798",
         "osm/relation/21751879",
-        "overture/3c7adf31-853c-4c3e-a3ec-e2dee3f7d14a",
-        "overture/a60e98ad-7e7f-49fb-9ca4-5e580a89b117"
+        "osm/way/786543929"
       ],
       "travelBearing": 120.8
     },
@@ -523367,15 +523429,14 @@
         "sourceID": "osm/node/14307809201",
         "sourceURL": "https://www.openstreetmap.org/node/14307809201",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307809201",
         "osm/relation/21751880",
-        "overture/0974c277-03ff-48e5-ac42-6c27a6cadbc5",
-        "overture/c6790880-2f60-4917-bbad-b68f29bf7f3f"
+        "osm/way/1371965683"
       ],
       "travelBearing": 121.1
     },
@@ -523403,17 +523464,14 @@
         "sourceID": "osm/node/14307809204",
         "sourceURL": "https://www.openstreetmap.org/node/14307809204",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-06T14:56:35Z",
         "value": 25.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14307809204",
         "osm/relation/21751881",
-        "overture/03ace857-7e78-4c8c-a6bb-dcfa320bb907",
-        "overture/083305e7-9738-4f35-8ddd-a76dbc86f8e0",
-        "overture/d3b2622f-7ef1-4583-bd4a-2da24d9a7300",
-        "overture/f6947b1a-2ed2-4061-872a-a3fa55ad4665"
+        "osm/way/38154794"
       ],
       "travelBearing": 301.0
     },
@@ -523932,9 +523990,9 @@
         "sourceID": "osm/node/14324159484",
         "sourceURL": "https://www.openstreetmap.org/node/14324159484",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324159484",
@@ -524151,9 +524209,9 @@
         "sourceID": "osm/node/14324159491",
         "sourceURL": "https://www.openstreetmap.org/node/14324159491",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324159491",
@@ -524369,9 +524427,9 @@
         "sourceID": "osm/node/14324159498",
         "sourceURL": "https://www.openstreetmap.org/node/14324159498",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324159498",
@@ -524401,9 +524459,9 @@
         "sourceID": "osm/node/14324159499",
         "sourceURL": "https://www.openstreetmap.org/node/14324159499",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324159499",
@@ -524495,9 +524553,9 @@
         "sourceID": "osm/node/14324168202",
         "sourceURL": "https://www.openstreetmap.org/node/14324168202",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168202",
@@ -524527,9 +524585,9 @@
         "sourceID": "osm/node/14324168203",
         "sourceURL": "https://www.openstreetmap.org/node/14324168203",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168203",
@@ -524621,9 +524679,9 @@
         "sourceID": "osm/node/14324168206",
         "sourceURL": "https://www.openstreetmap.org/node/14324168206",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168206",
@@ -524654,9 +524712,9 @@
         "sourceID": "osm/node/14324168207",
         "sourceURL": "https://www.openstreetmap.org/node/14324168207",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168207",
@@ -524702,9 +524760,9 @@
         "sourceID": "osm/node/14324168209",
         "sourceURL": "https://www.openstreetmap.org/node/14324168209",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168209",
@@ -524875,9 +524933,9 @@
         "sourceID": "osm/node/14324168215",
         "sourceURL": "https://www.openstreetmap.org/node/14324168215",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168215",
@@ -524909,9 +524967,9 @@
         "sourceID": "osm/node/14324168216",
         "sourceURL": "https://www.openstreetmap.org/node/14324168216",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168216",
@@ -524942,9 +525000,9 @@
         "sourceID": "osm/node/14324168217",
         "sourceURL": "https://www.openstreetmap.org/node/14324168217",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 30.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168217",
@@ -524974,9 +525032,9 @@
         "sourceID": "osm/node/14324168218",
         "sourceURL": "https://www.openstreetmap.org/node/14324168218",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 30.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168218",
@@ -525006,9 +525064,9 @@
         "sourceID": "osm/node/14324168219",
         "sourceURL": "https://www.openstreetmap.org/node/14324168219",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168219",
@@ -525132,9 +525190,9 @@
         "sourceID": "osm/node/14324168223",
         "sourceURL": "https://www.openstreetmap.org/node/14324168223",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168223",
@@ -525164,9 +525222,9 @@
         "sourceID": "osm/node/14324168224",
         "sourceURL": "https://www.openstreetmap.org/node/14324168224",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168224",
@@ -525227,9 +525285,9 @@
         "sourceID": "osm/node/14324168226",
         "sourceURL": "https://www.openstreetmap.org/node/14324168226",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 35.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
         "osm/node/14324168226",
@@ -525447,9 +525505,9 @@
         "sourceID": "overture/0c0e3aae-8408-478f-ba62-0362958692cd",
         "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
         "unit": "mph",
-        "validUntil": "2026-12-23T14:36:12Z",
+        "validUntil": "2027-01-02T00:00:00Z",
         "value": 40.0,
-        "verifiedAt": "2026-11-23T14:36:12Z"
+        "verifiedAt": "2026-12-14T20:55:19Z"
       },
       "speedLimitEvidenceIDs": [
         "overture/0c0e3aae-8408-478f-ba62-0362958692cd",
@@ -525643,6 +525701,25 @@
       "siteID": "osm-node-14400752096",
       "sourceIDs": [
         "osm/node/14400752096"
+      ],
+      "speedLimit": {
+        "basis": "conservative-lower-bound",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "conservative-suppression-bound",
+        "sourceID": "overture/18fa0a56-1934-46ce-b406-0dce14f41ec7",
+        "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
+        "unit": "mph",
+        "validUntil": "2027-01-02T00:00:00Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:55:19Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "overture/18fa0a56-1934-46ce-b406-0dce14f41ec7",
+        "overture/554a8697-8c87-4d8b-81a6-08e9a12de519",
+        "overture/8bafc7ba-4934-4c7a-a34c-f729bfda09d1",
+        "overture/9d47c82c-5ce0-4d4d-9cd8-276a4b2754d0",
+        "overture/bb0f9b16-638e-4ce2-8cb9-1076f6b7e3c9"
       ]
     },
     {
@@ -526217,19 +526294,21 @@
         "osm/node/14459449799"
       ],
       "speedLimit": {
-        "basis": "osm-posted",
+        "basis": "conservative-lower-bound",
         "conditional": false,
-        "confidence": "community",
-        "semantics": "posted-limit",
-        "sourceID": "osm/node/14459449799",
-        "sourceURL": "https://www.openstreetmap.org/node/14459449799",
+        "confidence": "inferred",
+        "semantics": "conservative-suppression-bound",
+        "sourceID": "overture/27a1b049-6b87-4837-bf53-ad6dc94535ce",
+        "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:56:35Z",
-        "value": 40.0,
+        "validUntil": "2027-01-02T00:00:00Z",
+        "value": 35.0,
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/14459449799"
+        "osm/node/14459449799",
+        "overture/27a1b049-6b87-4837-bf53-ad6dc94535ce",
+        "overture/727715a4-ae35-448e-ac09-9f373b1c32f4"
       ]
     },
     {
@@ -526248,19 +526327,21 @@
         "osm/node/14459449800"
       ],
       "speedLimit": {
-        "basis": "osm-posted",
+        "basis": "conservative-lower-bound",
         "conditional": false,
-        "confidence": "community",
-        "semantics": "posted-limit",
-        "sourceID": "osm/node/14459449800",
-        "sourceURL": "https://www.openstreetmap.org/node/14459449800",
+        "confidence": "inferred",
+        "semantics": "conservative-suppression-bound",
+        "sourceID": "overture/27a1b049-6b87-4837-bf53-ad6dc94535ce",
+        "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
         "unit": "mph",
-        "validUntil": "2027-01-06T14:56:35Z",
-        "value": 40.0,
+        "validUntil": "2027-01-02T00:00:00Z",
+        "value": 35.0,
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/14459449800"
+        "osm/node/14459449800",
+        "overture/27a1b049-6b87-4837-bf53-ad6dc94535ce",
+        "overture/727715a4-ae35-448e-ac09-9f373b1c32f4"
       ]
     },
     {
@@ -526323,7 +526404,9 @@
         "verifiedAt": "2026-12-07T14:57:39Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/relation/1783000"
+        "osm/relation/1783000",
+        "osm/way/1473761670",
+        "osm/way/219475246"
       ],
       "travelBearing": 174.5
     },
@@ -528645,6 +528728,21 @@
       "siteID": "osm-node-2876762610",
       "sourceIDs": [
         "osm/node/2876762610"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/548192919",
+        "sourceURL": "https://www.openstreetmap.org/way/548192919",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/548192919"
       ]
     },
     {
@@ -528757,6 +528855,21 @@
       "siteID": "osm-node-2876762803",
       "sourceIDs": [
         "osm/node/2876762803"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/544825021",
+        "sourceURL": "https://www.openstreetmap.org/way/544825021",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/544825021"
       ]
     },
     {
@@ -528789,6 +528902,21 @@
       "siteID": "osm-node-2876762805",
       "sourceIDs": [
         "osm/node/2876762805"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/519385666",
+        "sourceURL": "https://www.openstreetmap.org/way/519385666",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 25.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/519385666"
       ]
     },
     {
@@ -528821,6 +528949,21 @@
       "siteID": "osm-node-2876762904",
       "sourceIDs": [
         "osm/node/2876762904"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/947541481",
+        "sourceURL": "https://www.openstreetmap.org/way/947541481",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/947541481"
       ]
     },
     {
@@ -528981,6 +529124,21 @@
       "siteID": "osm-node-2876763211",
       "sourceIDs": [
         "osm/node/2876763211"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/425003621",
+        "sourceURL": "https://www.openstreetmap.org/way/425003621",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 35.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/425003621"
       ]
     },
     {
@@ -529077,6 +529235,21 @@
       "siteID": "osm-node-2876763304",
       "sourceIDs": [
         "osm/node/2876763304"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/1009794080",
+        "sourceURL": "https://www.openstreetmap.org/way/1009794080",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/1009794080"
       ]
     },
     {
@@ -529109,6 +529282,21 @@
       "siteID": "osm-node-2876763603",
       "sourceIDs": [
         "osm/node/2876763603"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/806279812",
+        "sourceURL": "https://www.openstreetmap.org/way/806279812",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/806279812"
       ]
     },
     {
@@ -529205,6 +529393,21 @@
       "siteID": "osm-node-2876764201",
       "sourceIDs": [
         "osm/node/2876764201"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/1562097750",
+        "sourceURL": "https://www.openstreetmap.org/way/1562097750",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/1562097750"
       ]
     },
     {
@@ -529333,6 +529536,21 @@
       "siteID": "osm-node-2876764503",
       "sourceIDs": [
         "osm/node/2876764503"
+      ],
+      "speedLimit": {
+        "basis": "road-matched",
+        "conditional": false,
+        "confidence": "inferred",
+        "semantics": "posted-limit",
+        "sourceID": "osm/way/546649577",
+        "sourceURL": "https://www.openstreetmap.org/way/546649577",
+        "unit": "mph",
+        "validUntil": "2027-01-13T20:52:47Z",
+        "value": 30.0,
+        "verifiedAt": "2026-12-14T20:52:47Z"
+      },
+      "speedLimitEvidenceIDs": [
+        "osm/way/546649577"
       ]
     },
     {
@@ -532951,6 +533169,70 @@
       "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
       "geometry": [
         {
+          "latitude": 39.62416,
+          "longitude": -104.904093
+        }
+      ],
+      "id": "osm-node-4666462982",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-4666462982",
+      "sourceIDs": [
+        "osm/node/4666462982"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 39.6238558,
+          "longitude": -104.9042847
+        }
+      ],
+      "id": "osm-node-4666463292",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-4666463292",
+      "sourceIDs": [
+        "osm/node/4666463292"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 39.6236807,
+          "longitude": -104.9039759
+        }
+      ],
+      "id": "osm-node-4666463303",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-4666463303",
+      "sourceIDs": [
+        "osm/node/4666463303"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
+          "latitude": 39.6239941,
+          "longitude": -104.9037919
+        }
+      ],
+      "id": "osm-node-4666463308",
+      "kind": "redLight",
+      "label": "Mapped camera",
+      "siteID": "osm-node-4666463308",
+      "sourceIDs": [
+        "osm/node/4666463308"
+      ]
+    },
+    {
+      "evidence": "OpenStreetMap mapped device; not independently field-verified. Camera-facing direction is not treated as vehicle direction.",
+      "geometry": [
+        {
           "latitude": 28.5517074,
           "longitude": -81.5421485
         }
@@ -533409,7 +533691,9 @@
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/49540954"
+        "osm/node/49540954",
+        "osm/way/404934211",
+        "osm/way/83204410"
       ]
     },
     {
@@ -536442,7 +536726,8 @@
       },
       "speedLimitEvidenceIDs": [
         "osm/node/6271876621",
-        "osm/relation/9316511"
+        "osm/relation/9316511",
+        "osm/way/806279812"
       ]
     },
     {
@@ -543230,7 +543515,8 @@
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/9661371678"
+        "osm/node/9661371678",
+        "osm/way/947542418"
       ]
     },
     {
@@ -543261,7 +543547,8 @@
         "verifiedAt": "2026-12-07T14:56:35Z"
       },
       "speedLimitEvidenceIDs": [
-        "osm/node/9661371680"
+        "osm/node/9661371680",
+        "osm/way/83128398"
       ]
     },
     {
@@ -549634,15 +549921,15 @@
     }
   ],
   "coverage": "U.S. community data plus reviewed Albuquerque and agency supplements in Census metros. Coverage is incomplete; see Sources.",
-  "generatedAt": "2026-12-14T18:34:56Z",
+  "generatedAt": "2026-12-15T02:59:28Z",
   "schemaVersion": 1,
   "sources": [
     {
-      "checkedAt": "2026-11-30T15:08:04Z",
+      "checkedAt": "2026-12-07T14:56:35Z",
       "id": "osm",
       "license": "ODbL-1.0",
       "name": "OpenStreetMap contributors",
-      "status": "Community coverage; incomplete. Source timestamps: 2026-12-07T14:56:35Z, 2026-12-07T14:57:39Z, 2026-11-30T15:08:04Z",
+      "status": "Community coverage; incomplete. Source timestamps: 2026-12-07T14:56:35Z, 2026-12-07T14:57:39Z, 2026-12-14T20:38:36Z",
       "url": "https://www.openstreetmap.org/copyright"
     },
     {
@@ -549670,7 +549957,7 @@
       "url": "https://rrnm.gov/1584/STOP-Safe-Traffic-Operations-Program"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "chicago-speed",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "Chicago speed cameras",
@@ -549678,7 +549965,7 @@
       "url": "https://data.cityofchicago.org/d/4i42-qv3h"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "chicago-red",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "Chicago red-light cameras",
@@ -549686,7 +549973,7 @@
       "url": "https://data.cityofchicago.org/d/thvf-6diy"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "dc",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "DC automated safety cameras",
@@ -549694,7 +549981,7 @@
       "url": "https://asc.ddot.dc.gov/"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "seattle",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "Seattle active safety cameras",
@@ -549702,7 +549989,7 @@
       "url": "https://catalog.data.gov/dataset/automatic-traffic-safety-cameras-atsc-active"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "arlington",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "Arlington photo speed cameras",
@@ -549710,7 +549997,7 @@
       "url": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "tacoma",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "Tacoma automated enforcement",
@@ -549718,7 +550005,7 @@
       "url": "https://www.arcgis.com/home/item.html?id=ed8eb6a8c87643faa3ea1c6864301c05"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "sf",
       "license": "Public agency location facts; see linked source terms. Combined database ODbL-1.0.",
       "name": "San Francisco speed cameras",
@@ -549726,7 +550013,7 @@
       "url": "https://www.sfmta.com/projects/speed-safety-cameras"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "phoenix-points",
       "license": "Agency location facts from the map linked by Phoenix; map tiles and imagery excluded. Combined database ODbL-1.0.",
       "name": "Phoenix published photo safety deployment points",
@@ -549734,7 +550021,7 @@
       "url": "https://www.phoenix.gov/administration/departments/streets/safety-improvements/road-safety-action-plan/photo-safety.html"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "philadelphia-addresses",
       "license": "Public agency location facts with Census/OSM estimates. Combined database ODbL-1.0.",
       "name": "Philadelphia PPA current camera locations",
@@ -549742,7 +550029,7 @@
       "url": "https://philapark.org/speed-cameras/"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "hillsborough-intersections",
       "license": "Public agency location facts with Census/OSM estimates. Combined database ODbL-1.0.",
       "name": "Hillsborough County red-light intersections",
@@ -549750,7 +550037,7 @@
       "url": "https://hcfl.gov/government/codes-and-ordinances/red-for-a-reason/red-light-cameras"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://asc.ddot.dc.gov/",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549774,7 +550061,7 @@
       "url": "https://github.com/aindaco1/road-notice/blob/main/docs/COORS-FIELD-VERIFICATION.md"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549782,7 +550069,7 @@
       "url": "https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549790,7 +550077,7 @@
       "url": "https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549798,7 +550085,7 @@
       "url": "https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement"
     },
     {
-      "checkedAt": "2026-12-07T15:01:51Z",
+      "checkedAt": "2026-12-14T20:41:19Z",
       "id": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Streets_1/FeatureServer/0",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549806,7 +550093,7 @@
       "url": "https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Streets_1/FeatureServer/0"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549814,7 +550101,7 @@
       "url": "https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549822,7 +550109,7 @@
       "url": "https://www.arcgis.com/home/item.html?id=eb99da63af414381852644a4a29fc224"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://www.arcgis.com/home/item.html?id=ed8eb6a8c87643faa3ea1c6864301c05",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -549830,7 +550117,7 @@
       "url": "https://www.arcgis.com/home/item.html?id=ed8eb6a8c87643faa3ea1c6864301c05"
     },
     {
-      "checkedAt": "2026-12-07T15:00:15Z",
+      "checkedAt": "2026-12-14T20:39:54Z",
       "id": "https://www.cabq.gov/automated-speed-enforcement/camera-data",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555214,6 +555501,22 @@
       "url": "https://www.openstreetmap.org/relation/9348456"
     },
     {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/1009794080",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1009794080"
+    },
+    {
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/1052054027",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1052054027"
+    },
+    {
       "checkedAt": "2026-11-16T12:43:34Z",
       "id": "https://www.openstreetmap.org/way/1063372431",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555278,7 +555581,7 @@
       "url": "https://www.openstreetmap.org/way/1208504162"
     },
     {
-      "checkedAt": "2026-11-16T12:46:34Z",
+      "checkedAt": "2026-12-14T20:50:46Z",
       "id": "https://www.openstreetmap.org/way/1370357836",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555286,7 +555589,7 @@
       "url": "https://www.openstreetmap.org/way/1370357836"
     },
     {
-      "checkedAt": "2026-11-16T12:46:34Z",
+      "checkedAt": "2026-12-14T20:50:46Z",
       "id": "https://www.openstreetmap.org/way/1370832921",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555294,7 +555597,31 @@
       "url": "https://www.openstreetmap.org/way/1370832921"
     },
     {
-      "checkedAt": "2026-11-16T12:46:34Z",
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/1371965683",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1371965683"
+    },
+    {
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/1375772498",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1375772498"
+    },
+    {
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/1375772499",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1375772499"
+    },
+    {
+      "checkedAt": "2026-12-14T20:50:46Z",
       "id": "https://www.openstreetmap.org/way/1382530082",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555302,7 +555629,7 @@
       "url": "https://www.openstreetmap.org/way/1382530082"
     },
     {
-      "checkedAt": "2026-11-16T12:46:34Z",
+      "checkedAt": "2026-12-14T20:50:46Z",
       "id": "https://www.openstreetmap.org/way/1382531412",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555324,6 +555651,14 @@
       "name": "Speed-limit evidence",
       "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
       "url": "https://www.openstreetmap.org/way/1413190776"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/1473761670",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1473761670"
     },
     {
       "checkedAt": "2026-12-07T15:12:01Z",
@@ -555358,6 +555693,38 @@
       "url": "https://www.openstreetmap.org/way/1540865754"
     },
     {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/1562097750",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/1562097750"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/219475246",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/219475246"
+    },
+    {
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/38154794",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/38154794"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/404934211",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/404934211"
+    },
+    {
       "checkedAt": "2026-12-07T15:09:00Z",
       "id": "https://www.openstreetmap.org/way/419001737",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555374,12 +555741,28 @@
       "url": "https://www.openstreetmap.org/way/419562397"
     },
     {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/425003621",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/425003621"
+    },
+    {
       "checkedAt": "2026-12-07T15:13:02Z",
       "id": "https://www.openstreetmap.org/way/47795927",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
       "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
       "url": "https://www.openstreetmap.org/way/47795927"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/519385666",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/519385666"
     },
     {
       "checkedAt": "2026-11-16T12:43:34Z",
@@ -555430,6 +555813,30 @@
       "url": "https://www.openstreetmap.org/way/539943948"
     },
     {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/544825021",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/544825021"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/546649577",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/546649577"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/548192919",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/548192919"
+    },
+    {
       "checkedAt": "2026-11-23T14:34:34Z",
       "id": "https://www.openstreetmap.org/way/572473513",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555470,6 +555877,22 @@
       "url": "https://www.openstreetmap.org/way/661157900"
     },
     {
+      "checkedAt": "2026-12-14T20:51:49Z",
+      "id": "https://www.openstreetmap.org/way/684812635",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/684812635"
+    },
+    {
+      "checkedAt": "2026-12-14T20:51:49Z",
+      "id": "https://www.openstreetmap.org/way/684812637",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/684812637"
+    },
+    {
       "checkedAt": "2026-12-07T15:13:02Z",
       "id": "https://www.openstreetmap.org/way/696529563",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555502,12 +555925,28 @@
       "url": "https://www.openstreetmap.org/way/700616838"
     },
     {
+      "checkedAt": "2026-12-14T20:50:46Z",
+      "id": "https://www.openstreetmap.org/way/786543929",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/786543929"
+    },
+    {
       "checkedAt": "2026-12-07T15:12:01Z",
       "id": "https://www.openstreetmap.org/way/792390033",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
       "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
       "url": "https://www.openstreetmap.org/way/792390033"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/806279812",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/806279812"
     },
     {
       "checkedAt": "2026-12-07T15:09:00Z",
@@ -555518,6 +555957,30 @@
       "url": "https://www.openstreetmap.org/way/819501172"
     },
     {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/83128395",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/83128395"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/83128398",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/83128398"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/83204410",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/83204410"
+    },
+    {
       "checkedAt": "2026-12-07T15:09:00Z",
       "id": "https://www.openstreetmap.org/way/869118736",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
@@ -555526,7 +555989,23 @@
       "url": "https://www.openstreetmap.org/way/869118736"
     },
     {
-      "checkedAt": "2026-12-07T14:59:58Z",
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/947541481",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/947541481"
+    },
+    {
+      "checkedAt": "2026-12-14T20:52:47Z",
+      "id": "https://www.openstreetmap.org/way/947542418",
+      "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
+      "name": "Speed-limit evidence",
+      "status": "Posted limit or conservative lower bound; see speed-limit coverage report.",
+      "url": "https://www.openstreetmap.org/way/947542418"
+    },
+    {
+      "checkedAt": "2026-12-14T20:39:38Z",
       "id": "https://www.sfmta.com/projects/speed-safety-cameras",
       "license": "OSM/derived roads: ODbL-1.0; agency posted-limit facts: attribution at source URL.",
       "name": "Speed-limit evidence",
@@ -555534,5 +556013,5 @@
       "url": "https://www.sfmta.com/projects/speed-safety-cameras"
     }
   ],
-  "version": "2026-12-14-a583dce0e3cb-aa7bdc4c"
+  "version": "2026-12-14-d3dda1f95c9a-3a78dffa"
 }

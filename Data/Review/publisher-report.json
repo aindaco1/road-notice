@@ -1,29 +1,29 @@
 {
   "counts": {
     "possibleSpeed": 204,
-    "redLight": 788,
+    "redLight": 796,
     "speed": 1728,
     "speedAndRedLight": 202
   },
   "fetches": [
     {
-      "checkedAt": "2026-12-07T14:59:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "source": "speed",
-      "status": "downloaded"
-    },
-    {
-      "checkedAt": "2026-12-07T14:59:31Z",
-      "source": "enforcement",
-      "status": "downloaded"
+      "status": "retained"
     },
     {
       "error": "HTTP Error 504: Gateway Timeout",
-      "source": "aliases",
+      "source": "enforcement",
       "status": "retained"
+    },
+    {
+      "checkedAt": "2026-12-14T20:39:38Z",
+      "source": "aliases",
+      "status": "downloaded"
     }
   ],
-  "generatedAt": "2026-12-14T18:56:17Z",
-  "records": 2922,
+  "generatedAt": "2026-12-15T02:59:28Z",
+  "records": 2930,
   "review": [
     {
       "id": "osm-relation-545916",
@@ -2939,6 +2939,11 @@
     },
     {
       "consecutiveAbsences": 0,
+      "id": "osm-node-176190348",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
       "id": "osm-node-191002016",
       "reason": "Missing from complete fetch; retained pending review"
     },
@@ -2969,7 +2974,22 @@
     },
     {
       "consecutiveAbsences": 0,
+      "id": "osm-node-4666462947",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "osm-node-4666462974",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
       "id": "osm-node-559892858",
+      "reason": "Missing from complete fetch; retained pending review"
+    },
+    {
+      "consecutiveAbsences": 0,
+      "id": "osm-node-567264153",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
@@ -6503,6 +6523,36 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "osm-node-14068824217",
+      "near": "osm-node-14068824216",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14068824218",
+      "near": "osm-node-14068824216",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14068824218",
+      "near": "osm-node-14068824217",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14068824219",
+      "near": "osm-node-14068824216",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14068824219",
+      "near": "osm-node-14068824217",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14068824219",
+      "near": "osm-node-14068824218",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "osm-node-14096144201",
       "near": "osm-node-14096143602",
       "reason": "Nearby records; no automatic proximity merge"
@@ -7773,6 +7823,96 @@
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
+      "id": "osm-node-4666462982",
+      "near": "osm-node-176190348",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666462982",
+      "near": "osm-node-4666462974",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666462982",
+      "near": "osm-node-4666462947",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463292",
+      "near": "osm-node-176190348",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463292",
+      "near": "osm-node-4666462974",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463292",
+      "near": "osm-node-4666462947",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463292",
+      "near": "osm-node-4666462982",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463303",
+      "near": "osm-node-176190348",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463303",
+      "near": "osm-node-4666463292",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463303",
+      "near": "osm-node-4666462974",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463303",
+      "near": "osm-node-4666462947",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463303",
+      "near": "osm-node-4666462982",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-176190348",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-4666463292",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-4666462974",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-4666463303",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-4666462947",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-4666463308",
+      "near": "osm-node-4666462982",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
       "id": "osm-node-471265871",
       "near": "osm-node-471265870",
       "reason": "Nearby records; no automatic proximity merge"
@@ -8079,12 +8219,32 @@
     },
     {
       "id": "osm-node-567264153",
+      "near": "osm-node-4666463292",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-567264153",
       "near": "osm-node-4666462974",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {
       "id": "osm-node-567264153",
+      "near": "osm-node-4666463303",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-567264153",
+      "near": "osm-node-4666463308",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-567264153",
       "near": "osm-node-4666462947",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-567264153",
+      "near": "osm-node-4666462982",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {

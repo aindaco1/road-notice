@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-14T20:55:19Z",
-  "recordCount": 28093,
+  "checkedAt": "2026-12-21T11:56:23Z",
+  "recordCount": 28094,
   "sourceURL": "https://docs.overturemaps.org/guides/transportation/roads/",
-  "targetRelease": "2026-11-18.0",
+  "targetRelease": "2026-12-16.0",
   "tiles": [
     "Overture/79dd4274b9005814.json",
     "Overture/87d904edbe3f658e.json",

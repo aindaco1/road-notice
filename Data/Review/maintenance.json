@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T03:01:11Z",
+  "generatedAt": "2026-12-21T12:11:31Z",
   "items": [
     {
-      "reason": "851 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
+      "reason": "828 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
       "source": "road-acquisition"
     },
     {
@@ -11,7 +11,7 @@
     },
     {
       "lastGoodAt": null,
-      "reason": "31 regions unavailable, retained or deferred; see regional results",
+      "reason": "34 regions unavailable, retained or deferred; see regional results",
       "source": "overture"
     },
     {
@@ -155,8 +155,8 @@
       "lastGoodAt": null,
       "reason": "Source page changed",
       "removed": [],
-      "source": "denver",
-      "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement"
+      "source": "orlando",
+      "url": "https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations"
     },
     {
       "added": [],
@@ -2657,127 +2657,57 @@
     {
       "lastGoodAt": null,
       "reason": "HTTP Error 504: Gateway Time-out",
-      "source": "osm-roads-05644c1602c6"
+      "source": "osm-roads-24d9ba17ae50"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-268336daa99c"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-324866d84c52"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-38cce1aca109"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-39913a3ce3c6"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-39fc835ef7e6"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-3a74659006b3"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-3aaac3ccdecd"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-3d51ae8164fe"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-3d6a06497eaf"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-3e3303441db1"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-3e33a7fafffc"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-3eae0b91e076"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-40c68b9c27d8"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-40e3464261c5"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-40f000f6cde3"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-41985ce16a92"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-420593e74521"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-429f769d2902"
     },
     {
       "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-4309daef80ca"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-43d12a7e18a3"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-464637396b1d"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-46857f912293"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
+      "reason": "HTTP Error 504: Gateway Time-out",
       "source": "osm-roads-4775f9c0d148"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-47bb17d5e86d"
     },
     {
       "lastGoodAt": null,
@@ -2922,12 +2852,12 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-66d4d28c1ac5"
+      "source": "osm-roads-67851330981d"
     },
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-67851330981d"
+      "source": "osm-roads-682a96125be6"
     },
     {
       "lastGoodAt": null,
@@ -3302,6 +3232,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-aa0cc10e9a6c"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-ac21440ffc08"
     },
     {
@@ -3602,11 +3537,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-dfd2d529d0d4"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-e022ba2fe6ca"
     },
     {
@@ -3638,6 +3568,11 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-e7f88a4c4dca"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-ea0e04407406"
     },
     {
       "lastGoodAt": null,
@@ -3697,6 +3632,11 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-f93e6faeec04"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-f973ba942adb"
     },
     {
@@ -3748,11 +3688,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-83f985a5f81a"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-861bf02b0227"
     },
     {
       "lastGoodAt": null,
@@ -4002,11 +3937,6 @@
     {
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-35aac3fec583"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
       "source": "osm-roads-4030d61a4c3a"
     },
     {
@@ -4083,11 +4013,6 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-ff9d92aadc98"
-    },
-    {
-      "lastGoodAt": null,
-      "reason": "Run acquisition time budget reached",
-      "source": "osm-roads-6c11457c1ff5"
     },
     {
       "lastGoodAt": null,
@@ -4428,7 +4353,42 @@
       "lastGoodAt": null,
       "reason": "Run acquisition time budget reached",
       "source": "osm-roads-388cedb81866"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-035bdc911c2b"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-05644c1602c6"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-08757070b27e"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-0b80d7974f66"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-0c7879543291"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-0f8de0be9a40"
+    },
+    {
+      "lastGoodAt": null,
+      "reason": "Run acquisition time budget reached",
+      "source": "osm-roads-21cdc1ac35cb"
     }
   ],
-  "reviewCount": 603
+  "reviewCount": 595
 }

@@ -7363,303 +7363,303 @@
       "travelBearing": 0
     }
   ],
-  "checkedAt": "2026-12-14T20:39:38Z",
+  "checkedAt": "2026-12-21T11:40:35Z",
   "excluded": [
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788673"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788679"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788681"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788700"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788701"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788702"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788704"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788711"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788719"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788720"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788721"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788722"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788733"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788753"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788775"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788780"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788787"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788788"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788791"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788798"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788825"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788850"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788854"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788870"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788877"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788895"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788896"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788897"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788898"
-    },
-    {
-      "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788899"
+      "sourceRecord": "809810"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "788902"
+      "sourceRecord": "809811"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809812"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809813"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788905"
+      "sourceRecord": "809814"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788906"
+      "sourceRecord": "809815"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788907"
+      "sourceRecord": "809816"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809818"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809819"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809824"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788910"
+      "sourceRecord": "809825"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788912"
+      "sourceRecord": "809826"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809829"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809830"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809831"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809832"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809833"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809834"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809836"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809837"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809838"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809839"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809840"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809841"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809842"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809843"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809844"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809845"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809846"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809847"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809848"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809849"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809850"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809851"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809852"
+    },
+    {
+      "reason": "Not operational",
+      "sourceRecord": "809853"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788914"
+      "sourceRecord": "809858"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788934"
+      "sourceRecord": "809864"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788960"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788961"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788962"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788963"
+      "sourceRecord": "809866"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788964"
+      "sourceRecord": "809885"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788965"
+      "sourceRecord": "809886"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788966"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788968"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788969"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788974"
+      "sourceRecord": "809887"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788975"
+      "sourceRecord": "809889"
     },
     {
       "reason": "Not speed/red-light enforcement",
-      "sourceRecord": "788976"
+      "sourceRecord": "809896"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809904"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809905"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809906"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809907"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809918"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809938"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809960"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809965"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809972"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809973"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809976"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "809983"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810039"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810055"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810062"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810080"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810081"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810082"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810083"
+    },
+    {
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810084"
     },
     {
       "reason": "Not operational",
-      "sourceRecord": "788979"
+      "sourceRecord": "810087"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788980"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810090"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788981"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810091"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788982"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810092"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788983"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810095"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788984"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810097"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788986"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810099"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788987"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810119"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788988"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810010"
     },
     {
-      "reason": "Not operational",
-      "sourceRecord": "788989"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788990"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788991"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788992"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788993"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788994"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788995"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788996"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788997"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788998"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "788999"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "789000"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "789001"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "789002"
-    },
-    {
-      "reason": "Not operational",
-      "sourceRecord": "789003"
+      "reason": "Not speed/red-light enforcement",
+      "sourceRecord": "810035"
     }
   ],
   "id": "dc",

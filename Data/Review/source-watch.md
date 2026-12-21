@@ -1,6 +1,6 @@
 # Source checks
 
-Checked: 2026-12-14T20:39:38Z
+Checked: 2026-12-21T11:40:35Z
 
 | Source | Status | Records | Review |
 |---|---|---:|---|
@@ -33,8 +33,8 @@ Checked: 2026-12-14T20:39:38Z
 | [Tampa red-light program](https://www.tampa.gov/police/info/stop-on-red-tampa) | changed | 0 | Required |
 | [Hillsborough red-light locations](https://hcfl.gov/government/codes-and-ordinances/red-for-a-reason/red-light-cameras) | changed | 0 | Required |
 | [Solana Beach current red-light locations](https://www.cityofsolanabeach.ca.gov/sites/default/files/Solana%20Beach/Community%20Development/Code%20Compliance/SB%20RedLight%2C%20Pkg%202025%202%20sided%20ENG-SPN%20-%20O.pdf) | ok | 0 | — |
-| [Denver photo enforcement program](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement) | changed | 0 | Required |
-| [Orlando red-light program](https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations) | ok | 0 | — |
+| [Denver photo enforcement program](https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Police-Department/Traffic-Enforcement-and-Safety/Photo-Radar-Enforcement) | ok | 0 | — |
+| [Orlando red-light program](https://www.orlando.gov/Parking-Transportation/Red-Light-Camera-Violations) | changed | 0 | Required |
 | [Orlando red-light location map](https://gis.orlando.gov/PDF_Docs/TransportationMaps/RedLightCameras.pdf) | ok | 0 | — |
 | [US speed enforcement program discovery](https://www.iihs.org/research-areas/speed/speed-camera-communities) | changed | 0 | Required |
 | [US red-light enforcement program discovery](https://www.iihs.org/research-areas/red-light-running/red-light-camera-communities) | changed | 0 | Required |

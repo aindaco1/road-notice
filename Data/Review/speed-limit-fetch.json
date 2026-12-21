@@ -40,6 +40,7 @@
     "osm-roads-245bb57964fe",
     "osm-roads-2649c5e7adec",
     "osm-roads-2666c7c0abb0",
+    "osm-roads-268336daa99c",
     "osm-roads-26bab0082c26",
     "osm-roads-26c75e21932a",
     "osm-roads-26cbf5e8fc7c",
@@ -58,15 +59,28 @@
     "osm-roads-368901366f23",
     "osm-roads-378ef12d70a9",
     "osm-roads-3794ccdb4116",
+    "osm-roads-38cce1aca109",
+    "osm-roads-39fc835ef7e6",
+    "osm-roads-3aaac3ccdecd",
     "osm-roads-3c2e30bf5743",
     "osm-roads-3c9fb12fad05",
+    "osm-roads-3d51ae8164fe",
+    "osm-roads-3e33a7fafffc",
+    "osm-roads-3eae0b91e076",
     "osm-roads-3fe0b7c46e3c",
     "osm-roads-4030d61a4c3a",
     "osm-roads-40998e0b320a",
     "osm-roads-40c53df01d52",
+    "osm-roads-41985ce16a92",
+    "osm-roads-420593e74521",
     "osm-roads-42840f7baf73",
+    "osm-roads-4309daef80ca",
     "osm-roads-43ab955919f4",
+    "osm-roads-43d12a7e18a3",
     "osm-roads-45e44279d76a",
+    "osm-roads-464637396b1d",
+    "osm-roads-46857f912293",
+    "osm-roads-47bb17d5e86d",
     "osm-roads-4a07f017f78d",
     "osm-roads-4b7ff8401ff3",
     "osm-roads-4ee3c34d1a3c",
@@ -172,524 +186,532 @@
     "osm-roads-ffcedda93f69",
     "osm-roads-ffed040d4c2a"
   ],
-  "checkedAt": "2026-12-14T20:39:53Z",
+  "checkedAt": "2026-12-21T11:40:48Z",
   "checks": [
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:39:54Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:49Z",
       "id": "abq-camera-limits",
       "records": 21,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:39:54Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:49Z",
       "id": "seattle-school-policy",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
       "error": "HTTP Error 403: Forbidden",
       "id": "chicago-school-park-policy",
       "lastGoodAt": "2026-09-15T05:50:03Z",
       "status": "retained"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:39:55Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:51Z",
       "id": "philadelphia-report-limits",
       "records": 15,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:39:55Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:51Z",
       "id": "philadelphia-route13-limits",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:39:57Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:51Z",
       "id": "tacoma-school-policy",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:05Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:40:57Z",
       "id": "nmdot-roads",
       "records": 995,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:13Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:04Z",
       "id": "nmdot-names",
       "records": 1003,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:14Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:06Z",
       "id": "seattle-roads--2449-951",
       "records": 358,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:20Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:10Z",
       "id": "seattle-roads--2448-950",
       "records": 1633,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:24Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:13Z",
       "id": "seattle-roads--2448-951",
       "records": 1495,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:34Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:20Z",
       "id": "seattle-roads--2448-953",
       "records": 3304,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:37Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:22Z",
       "id": "seattle-roads--2448-954",
       "records": 929,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:45Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:27Z",
       "id": "seattle-roads--2447-951",
       "records": 2392,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:40:54Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:35Z",
       "id": "seattle-roads--2447-952",
       "records": 3553,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:04Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:42Z",
       "id": "seattle-roads--2447-953",
       "records": 3287,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:09Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:46Z",
       "id": "seattle-roads--2447-954",
       "records": 1502,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:09Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:46Z",
       "id": "seattle-roads--2446-949",
       "records": 74,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:14Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:50Z",
       "id": "seattle-roads--2446-950",
       "records": 1709,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:19Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:54Z",
       "id": "seattle-roads--2446-951",
       "records": 1855,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:23Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:41:58Z",
       "id": "seattle-roads--2446-953",
       "records": 1597,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:26Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:00Z",
       "id": "seattle-roads--2446-954",
       "records": 682,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:26Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:00Z",
       "id": "seattle-roads--2445-954",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:43Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:05Z",
       "id": "nyc-roads--1485-810",
       "records": 2004,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:47Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:09Z",
       "id": "nyc-roads--1484-810",
       "records": 1963,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:53Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:14Z",
       "id": "nyc-roads--1484-811",
       "records": 2044,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:41:56Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:16Z",
       "id": "nyc-roads--1484-812",
       "records": 1445,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:42:07Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:16Z",
       "id": "nyc-roads--1484-819",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:42:25Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:21Z",
       "id": "nyc-roads--1483-811",
       "records": 2676,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:42:42Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:25Z",
       "id": "nyc-roads--1483-812",
       "records": 3449,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:42:52Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:27Z",
       "id": "nyc-roads--1482-811",
       "records": 1598,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:43:08Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:30Z",
       "id": "nyc-roads--1481-814",
       "records": 2418,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:43:18Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:33Z",
       "id": "nyc-roads--1480-811",
       "records": 2323,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:43:44Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:38Z",
       "id": "nyc-roads--1480-813",
       "records": 4405,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:44:04Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:45Z",
       "id": "nyc-roads--1480-814",
       "records": 5703,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:44:15Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:49Z",
       "id": "nyc-roads--1479-812",
       "records": 3716,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:44:28Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:42:55Z",
       "id": "nyc-roads--1479-814",
       "records": 4875,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:44:59Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:00Z",
       "id": "nyc-roads--1479-815",
-      "records": 4267,
+      "records": 4270,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:45:16Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:05Z",
       "id": "nyc-roads--1479-817",
       "records": 2789,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:45:16Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:05Z",
       "id": "nyc-roads--1479-819",
       "records": 0,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:45:41Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:11Z",
       "id": "nyc-roads--1478-813",
       "records": 4070,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:46:12Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:18Z",
       "id": "nyc-roads--1478-814",
       "records": 5292,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:46:34Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:23Z",
       "id": "nyc-roads--1478-817",
       "records": 4055,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:47:08Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:27Z",
       "id": "nyc-roads--1477-813",
-      "records": 3943,
+      "records": 3948,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:47:56Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:33Z",
       "id": "nyc-roads--1477-814",
       "records": 5127,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:48:32Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:37Z",
       "id": "nyc-roads--1477-816",
       "records": 2606,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:49:07Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:41Z",
       "id": "nyc-roads--1476-813",
-      "records": 4120,
+      "records": 4125,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:49:38Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:47Z",
       "id": "nyc-roads--1476-814",
       "records": 4669,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:49:53Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:51Z",
       "id": "nyc-roads--1475-814",
       "records": 3221,
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:47:34Z",
-      "id": "osm-roads-035bdc911c2b",
-      "records": 79,
-      "status": "downloaded"
-    },
-    {
-      "attemptedAt": "2026-12-14T20:39:53Z",
+      "attemptedAt": "2026-12-21T11:40:48Z",
       "error": "HTTP Error 504: Gateway Time-out",
-      "id": "osm-roads-05644c1602c6",
+      "id": "osm-roads-24d9ba17ae50",
       "lastGoodAt": null,
       "status": "unavailable"
     },
     {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:50:46Z",
-      "id": "osm-roads-08757070b27e",
-      "records": 1609,
-      "status": "downloaded"
-    },
-    {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:50:46Z",
-      "id": "osm-roads-0b80d7974f66",
-      "records": 899,
-      "status": "downloaded"
-    },
-    {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:51:49Z",
-      "id": "osm-roads-0c7879543291",
-      "records": 1340,
-      "status": "downloaded"
-    },
-    {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:51:49Z",
-      "id": "osm-roads-0f8de0be9a40",
-      "records": 565,
-      "status": "downloaded"
-    },
-    {
-      "attemptedAt": "2026-12-14T20:39:53Z",
-      "checkedAt": "2026-12-14T20:52:47Z",
-      "id": "osm-roads-21cdc1ac35cb",
-      "records": 6347,
-      "status": "downloaded"
-    },
-    {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:43:36Z",
       "id": "osm-roads-268336daa99c",
-      "status": "deferred"
+      "records": 17301,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-324866d84c52",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:45:36Z",
       "id": "osm-roads-38cce1aca109",
-      "status": "deferred"
+      "records": 550,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-39913a3ce3c6",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:46:36Z",
       "id": "osm-roads-39fc835ef7e6",
-      "status": "deferred"
+      "records": 559,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-3a74659006b3",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:47:36Z",
       "id": "osm-roads-3aaac3ccdecd",
-      "status": "deferred"
+      "records": 3947,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:47:36Z",
       "id": "osm-roads-3d51ae8164fe",
-      "status": "deferred"
+      "records": 99,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-3d6a06497eaf",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-3e3303441db1",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:47:36Z",
       "id": "osm-roads-3e33a7fafffc",
-      "status": "deferred"
+      "records": 57,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:48:38Z",
       "id": "osm-roads-3eae0b91e076",
-      "status": "deferred"
+      "records": 129,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-40c68b9c27d8",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-40e3464261c5",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-40f000f6cde3",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:49:41Z",
       "id": "osm-roads-41985ce16a92",
-      "status": "deferred"
+      "records": 66,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:49:41Z",
       "id": "osm-roads-420593e74521",
-      "status": "deferred"
+      "records": 2023,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-429f769d2902",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:50:49Z",
       "id": "osm-roads-4309daef80ca",
-      "status": "deferred"
+      "records": 241,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:50:49Z",
       "id": "osm-roads-43d12a7e18a3",
-      "status": "deferred"
+      "records": 12187,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:50:49Z",
       "id": "osm-roads-464637396b1d",
-      "status": "deferred"
+      "records": 188,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:51:51Z",
       "id": "osm-roads-46857f912293",
-      "status": "deferred"
+      "records": 41,
+      "status": "downloaded"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "id": "osm-roads-4775f9c0d148",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
-      "error": "Run acquisition time budget reached",
+      "attemptedAt": "2026-12-21T11:40:48Z",
+      "checkedAt": "2026-12-21T11:52:51Z",
       "id": "osm-roads-47bb17d5e86d",
-      "status": "deferred"
+      "records": 2144,
+      "status": "downloaded"
     },
     {
+      "attemptedAt": "2026-12-21T11:40:48Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-4a5e1d4e108a",
-      "status": "deferred"
+      "lastGoodAt": null,
+      "status": "unavailable"
     },
     {
       "error": "Run acquisition time budget reached",
@@ -828,12 +850,12 @@
     },
     {
       "error": "Run acquisition time budget reached",
-      "id": "osm-roads-66d4d28c1ac5",
+      "id": "osm-roads-67851330981d",
       "status": "deferred"
     },
     {
       "error": "Run acquisition time budget reached",
-      "id": "osm-roads-67851330981d",
+      "id": "osm-roads-682a96125be6",
       "status": "deferred"
     },
     {
@@ -1208,6 +1230,11 @@
     },
     {
       "error": "Run acquisition time budget reached",
+      "id": "osm-roads-aa0cc10e9a6c",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
       "id": "osm-roads-ac21440ffc08",
       "status": "deferred"
     },
@@ -1508,11 +1535,6 @@
     },
     {
       "error": "Run acquisition time budget reached",
-      "id": "osm-roads-dfd2d529d0d4",
-      "status": "deferred"
-    },
-    {
-      "error": "Run acquisition time budget reached",
       "id": "osm-roads-e022ba2fe6ca",
       "status": "deferred"
     },
@@ -1544,6 +1566,11 @@
     {
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-e7f88a4c4dca",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-ea0e04407406",
       "status": "deferred"
     },
     {
@@ -1599,6 +1626,11 @@
     {
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-f8ab5293f8f5",
+      "status": "deferred"
+    },
+    {
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-f93e6faeec04",
       "status": "deferred"
     },
     {
@@ -1659,12 +1691,6 @@
       "attemptedAt": "2026-11-02T21:21:26Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-83f985a5f81a",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-02T21:21:26Z",
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-861bf02b0227",
       "status": "deferred"
     },
     {
@@ -1964,12 +1990,6 @@
     {
       "attemptedAt": "2026-11-04T04:28:21Z",
       "error": "Run acquisition time budget reached",
-      "id": "osm-roads-35aac3fec583",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-04T04:28:21Z",
-      "error": "Run acquisition time budget reached",
       "id": "osm-roads-4030d61a4c3a",
       "status": "deferred"
     },
@@ -2061,12 +2081,6 @@
       "attemptedAt": "2026-11-04T04:46:37Z",
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-ff9d92aadc98",
-      "status": "deferred"
-    },
-    {
-      "attemptedAt": "2026-11-04T04:49:37Z",
-      "error": "Run acquisition time budget reached",
-      "id": "osm-roads-6c11457c1ff5",
       "status": "deferred"
     },
     {
@@ -2476,12 +2490,54 @@
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-388cedb81866",
       "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-035bdc911c2b",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-05644c1602c6",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-08757070b27e",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-0b80d7974f66",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-0c7879543291",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-0f8de0be9a40",
+      "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-14T20:39:53Z",
+      "error": "Run acquisition time budget reached",
+      "id": "osm-roads-21cdc1ac35cb",
+      "status": "deferred"
     }
   ],
   "directionalCoverage": {
-    "availableBatches": 95,
+    "availableBatches": 96,
     "candidates": 1137,
-    "complete": 851,
+    "complete": 828,
     "records": [
       {
         "complete": true,
@@ -2913,31 +2969,25 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-arlington-acsp032",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-arlington-acsp033",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-arlington-acsp034",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
@@ -3442,10 +3492,10 @@
         "complete": false,
         "id": "agency-chicago-red-2379-n-laramie-ave-0",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -3540,10 +3590,10 @@
         "complete": false,
         "id": "agency-chicago-red-2410-n-central-ave-180",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -3670,10 +3720,10 @@
         "complete": false,
         "id": "agency-chicago-red-2806-n-central-ave-180",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -3768,10 +3818,10 @@
         "complete": false,
         "id": "agency-chicago-red-3133-n-harlem-ave-0",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -3850,10 +3900,10 @@
         "complete": false,
         "id": "agency-chicago-red-3206-n-central-ave-180",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-ea0e04407406"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -3937,19 +3987,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-3553-n-harlem-ave-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-3602-n-central-ave-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4129,11 +4183,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-4010-n-central-ave-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4177,11 +4233,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-4361-n-milwaukee-ave-315",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4393,11 +4451,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5040-w-montrose-ave-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -4409,11 +4469,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5146-w-madison-st-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
@@ -4425,37 +4487,43 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5148-irving-park-rd-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-red-5152-w-fullerton-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5155-n-nagle-ave-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5201-w-madison-st-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
@@ -4467,11 +4535,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5205-w-irving-park-rd-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4499,27 +4569,33 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5242-n-northwest-hwy-135",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5272-n-central-ave-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5310-n-milwaukee-ave-135",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -4558,62 +4634,70 @@
         "complete": false,
         "id": "agency-chicago-red-5550-w-belmont-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-ea0e04407406"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-red-5550-w-fullerton-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-red-5564-w-diversey-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5601-w-irving-park-rd-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5607-w-chicago-ave-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5619-w-addison-st-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-5665-w-foster-ave-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -4628,10 +4712,10 @@
         "complete": false,
         "id": "agency-chicago-red-5948-w-diversey-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -4654,10 +4738,10 @@
         "complete": false,
         "id": "agency-chicago-red-6003-w-diversey-ave-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -4733,11 +4817,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-6350-w-irving-pk-rd-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4757,47 +4843,53 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-6378-w-foster-ave-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-red-6384-w-fullerton-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-6396-w-devon-ave-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-red-6401-w-fullerton-ave-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-6401-w-irving-pk-rd-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -4817,11 +4909,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-6410-n-milwaukee-ave-135",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -4900,10 +4994,10 @@
         "complete": false,
         "id": "agency-chicago-red-7154-w-belmont-ave-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -4915,11 +5009,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-7205-w-addison-st-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -5083,11 +5179,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-red-804-n-central-ave-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
@@ -5534,56 +5632,60 @@
         "complete": false,
         "id": "agency-chicago-speed-chi039-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi040-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi041-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi042-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi043-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-f93e6faeec04"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi043-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-f93e6faeec04"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -5635,35 +5737,43 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi049-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi049-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi050-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi050-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -5683,35 +5793,43 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi057-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi057-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi058-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi058-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
@@ -5995,55 +6113,63 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi102-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi102-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi103-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi103-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi105-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi105-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -6343,11 +6469,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi158-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -6607,19 +6735,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi188-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi188-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -6647,35 +6779,43 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi191-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi191-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi192-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi192-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -7031,19 +7171,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi219-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi219-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-ea0e04407406"
+        ],
         "shards": [
-          "osm-roads-35aac3fec583"
+          "osm-roads-ea0e04407406"
         ]
       },
       {
@@ -7063,19 +7207,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi221-270",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi221-90",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -7095,19 +7243,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi223-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi223-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -7255,19 +7407,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi234-0",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "agency-chicago-speed-chi234-180",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-682a96125be6"
+        ],
         "shards": [
-          "osm-roads-861bf02b0227"
+          "osm-roads-682a96125be6"
         ]
       },
       {
@@ -7450,40 +7606,40 @@
         "complete": false,
         "id": "agency-chicago-speed-chi254-270",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi254-90",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi255-0",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
         "complete": false,
         "id": "agency-chicago-speed-chi255-180",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -7569,11 +7725,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0037",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
@@ -7677,11 +7831,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0106",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -7705,31 +7857,25 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0129",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0137",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0138",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -7779,11 +7925,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0150",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -7877,21 +8021,17 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0200",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0204",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -7907,11 +8047,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0207",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -7985,11 +8123,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0241",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8015,11 +8151,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0253",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8035,11 +8169,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0278",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8145,11 +8277,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0327",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8295,11 +8425,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0383",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8355,11 +8483,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0490",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8433,11 +8559,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0528",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8463,11 +8587,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0532",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8573,11 +8695,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0558",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8631,41 +8751,33 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0580",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0581",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0584",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0585",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
@@ -8711,11 +8823,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0598",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8771,11 +8881,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0700",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8821,11 +8929,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0707",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -8849,11 +8955,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0785",
-        "pendingShards": [
-          "osm-roads-420593e74521"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-420593e74521"
         ]
@@ -9233,11 +9337,9 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-dc-ate-0891",
-        "pendingShards": [
-          "osm-roads-3aaac3ccdecd"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-3aaac3ccdecd"
         ]
@@ -9559,21 +9661,17 @@
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-seattle-se73",
-        "pendingShards": [
-          "osm-roads-43d12a7e18a3"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-43d12a7e18a3"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "agency-seattle-se74",
-        "pendingShards": [
-          "osm-roads-43d12a7e18a3"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-43d12a7e18a3"
         ]
@@ -11647,45 +11745,49 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-4985640964",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-4985700799",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-5073750766",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-aa0cc10e9a6c"
+        ],
         "shards": [
-          "osm-roads-6c11457c1ff5"
+          "osm-roads-aa0cc10e9a6c"
         ]
       },
       {
         "complete": false,
         "id": "osm-node-5076522476",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
-        "complete": false,
+        "complete": true,
         "id": "osm-node-528562651",
-        "pendingShards": [
-          "osm-roads-268336daa99c"
-        ],
+        "pendingShards": [],
         "shards": [
           "osm-roads-268336daa99c"
         ]
@@ -11852,10 +11954,10 @@
         "complete": false,
         "id": "osm-node-8023991516",
         "pendingShards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ],
         "shards": [
-          "osm-roads-66d4d28c1ac5"
+          "osm-roads-f93e6faeec04"
         ]
       },
       {
@@ -12384,7 +12486,7 @@
     "osm-roads-d94e18db666b",
     "osm-roads-8d539c2a1be7",
     "osm-roads-6de8858ce38d",
-    "osm-roads-dfd2d529d0d4",
+    "osm-roads-24d9ba17ae50",
     "osm-roads-836bb9b93c1e",
     "osm-roads-c6b8a4f8a12f",
     "osm-roads-d28d945d8447",
@@ -12453,10 +12555,10 @@
     "osm-roads-fae8070ab2d3",
     "osm-roads-9b54a8b6dc73",
     "osm-roads-68b61b990769",
-    "osm-roads-6c11457c1ff5",
-    "osm-roads-66d4d28c1ac5",
-    "osm-roads-35aac3fec583",
-    "osm-roads-861bf02b0227",
+    "osm-roads-aa0cc10e9a6c",
+    "osm-roads-f93e6faeec04",
+    "osm-roads-ea0e04407406",
+    "osm-roads-682a96125be6",
     "osm-roads-2334b8bb16e1",
     "osm-roads-92ecab4328bf",
     "osm-roads-e5db865a35e7",

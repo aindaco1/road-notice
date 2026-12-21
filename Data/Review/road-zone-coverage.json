@@ -2,7 +2,7 @@
   "approachPolicy": "15 seconds at sourced approach speed, 150–600 m; retain up to 650 m of available geometry",
   "eligible": 702,
   "generated": 702,
-  "generatedAt": "2026-12-15T02:59:28Z",
+  "generatedAt": "2026-12-21T16:28:03Z",
   "records": [
     {
       "approachMeters": 650.0,
@@ -636,7 +636,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 31
     },
@@ -648,7 +648,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 23
     },
@@ -660,7 +660,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 175,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 31
     },
@@ -684,9 +684,9 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
-      "vertices": 13
+      "vertices": 15
     },
     {
       "approachMeters": 650.0,
@@ -8484,7 +8484,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 33
     },
@@ -8916,7 +8916,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 175,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 43
     },
@@ -8988,7 +8988,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 41
     },
@@ -9060,7 +9060,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 175,
-      "sourceCheckDue": true,
+      "sourceCheckDue": false,
       "status": "eligible",
       "vertices": 29
     },
@@ -9576,7 +9576,7 @@
       "leadBasis": "15 seconds at the highest sourced camera/road limit, rounded up to 25 m",
       "reason": null,
       "requiredApproachMeters": 225,
-      "sourceCheckDue": false,
+      "sourceCheckDue": true,
       "status": "eligible",
       "vertices": 13
     },
@@ -35168,6 +35168,6 @@
   "retained": 0,
   "reviewed": 2930,
   "scope": "All camera kinds and regions",
-  "sourceChecksDue": 701,
+  "sourceChecksDue": 694,
   "totalCameras": 2930
 }

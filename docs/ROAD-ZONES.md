@@ -57,3 +57,21 @@ The October 28 regressions and implementation evidence are in [ALERT-FIXES.md](A
 ## Speed limits in 1.0.8
 
 Road geometry and [speed-limit evidence](SPEED-CHECK.md) have separate review rules. Field-verified limits remain active until new evidence changes or challenges them. Automated speed-limit sources and mobile camera records retain their expiry rules.
+
+## Offline Curvature regression sample
+
+`python3 Scripts/curvature_replays.py /path/to/new-mexico.c_300.kmz`
+selects ten zones from the fixed December 21, 2026 published snapshot.
+Use the [New Mexico state file](https://kml.roadcurvature.com/north_america/us/new-mexico.c_300.kmz)
+from [Curvature](https://roadcurvature.com/how-it-works/) (December 15,
+2026 edition used here). Match exact OpenStreetMap way IDs in reviewed
+zones with alternative geometry and rank by the highest parent road score.
+That score covers the entire mapped road and is only a test selection hint.
+It provides no evidence of cameras, direction, local speed limits or severity
+at the camera. Review fixture diffs before accepting a newer source.
+
+`swift test --filter curvatureSelectedApproaches` checks forward, reverse and
+adjacent-road projections at two horizontal accuracies. All coordinates come
+from the existing map fixture. This test reads no location history and does
+not alter the publisher, alert rules or shipped snapshot. Data © OpenStreetMap
+contributors under the [ODbL](https://www.openstreetmap.org/copyright).

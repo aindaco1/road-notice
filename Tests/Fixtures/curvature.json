@@ -1,0 +1,57 @@
+{
+  "attribution": "Curvature by Adam Franco. © OpenStreetMap contributors, ODbL 1.0. https://www.openstreetmap.org/copyright",
+  "cases": [
+    {
+      "id": "bernco-tramway-terrace-san-rafael-nb",
+      "score": 1288.88,
+      "way": "osm/way/741148230"
+    },
+    {
+      "id": "bernco-alameda-guadalupe-rio-grande-possible-wb",
+      "score": 709.19,
+      "way": "osm/way/14409600"
+    },
+    {
+      "id": "rr-deployment-13380469280",
+      "score": 656.84,
+      "way": "osm/way/40446146"
+    },
+    {
+      "id": "abq-gibson-carlisle-san-mateo-eb",
+      "score": 619.45,
+      "way": "osm/way/14413599"
+    },
+    {
+      "id": "abq-gibson-carlisle-san-mateo-wb",
+      "score": 619.45,
+      "way": "osm/way/14413599"
+    },
+    {
+      "id": "abq-eubank-sierra-vista-possible-sb",
+      "score": 575.03,
+      "way": "osm/way/14416807"
+    },
+    {
+      "id": "abq-montgomery-jennifer-possible-wb",
+      "score": 575.03,
+      "way": "osm/way/14416807"
+    },
+    {
+      "id": "bernco-bridge-old-coors-atrisco-wb",
+      "score": 546.73,
+      "way": "osm/way/906957485"
+    },
+    {
+      "id": "abq-ellison-black-diversion-eb",
+      "score": 534.26,
+      "way": "osm/way/703200157"
+    },
+    {
+      "id": "bernco-paradise-radcliffe-eb",
+      "score": 531.12,
+      "way": "osm/way/14410809"
+    }
+  ],
+  "snapshot": "cameras-2026-12-21-a6bbb0f1a580-762f4b87.json",
+  "source": "https://kml.roadcurvature.com/north_america/us/new-mexico.c_300.kmz"
+}

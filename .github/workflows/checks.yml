@@ -10,42 +10,49 @@ jobs:
   road-extracts:
     name: Road extract integrity and coverage
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    outputs:
+      skip_app: ${{ steps.scope.outputs.skip_app }}
+      build_only: ${{ steps.scope.outputs.build_only }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          fetch-depth: 2
+          submodules: recursive
+          persist-credentials: false
+      - name: Select the Apple checks
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          # A manual build keeps its original scope. The compatibility workflow
+          # still offers individual runtime and scenario choices.
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            echo 'build_only=true' >> "$GITHUB_OUTPUT"
+          elif [[ -n "$BASE" && "$BASE" == "$(git rev-parse HEAD^1)" ]]; then
+            # Only skip on a known complete comparison. Include both sides of moves.
+            web=(':!docs/**' ':!README.md' ':!CHANGELOG.md' ':!Site/**' ':!Cloudflare/**')
+            if git diff --quiet --no-renames --ignore-submodules=none "$BASE" HEAD -- . "${web[@]}"; then
+              echo 'skip_app=true' >> "$GITHUB_OUTPUT"
+            elif git diff --quiet --no-renames --ignore-submodules=none "$BASE" HEAD -- . "${web[@]}" \
+                ':!Data/**' ':!Tests/Pipeline/**' ':!Tests/Extracts/**' \
+                ':!Scripts/publish_cameras.py' ':!Scripts/requirements-data.txt'; then
+              echo 'build_only=true' >> "$GITHUB_OUTPUT"
+            fi
+          fi
+      - name: Check pinned support package
+        run: node shared/dust-wave-platform/scripts/check-desktop-consumer.mjs . platform-support.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
+      - name: Publisher tests
+        run: python3 -m unittest discover -s Tests/Pipeline -v
       - run: pip install -r Scripts/requirements-data.txt
       - run: python3 -m unittest discover -s Tests/Extracts -v
   app:
-    name: Core tests and release-minimum simulator build
-    runs-on: macos-26
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          submodules: recursive
-      - name: Check pinned support package
-        run: node shared/dust-wave-platform/scripts/check-desktop-consumer.mjs . platform-support.json
-      - name: Toolchain
-        run: xcodebuild -version
-      - name: Publisher tests
-        run: python3 -m unittest discover -s Tests/Pipeline -v
-      - name: Core tests
-        run: swift test
-      - name: Build app with installed SDK
-        run: >-
-          xcodebuild -project FineMeNot.xcodeproj -scheme FineMeNot
-          -configuration Debug -destination 'generic/platform=iOS Simulator'
-          CODE_SIGNING_ALLOWED=NO ARCHS=arm64 ONLY_ACTIVE_ARCH=YES
-          -derivedDataPath build build
-      - name: Verify resources and package app
-        run: |
-          python3 Scripts/check_bundle.py build/Build/Products/Debug-iphonesimulator/FineMeNot.app
-          tar -C build/Build/Products/Debug-iphonesimulator -czf build/FineMeNot-simulator.tar.gz FineMeNot.app
-      - name: Upload simulator app
-        uses: actions/upload-artifact@v4
-        with:
-          name: simulator-compatibility-build
-          path: build/FineMeNot-simulator.tar.gz
+    needs: road-extracts
+    if: "!cancelled() && needs.road-extracts.outputs.skip_app != 'true'"
+    uses: ./.github/workflows/compatibility.yml
+    with:
+      core: true
+      build_only: ${{ needs.road-extracts.outputs.build_only == 'true' }}

@@ -1,27 +1,13 @@
 name: iOS runtime compatibility
 on:
-  push:
-    branches: [main]
-    paths: &app_paths
-      - 'App/**'
-      - 'Sources/**'
-      - 'Tests/CameraCoreTests/**'
-      - 'Tests/SupportCoreTests/**'
-      - 'Tests/CompatibilityUITests/**'
-      - 'Tests/MonitoringTests/**'
-      - 'Tests/Fixtures/camera-approach.json'
-      - 'Package.swift'
-      - 'shared/dust-wave-platform'
-      - 'platform-support.json'
-      - 'project.yml'
-      - 'FineMeNot.xcodeproj/**'
-      - 'Scripts/check_bundle.py'
-      - 'Scripts/simulator_smoke.py'
-      - 'Scripts/monitoring_smoke.py'
-      - 'Scripts/prepare_simulator_runtime.py'
-      - '.github/workflows/compatibility.yml'
-  pull_request:
-    paths: *app_paths
+  workflow_call:
+    inputs:
+      core:
+        type: boolean
+        default: false
+      build_only:
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       ios_version:
@@ -39,32 +25,56 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: ios-compatibility-${{ github.ref }}-${{ inputs.ios_version || 'all' }}-${{ inputs.scenario || 'auto' }}
-  cancel-in-progress: true
+  # A data-only build must never displace a pending runtime matrix.
+  group: ios-${{ github.ref }}-${{ inputs.ios_version || (github.event_name == 'pull_request' && 'pr') || github.run_id }}-${{ inputs.scenario || 'auto' }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
 jobs:
   build:
     runs-on: macos-26
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           submodules: recursive
+          persist-credentials: false
+      - name: Core tests
+        if: inputs.core
+        run: swift test
       - name: Build the shipped minimum once
+        env:
+          BUILD_ONLY: ${{ inputs.build_only }}
         run: |
           xcodebuild -version
+          action=build-for-testing
+          if [[ "$BUILD_ONLY" == true ]]; then action=build; fi
           xcodebuild -project FineMeNot.xcodeproj -scheme FineMeNot \
             -configuration Debug -destination 'generic/platform=iOS Simulator' \
             CODE_SIGNING_ALLOWED=NO ARCHS=arm64 ONLY_ACTIVE_ARCH=YES \
-            -derivedDataPath build build-for-testing
+            -derivedDataPath build "$action"
           python3 Scripts/check_bundle.py build/Build/Products/Debug-iphonesimulator/FineMeNot.app --release
-          tar -czf build/simulator-app.tar.gz -C build/Build Products
+      - name: Package simulator app
+        if: inputs.core
+        run: tar -C build/Build/Products/Debug-iphonesimulator -czf build/FineMeNot-simulator.tar.gz FineMeNot.app
+      - name: Upload simulator app
+        if: inputs.core
+        uses: actions/upload-artifact@v4
+        with:
+          name: simulator-compatibility-build
+          path: build/FineMeNot-simulator.tar.gz
+          if-no-files-found: error
+      - name: Package the same build for the runtime matrix
+        if: '!inputs.build_only'
+        run: tar -czf build/simulator-app.tar.gz -C build/Build Products
       - uses: actions/upload-artifact@v4
+        if: '!inputs.build_only'
         with:
           name: compatibility-app
           path: build/simulator-app.tar.gz
-          retention-days: 3
+          if-no-files-found: error
+          retention-days: 7
   runtime:
     needs: build
+    if: '!inputs.build_only'
     # Legacy runtimes stall during setup on the newer host image. The app
     # artifact is unchanged; only the simulator host differs.
     runs-on: ${{ matrix.ios_version == '26.5' && 'macos-26' || 'macos-15' }}
@@ -80,7 +90,9 @@ jobs:
       # as background acceptance. See docs/TESTING.md for the local iOS 18 result.
       FMN_SCENARIO: ${{ inputs.scenario && inputs.scenario != 'auto' && inputs.scenario || startsWith(matrix.ios_version, '18.') && 'foreground' || 'background' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
       - name: Prepare requested runtime
         run: |
           python3 -c 'import os,re; assert re.fullmatch(r"[0-9]+\.[0-9]+(?:\.[0-9]+)?", os.environ["FMN_IOS_VERSION"])'

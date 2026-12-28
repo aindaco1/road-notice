@@ -1,8 +1,8 @@
 # Speed-limit coverage
 
-Snapshot 2026-12-21-a6bbb0f1a580-762f4b87
+Snapshot 2026-12-28-6545d963ab4e-1b58e105
 
-954 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
+957 / 1932 speed-camera approaches have an approved posted limit or conservative suppression bound.
 
 | Census metro | Speed approaches | With limit/bound |
 |---|---:|---:|
@@ -13,7 +13,7 @@ Snapshot 2026-12-21-a6bbb0f1a580-762f4b87
 | Dallas-Fort Worth-Arlington, TX | 95 | 70 |
 | Houston-Pasadena-The Woodlands, TX | 1 | 0 |
 | Atlanta-Sandy Springs-Roswell, GA | 28 | 15 |
-| Washington-Arlington-Alexandria, DC-VA-MD-WV | 424 | 275 |
+| Washington-Arlington-Alexandria, DC-VA-MD-WV | 424 | 279 |
 | Miami-Fort Lauderdale-West Palm Beach, FL | 12 | 0 |
 | Philadelphia-Camden-Wilmington, PA-NJ-DE-MD | 33 | 30 |
 | Phoenix-Mesa-Chandler, AZ | 44 | 20 |

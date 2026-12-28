@@ -5,17 +5,17 @@
   },
   "byBasis": {
     "agency-posted": 207,
-    "conservative-lower-bound": 182,
+    "conservative-lower-bound": 188,
     "field-verified": 2,
-    "osm-posted": 513,
-    "road-matched": 50
+    "osm-posted": 509,
+    "road-matched": 51
   },
   "candidateOnly": 312,
-  "coveragePercent": 49.4,
-  "eligible": 954,
-  "generatedAt": "2026-12-21T16:28:03Z",
+  "coveragePercent": 49.5,
+  "eligible": 957,
+  "generatedAt": "2026-12-28T17:23:20Z",
   "speedCameras": 1932,
   "totalCameras": 2930,
-  "unknown": 666,
-  "version": "2026-12-21-a6bbb0f1a580-762f4b87"
+  "unknown": 663,
+  "version": "2026-12-28-6545d963ab4e-1b58e105"
 }

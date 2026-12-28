@@ -1,6 +1,6 @@
 # Source checks
 
-Checked: 2026-12-21T11:40:35Z
+Checked: 2026-12-28T12:56:27Z
 
 | Source | Status | Records | Review |
 |---|---|---:|---|
@@ -12,7 +12,7 @@ Checked: 2026-12-21T11:40:35Z
 | [Tacoma automated enforcement](https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/AutomatedEnforcementLocations_Tacoma/FeatureServer/0) | ok | 14 | — |
 | [San Francisco speed cameras](https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Proposed_Automated_Speed_Enforcement_Locations_WFL1/FeatureServer/0) | ok | 33 | — |
 | [Phoenix published photo safety deployment points](https://www.google.com/maps/d/kml?mid=1aB99-IfJH8EKHO_nVtF-xhgsMTKU_mw&forcekml=1) | ok | 8 | — |
-| [Albuquerque current camera list](https://www.cabq.gov/automated-speed-enforcement) | ok | 0 | — |
+| [Albuquerque current camera list](https://www.cabq.gov/automated-speed-enforcement) | changed | 0 | Required |
 | [Albuquerque camera certificates](https://www.cabq.gov/automated-speed-enforcement/ase-documents) | changed | 0 | Required |
 | [Bernalillo County camera program](https://www.bernco.gov/public-works/automated-photo-speed-enforcement/) | failed | — | Required |
 | [Rio Rancho rotating deployments](https://rrnm.gov/1584/STOP-Safe-Traffic-Operations-Program) | ok | 0 | — |
@@ -41,7 +41,7 @@ Checked: 2026-12-21T11:40:35Z
 | [Montgomery County current camera location list](https://www.montgomerycountymd.gov/montgomery-county-police-department/how-do-i/speed-ticket-payment/speed-camera-locations) | changed | 0 | Required |
 | [Maryland highway work-zone camera deployments](https://www.safezones.maryland.gov/ase/Pages/locations.aspx?PageId=2) | ok | 0 | — |
 | [Scottsdale fixed photo enforcement](https://www.scottsdaleaz.gov/police/police-units/photo-enforcement) | changed | 0 | Required |
-| [Mesa photo safety intersections and school deployments](https://www.mesaaz.gov/Public-Safety/Mesa-Police/About-Mesa-Police/Photo-Safety-Program) | ok | 0 | — |
+| [Mesa photo safety intersections and school deployments](https://www.mesaaz.gov/Public-Safety/Mesa-Police/About-Mesa-Police/Photo-Safety-Program) | changed | 0 | Required |
 | [Fairfax County active and planned speed cameras](https://www.fairfaxcounty.gov/topics/speed-cameras) | ok | 0 | — |
 | [Prince George’s County red-light approaches](https://www.princegeorgescountymd.gov/departments-offices/police/online-services/red-light-enforcement/red-light-camera-locations) | failed | — | Required |
 | [Snellville school camera locations and posted limits](https://www.snellville.gov/police-department/school-zone-speed-cameras) | changed | 0 | Required |

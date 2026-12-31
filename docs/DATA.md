@@ -15,7 +15,7 @@ The app code, original icon and original siren use MIT. The combined distributed
 
 The broad review box is 34.85–35.40 N and 106.85–106.40 W; it is a review region, not a municipal boundary. Raw metro records are quarantined unless explicitly reconciled. `Data/Overrides/metro.json` is the accepted identity/geometry register. Each accepted record includes its evidence, upstream references and mapped geometry. Desk reconciliation is not a survey or road test.
 
-All 40 current city-listed approaches are represented: 20 matched camera points and 20 approximate warning areas. The expanded supplement includes reviewed county points/road areas and 14 possible Rio Rancho local-road deployment points. [METRO-COVERAGE.md](METRO-COVERAGE.md) lists all additions, the Census top-20 scope, agency feeds, and the remaining gaps. `Data/Review/publisher-report.json` provides the exact current counts and unresolved candidates. Do not describe the beta as complete Albuquerque metro coverage. Generic OSM records outside the metro are not individually corroborated against government sources.
+The [city inventory](ALBUQUERQUE.md) covers all 41 approaches with 20 mapped points and 21 approximate areas. For reviewed road areas, keep monitored ways in `sourceIDs` and junction anchors in the review file’s `crossWayIDs`. The expanded supplement includes reviewed county points/road areas and 14 possible Rio Rancho local-road deployment points. [METRO-COVERAGE.md](METRO-COVERAGE.md) lists all additions, the Census top-20 scope, agency feeds, and the remaining gaps. `Data/Review/publisher-report.json` provides the exact current counts and unresolved candidates. Do not describe the beta as complete Albuquerque metro coverage. Generic OSM records outside the metro are not individually corroborated against government sources.
 
 ## Reconciliation
 
@@ -59,7 +59,7 @@ The correction includes the first approximately 750 m of the mapped Coors carria
 
 ## Complete city-list representation — build 5
 
-The 19 previously omitted approaches are now included as approximate possible-speed areas, bringing the accepted city inventory to 40/40. This is complete representation of the current city list, not a claim of surveyed coordinates, complete metro coverage, or guaranteed alerts. The 1,777-record snapshot is `2026-09-14-6466b7b09db1-78026b1a`. [ALBUQUERQUE.md](ALBUQUERQUE.md) lists the status of each approach.
+Build 5 added 19 approximate possible-speed areas, covering all 40 city approaches listed in September. The 1,777-record snapshot is `2026-09-14-6466b7b09db1-78026b1a`. [ALBUQUERQUE.md](ALBUQUERQUE.md) lists the status of each approach.
 
 For a “between” description, the warning area follows the monitored road from one named cross street to the other. “At” and “near” areas extend 250 m along the road on each side of the reviewed junction anchor. Explicit north/west/south descriptions use 750 m on that side. These are app warning buffers, not official enforcement boundaries. Road endpoints may be interpolated along an actual OSM edge; none are asserted as camera coordinates. Where a side street stops short of a divided carriageway, the reviewed anchor is a real nearby road vertex, with its measured gap recorded (at most 24 m in this addition).
 

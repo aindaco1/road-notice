@@ -1116,9 +1116,7 @@
         "osm/way/814515102",
         "osm/way/1059489382",
         "osm/way/1368959437",
-        "osm/way/1368969390",
-        "osm/way/14414956",
-        "osm/way/1368959436"
+        "osm/way/1368969390"
       ],
       "travelBearing": 270
     },
@@ -1190,9 +1188,7 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/172936676",
-        "osm/way/1331437200",
-        "osm/way/1473399041",
-        "osm/way/1479517829"
+        "osm/way/1331437200"
       ],
       "travelBearing": 90
     },
@@ -1320,10 +1316,7 @@
         "osm/way/587564619",
         "osm/way/587564900",
         "osm/way/807094336",
-        "osm/way/807094338",
-        "osm/way/14423196",
-        "osm/way/552034133",
-        "osm/way/1443392379"
+        "osm/way/807094338"
       ],
       "travelBearing": 90
     },
@@ -1422,10 +1415,7 @@
       "siteID": "abq-central-louisiana-san-pedro",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/48489645",
-        "osm/way/14423196",
-        "osm/way/927875478",
-        "osm/way/1387946736"
+        "osm/way/48489645"
       ],
       "travelBearing": 270
     },
@@ -1463,10 +1453,7 @@
         "https://www.cabq.gov/automated-speed-enforcement/documents/carlisle-at-delmar-4117-test-4f2c1-01-29-26.pdf",
         "osm/way/188783578",
         "osm/way/188783581",
-        "osm/way/188783583",
-        "osm/way/14417546",
-        "osm/way/1474651377",
-        "osm/way/1474651599"
+        "osm/way/188783583"
       ],
       "travelBearing": 180
     },
@@ -1565,8 +1552,7 @@
       "siteID": "abq-lead-bryn-mawr",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/14407793",
-        "osm/way/14418755"
+        "osm/way/14407793"
       ],
       "travelBearing": 270
     },
@@ -1625,10 +1611,7 @@
       "siteID": "abq-broadway-iron-coal",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/14422165",
-        "osm/way/14412414",
-        "osm/way/14423239",
-        "osm/way/172529240"
+        "osm/way/14422165"
       ],
       "travelBearing": 0
     },
@@ -1711,8 +1694,7 @@
       "siteID": "abq-unser-old-ouray",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/1371054943",
-        "osm/way/14420980"
+        "osm/way/1371054943"
       ],
       "travelBearing": 0
     },
@@ -1800,9 +1782,7 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "https://www.cabq.gov/automated-speed-enforcement/ase-documents",
-        "osm/way/813748249",
-        "osm/way/14416001",
-        "osm/way/741148220"
+        "osm/way/813748249"
       ],
       "travelBearing": 180
     },
@@ -1825,9 +1805,7 @@
       "siteID": "abq-zuni-mesilla-espanola",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/349950458",
-        "osm/way/14418882",
-        "osm/way/334627113"
+        "osm/way/349950458"
       ],
       "travelBearing": 270
     },
@@ -1918,9 +1896,7 @@
       "siteID": "abq-menaul-vassar",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/158817078",
-        "osm/way/14403175",
-        "osm/way/1474651347"
+        "osm/way/158817078"
       ],
       "travelBearing": 270
     },
@@ -2004,8 +1980,7 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/158457188",
-        "osm/way/741128060",
-        "osm/way/14419249"
+        "osm/way/741128060"
       ],
       "travelBearing": 180
     },
@@ -2165,9 +2140,7 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/1416884055",
-        "osm/way/1416884057",
-        "osm/way/575357817",
-        "osm/way/1416884056"
+        "osm/way/1416884057"
       ],
       "travelBearing": 180
     },
@@ -2245,8 +2218,7 @@
         "osm/way/750995623",
         "osm/way/1109849749",
         "osm/way/1109849750",
-        "osm/way/1109849751",
-        "osm/way/750995629"
+        "osm/way/1109849751"
       ],
       "travelBearing": 90
     },
@@ -2338,8 +2310,7 @@
         "osm/way/608819262",
         "osm/way/750501355",
         "osm/way/750501356",
-        "osm/way/750501357",
-        "osm/way/750995629"
+        "osm/way/750501357"
       ],
       "travelBearing": 270
     },
@@ -2399,8 +2370,7 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/247947381",
-        "osm/way/706094877",
-        "osm/way/168650606"
+        "osm/way/706094877"
       ],
       "travelBearing": 180
     },
@@ -2455,9 +2425,7 @@
       "siteID": "abq-central-texas",
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
-        "osm/way/162050342",
-        "osm/way/14409224",
-        "osm/way/1478741025"
+        "osm/way/162050342"
       ],
       "travelBearing": 270
     },
@@ -2509,10 +2477,63 @@
       "sourceIDs": [
         "https://www.cabq.gov/automated-speed-enforcement",
         "osm/way/14424917",
-        "osm/way/202446478",
-        "osm/way/14414503"
+        "osm/way/202446478"
       ],
       "travelBearing": 0
+    },
+    {
+      "evidence": "ABQ-41 desk review 2026-12-30. The city lists westbound Montaño west of Rio Grande on 2026-12-23. Site certificate 1424 confirms the direction. The warning area follows the westbound roadway for 750 m from the underpass per app policy. The exact camera position and enforcement boundaries remain unverified.",
+      "geometry": [
+        {
+          "latitude": 35.1431176,
+          "longitude": -106.6664175
+        },
+        {
+          "latitude": 35.1431736,
+          "longitude": -106.6666723
+        },
+        {
+          "latitude": 35.1433251,
+          "longitude": -106.667293
+        },
+        {
+          "latitude": 35.1433847,
+          "longitude": -106.6676965
+        },
+        {
+          "latitude": 35.1434303,
+          "longitude": -106.6681316
+        },
+        {
+          "latitude": 35.1434886,
+          "longitude": -106.668555
+        },
+        {
+          "latitude": 35.1435369,
+          "longitude": -106.668858
+        },
+        {
+          "latitude": 35.1445901,
+          "longitude": -106.674425
+        },
+        {
+          "latitude": 35.1445973,
+          "longitude": -106.6744601
+        }
+      ],
+      "id": "abq-montano-rio-grande-possible-wb",
+      "kind": "possibleSpeed",
+      "label": "Montaño west of Rio Grande · WB · approximate area",
+      "reviewReference": "ABQ-41",
+      "siteID": "abq-montano-rio-grande",
+      "sourceIDs": [
+        "https://www.cabq.gov/automated-speed-enforcement",
+        "https://www.cabq.gov/automated-speed-enforcement/documents/montano-west-of-rio-grande-1424-test-s4582a-12-16-26.pdf",
+        "osm/way/171961431",
+        "osm/way/171961428",
+        "osm/way/706211092"
+      ],
+      "travelBearing": 270
     },
     {
       "evidence": "Desk reconciliation 2026-09-14: OSM mapped point matches its named local road and cross street. Rio Rancho describes ten rotating local-road units but does not publish their exact live positions. This is a community-mapped possible deployment site, not an agency-confirmed current location or a permanent camera. OSM ref supplies an approach where explicit; direction=forward is not interpreted as a bearing.",
@@ -2911,8 +2932,6 @@
       "siteID": "bernco-isleta-sunbeam-brother-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14409037",
-        "osm/way/14417820",
         "osm/way/172947941"
       ],
       "travelBearing": 180
@@ -2997,11 +3016,7 @@
       "siteID": "bernco-bridge-old-coors-atrisco-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/457359949",
         "osm/way/457359955",
-        "osm/way/458778319",
-        "osm/way/906957485",
-        "osm/way/1147253580",
         "osm/way/1394977521",
         "osm/way/1394977523",
         "osm/way/1418257530",
@@ -3113,11 +3128,8 @@
       "siteID": "bernco-arenal-tapia-isleta-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14407766",
-        "osm/way/14408916",
         "osm/way/369264093",
         "osm/way/547108907",
-        "osm/way/547108908",
         "osm/way/1495335203"
       ],
       "travelBearing": 90
@@ -3230,12 +3242,9 @@
       "siteID": "bernco-arenal-isleta-tapia-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14408916",
         "osm/way/369264071",
         "osm/way/545397385",
         "osm/way/547108907",
-        "osm/way/547108908",
-        "osm/way/1175249662",
         "osm/way/1495335203"
       ],
       "travelBearing": 270
@@ -3369,17 +3378,17 @@
       "label": "Coors Blvd (NM 45) between Gun Club Rd and Rio Bravo Blvd · NB · approximate area",
       "positionPrecision": "reviewed-road-segment",
       "reviewReference": "BC-11",
+      "roadNames": [
+        "Coors Boulevard",
+        "NM 45"
+      ],
       "siteID": "bernco-coors-gun-club-rio-bravo-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/312265865",
         "osm/way/425948368",
         "osm/way/425948369",
-        "osm/way/547165194",
         "osm/way/691433156",
-        "osm/way/706235745",
-        "osm/way/706235748",
-        "osm/way/706235776"
+        "osm/way/706235748"
       ],
       "travelBearing": 0
     },
@@ -3420,13 +3429,14 @@
       "label": "Coors Blvd (NM 45) between Sage Rd and Tower Rd · NB · approximate area",
       "positionPrecision": "reviewed-road-segment",
       "reviewReference": "BC-12",
+      "roadNames": [
+        "Coors Boulevard",
+        "NM 45"
+      ],
       "siteID": "bernco-coors-sage-tower-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14426054",
-        "osm/way/170819956",
-        "osm/way/286514516",
-        "osm/way/1371964394"
+        "osm/way/286514516"
       ],
       "travelBearing": 0
     },
@@ -3470,9 +3480,7 @@
       "siteID": "bernco-alameda-guadalupe-rio-grande-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14414386",
-        "osm/way/1370477366",
-        "osm/way/1373901839"
+        "osm/way/1370477366"
       ],
       "travelBearing": 270
     },
@@ -3500,8 +3508,6 @@
       "siteID": "bernco-isleta-sanchez-los-padillas-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14408257",
-        "osm/way/14412127",
         "osm/way/807091639"
       ],
       "travelBearing": 0
@@ -3530,8 +3536,6 @@
       "siteID": "bernco-isleta-los-padillas-sanchez-possible",
       "sourceIDs": [
         "https://www.bernco.gov/public-works/automated-photo-speed-enforcement/",
-        "osm/way/14408257",
-        "osm/way/14412127",
         "osm/way/807091639"
       ],
       "travelBearing": 180
@@ -3545,11 +3549,11 @@
   ],
   "sources": [
     {
-      "checkedAt": "2026-09-15T00:59:04Z",
+      "checkedAt": "2026-12-31T02:42:37Z",
       "id": "abq",
       "license": "Source-linked location facts; OSM coordinate component under ODbL-1.0",
       "name": "City of Albuquerque current speed-camera locations",
-      "status": "All 40 current city-listed approaches represented: 19 matched camera points and 21 approximate possible-speed warning areas. Exact positions for the areas and physical road-test acceptance remain pending.",
+      "status": "All 41 listed approaches are represented by 20 mapped points and 21 road segments. The segments have approximate positions. Physical acceptance remains pending.",
       "url": "https://www.cabq.gov/automated-speed-enforcement"
     },
     {

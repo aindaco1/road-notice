@@ -9,7 +9,7 @@ import argparse, collections, datetime as dt, hashlib, json, math, pathlib, re
 import urllib.parse, urllib.request
 from zoneinfo import ZoneInfo
 
-from camera_data import ROOT, UTC, read, encode, write, stamp, valid_point, distance, OVERPASS_URL
+from camera_data import ROOT, UTC, read, encode, write, stamp, valid_point, distance, OVERPASS_URL, SPEED_KINDS
 from agency_cameras import combine, coverage_report, audit_metro_points
 from speed_limits import enrich
 from road_zones import enrich_zones, validate_zone
@@ -201,7 +201,7 @@ def validate(records):
         if 'roadZone' in c: validate_zone(c['roadZone'])
         if 'validUntil' in c: dt.datetime.fromisoformat(c['validUntil'].replace('Z', '+00:00'))
         if limit := c.get('speedLimit'):
-            assert c['kind'] in ('speed', 'possibleSpeed')
+            assert c['kind'] in SPEED_KINDS
             assert limit['unit'] in ('mph', 'km/h') and math.isfinite(limit['value'])
             assert 5 <= limit['value'] <= (85 if limit['unit'] == 'mph' else 140)
             assert limit['sourceID'] in c.get('speedLimitEvidenceIDs',c['sourceIDs']) and limit['conditional'] is False

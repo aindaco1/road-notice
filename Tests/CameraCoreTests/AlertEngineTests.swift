@@ -162,7 +162,7 @@ private func fix(_ latitude: Double, lon: Double = -106, seconds: Double = 0, co
     let snapshot = try CameraSnapshot.decode(Data(contentsOf: root.appending(path: "Data/Published/cameras.json")))
     let index = CameraIndex(cameras: snapshot.cameras)
     let areas = snapshot.cameras.filter { ($0.id.hasPrefix("abq-") || $0.id.hasPrefix("bernco-")) && $0.geometry.count > 1 }
-    #expect(areas.count == 29) // 20 city areas plus nine newly reviewed county segments.
+    #expect(areas.count == 30) // 21 city areas and nine county segments.
     for area in areas {
         let heading = try #require(area.travelBearing)
         // Review geometries may be stored in either order. Follow monitored travel.
@@ -187,6 +187,35 @@ private func fix(_ latitude: Double, lon: Double = -106, seconds: Double = 0, co
         }
         #expect(matches == [area.id], "Area should warn once: \(area.id)")
     }
+}
+
+@Test func montanoUnderpassOnlyWarnsWestboundAndRespectsTheRoadLimit() throws {
+    let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+    let snapshot = try CameraSnapshot.decode(Data(contentsOf: root.appending(path: "Data/Published/cameras-2026-12-28-6c11a8594326-3a8d2d03.json")))
+    let camera = try #require(snapshot.cameras.first { $0.id == "abq-montano-rio-grande-possible-wb" })
+    let index = CameraIndex(cameras: [camera])
+    let crossing = camera.geometry[0]
+    func warnings(course: Double, mph: Double, accuracy: Double? = 0.5) -> Int {
+        var engine = AlertEngine()
+        var count = 0
+        let radians = course * .pi / 180
+        for second in -6...6 {
+            let now = snapshot.generatedAt.addingTimeInterval(Double(second + 6))
+            let degrees = Double(second) * mph * 0.44704 / 111_195
+            let position = Coordinate(crossing.latitude + degrees * cos(radians),
+                                      crossing.longitude + degrees * sin(radians) / cos(crossing.latitude * .pi / 180))
+            let fix = LocationFix(coordinate: position, timestamp: now, accuracy: 5, speed: mph * 0.44704,
+                                  course: course, speedAccuracy: accuracy)
+            count += engine.evaluate(fix, index: index, now: now).count
+        }
+        return count
+    }
+    #expect(warnings(course: 285, mph: 40) == 0)
+    #expect(warnings(course: 285, mph: 41) == 1)
+    #expect(warnings(course: 285, mph: 35, accuracy: nil) == 1)
+    #expect(warnings(course: 105, mph: 41) == 0)
+    #expect(warnings(course: 18, mph: 41) == 0)
+    #expect(warnings(course: 198, mph: 41) == 0)
 }
 
 @Test func reconciledEubankPointWarnsWithoutReportedSpeed() throws {

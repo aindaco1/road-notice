@@ -18,9 +18,13 @@ An approved value has one of five evidence bases:
 
 Unknown conditions and variable limits with no known lower bound remain ineligible. A lone directional limit cannot fill the opposite direction. An ordinary street limit cannot replace a known school-camera limit. Numerical enforcement tolerances, advisory/design speeds and citywide defaults are not treated as camera-specific posted limits.
 
+An OSM camera with only a general conditional rule also needs a current base limit from a separate source. The resolver uses the lowest applicable value and expires the result when either source expires. Unparsed rules, average-speed enforcement and school warnings without specific evidence keep the siren active.
+
 ## Road matching
 
 The resolver checks names, distance, approach bearing, available one-way tags and grade separation. Unnamed matches need a road within 12 m, with different-road alternatives at least 15 m farther away. Multiple segments or carriageways of the same named road can supply a conservative minimum only when every plausible segment has usable evidence. Named/member matches must be within 45 m. Approximate warning areas are sampled along their **entire geometry** every 30 m; an uncovered or ambiguous section prevents a road-only approval. A road provider missing an attribute is not a conflicting value when another provider describes the same named and aligned centerline. Unknown limits on a distinct plausible road still block the match.
+
+On reviewed corridors a named NMDOT segment can fill a blank OSM speed only if it follows every sample within 12 m and 35° of the road axis. Variable or unresolved limits still block the match. Corridor endpoint nodes mark intersections. Only point devices use node membership to identify a monitored road. Undirected mobile corridors consider both carriageways.
 
 Fresh direct OSM ways supersede older OSM-derived Overture mirrors. Mirrors are not independent corroboration. Road evidence IDs are separate from camera identity IDs, so an inferred limit cannot become an identity/geometry fact on the next refresh. A moved agency device or a removed agency limit cannot renew the old camera's value.
 
@@ -34,7 +38,7 @@ The publisher records lower or unresolved evidence in `fieldLimitHolds` in the p
 
 **Automated sources.** Agency, OSM, road-matched and conservative bounds expire 30 days after their evidence check. Overture additionally has a hard expiry 45 days after its release date. Source edit dates, release dates and source lineage remain in the evidence report: a successful download is not a new sign inspection. Failed, incomplete, rate-limited or suspiciously smaller responses retain the last successful source without advancing its date. Acquisition has time, response-size, memory and scratch-disk limits; the maintenance report records failures and backoff.
 
-Chicago's current school/park policy was also reviewed in the browser because its automated code endpoint returned HTTP 403. The recorded review date is not renewed by a failed fetch; that policy will expire if regular retrieval remains unavailable. HPMS timed out during repeated probes, and Mapillary sign-feature access needs authenticated API access; neither is silently represented as an active fallback.
+The [Chicago DOT camera FAQ](https://www.chicago.gov/city/en/depts/cdot/supp_info/children_s_safetyzoneporgramautomaticspeedenforcement/automated_speed_enforcementfrequentlyaskedquestions.html) supplies the recurring school and park program check. Only matched street cameras in the active city inventory qualify for the conservative 20 mph bound. The policy reader checks both sections and their speed values. Changes trigger review. The [city code review](DATA-RESEARCH.md) remains separate. HPMS and Mapillary are inactive.
 
 Albuquerque city currently has two unresolved areas: southbound Carlisle between Hilton and Delamar, and southbound Unser near Gwin. Available road evidence does not cover each entire warning area; nearby studies describe different road sections or Gwin Road itself. These areas continue warning. See the generated report for the wider metro and national gaps.
 

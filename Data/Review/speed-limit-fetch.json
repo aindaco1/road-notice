@@ -22,6 +22,7 @@
     "osm-roads-16404c05d1d6",
     "osm-roads-169a38474fe5",
     "osm-roads-16c055434f3d",
+    "osm-roads-170e25c88edb",
     "osm-roads-1753fde288e4",
     "osm-roads-17d9e99cc84a",
     "osm-roads-1c396d9f0c2f",
@@ -197,7 +198,7 @@
     "osm-roads-ffcedda93f69",
     "osm-roads-ffed040d4c2a"
   ],
-  "checkedAt": "2026-12-28T12:56:41Z",
+  "checkedAt": "2026-12-31T02:50:30Z",
   "checks": [
     {
       "attemptedAt": "2026-12-28T12:56:41Z",
@@ -214,11 +215,18 @@
       "status": "downloaded"
     },
     {
-      "attemptedAt": "2026-12-28T12:56:41Z",
-      "error": "HTTP Error 403: Forbidden",
+      "attemptedAt": "2026-12-31T02:37:35Z",
+      "checkedAt": "2026-12-31T02:37:38Z",
       "id": "chicago-school-park-policy",
-      "lastGoodAt": "2026-09-15T05:50:03Z",
-      "status": "retained"
+      "records": 0,
+      "status": "downloaded"
+    },
+    {
+      "attemptedAt": "2026-12-31T02:47:51Z",
+      "checkedAt": "2026-12-31T02:45:44Z",
+      "id": "osm-camera-roads",
+      "records": 6319,
+      "status": "downloaded"
     },
     {
       "attemptedAt": "2026-12-28T12:56:41Z",
@@ -2559,12 +2567,19 @@
       "error": "Run acquisition time budget reached",
       "id": "osm-roads-4a5e1d4e108a",
       "status": "deferred"
+    },
+    {
+      "attemptedAt": "2026-12-31T02:42:45Z",
+      "checkedAt": "2026-12-31T02:40:37Z",
+      "id": "osm-roads-170e25c88edb",
+      "records": 6040,
+      "status": "downloaded"
     }
   ],
   "directionalCoverage": {
-    "availableBatches": 99,
-    "candidates": 1137,
-    "complete": 862,
+    "availableBatches": 97,
+    "candidates": 1138,
+    "complete": 845,
     "records": [
       {
         "complete": true,
@@ -2670,11 +2685,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "abq-coors-bypass-ellison-sb",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-3bbd7c3e23df"
+        ],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-3bbd7c3e23df"
         ]
       },
       {
@@ -2682,7 +2699,7 @@
         "id": "abq-coors-montano-paseo-nb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -2706,11 +2723,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "abq-ellison-black-diversion-eb",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-3bbd7c3e23df"
+        ],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-3bbd7c3e23df"
         ]
       },
       {
@@ -2734,8 +2753,8 @@
         "id": "abq-fourth-griegos-possible-sb",
         "pendingShards": [],
         "shards": [
+          "osm-roads-170e25c88edb",
           "osm-roads-896b2a56a577",
-          "osm-roads-a7e2417beddc",
           "osm-roads-b24d287ab25d",
           "osm-roads-ff9d92aadc98"
         ]
@@ -2811,6 +2830,14 @@
       },
       {
         "complete": true,
+        "id": "abq-montano-rio-grande-possible-wb",
+        "pendingShards": [],
+        "shards": [
+          "osm-roads-170e25c88edb"
+        ]
+      },
+      {
+        "complete": true,
         "id": "abq-montgomery-jennifer-possible-wb",
         "pendingShards": [],
         "shards": [
@@ -2830,7 +2857,7 @@
         "id": "abq-paseo-barstow-wb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -2838,7 +2865,7 @@
         "id": "abq-paseo-louisiana-wb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -2862,7 +2889,7 @@
         "id": "abq-unser-flor-del-sol-nb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -2896,7 +2923,7 @@
         "id": "abq-wyoming-academy-nb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -9149,10 +9176,10 @@
         "complete": false,
         "id": "agency-dc-ate-0837",
         "pendingShards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ],
         "shards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ]
       },
       {
@@ -9904,11 +9931,14 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "bernco-alameda-guadalupe-rio-grande-possible-wb",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-3bbd7c3e23df"
+        ],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb",
+          "osm-roads-3bbd7c3e23df"
         ]
       },
       {
@@ -9992,7 +10022,7 @@
         "id": "bernco-paradise-radcliffe-eb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -10000,7 +10030,7 @@
         "id": "bernco-paradise-radcliffe-wb",
         "pendingShards": [],
         "shards": [
-          "osm-roads-a7e2417beddc"
+          "osm-roads-170e25c88edb"
         ]
       },
       {
@@ -10022,21 +10052,23 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-10911890468",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
         "complete": false,
         "id": "osm-node-11112331703",
         "pendingShards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ],
         "shards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ]
       },
       {
@@ -10068,11 +10100,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-11413750589",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
@@ -10092,11 +10126,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-11608760977",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
@@ -10356,45 +10392,53 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12038492104",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12038492105",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12038544194",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12038544195",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
         "complete": false,
         "id": "osm-node-12054165000",
         "pendingShards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ],
         "shards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ]
       },
       {
@@ -10421,10 +10465,10 @@
         "complete": false,
         "id": "osm-node-12067304582",
         "pendingShards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ],
         "shards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ]
       },
       {
@@ -10474,35 +10518,43 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12301115764",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12301494187",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12303931402",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-12303962078",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
@@ -10726,11 +10778,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-13533393380",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
@@ -11653,18 +11707,20 @@
         "complete": false,
         "id": "osm-node-4063880152",
         "pendingShards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ],
         "shards": [
-          "osm-roads-78f23a259ef1"
+          "osm-roads-2bf5f68f71b2"
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-4215665527",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
@@ -11844,11 +11900,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-6855147266",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-52ac77072569"
+        ],
         "shards": [
-          "osm-roads-529e9c509b06"
+          "osm-roads-52ac77072569"
         ]
       },
       {
@@ -11952,11 +12010,13 @@
         ]
       },
       {
-        "complete": true,
+        "complete": false,
         "id": "osm-node-8110710263",
-        "pendingShards": [],
+        "pendingShards": [
+          "osm-roads-c1c81e15bcd5"
+        ],
         "shards": [
-          "osm-roads-d8a0fd8b2206"
+          "osm-roads-c1c81e15bcd5"
         ]
       },
       {
@@ -12238,7 +12298,7 @@
         ]
       }
     ],
-    "requiredBatches": 122
+    "requiredBatches": 123
   },
   "requestedOSMShards": [
     "osm-roads-c529152cfe82",
@@ -12289,10 +12349,10 @@
     "osm-roads-fe39964288b3",
     "osm-roads-b0c1efa63494",
     "osm-roads-1ae1e5ade814",
-    "osm-roads-47bb17d5e86d",
-    "osm-roads-9968c8351802",
-    "osm-roads-95e83f97e55a",
-    "osm-roads-56ad14c17f29",
+    "osm-roads-f0e7a8b9fd4c",
+    "osm-roads-5ae04d62121e",
+    "osm-roads-469ed03c32a5",
+    "osm-roads-8021790c90dc",
     "osm-roads-40998e0b320a",
     "osm-roads-d2f7c4523a68",
     "osm-roads-d479ebb9bbfc",
@@ -12348,11 +12408,13 @@
     "osm-roads-896b2a56a577",
     "osm-roads-ff9d92aadc98",
     "osm-roads-b24d287ab25d",
-    "osm-roads-a7e2417beddc",
-    "osm-roads-0d75481b5429",
-    "osm-roads-4309daef80ca",
+    "osm-roads-170e25c88edb",
+    "osm-roads-3bbd7c3e23df",
+    "osm-roads-6188b9f10755",
+    "osm-roads-bbd9409067e4",
     "osm-roads-ca51be3ea3f2",
     "osm-roads-1120c60977c5",
+    "osm-roads-b00d269ced49",
     "osm-roads-c238021253cd",
     "osm-roads-ebb509a3d1e8",
     "osm-roads-7e9a859e1b32",
@@ -12412,7 +12474,7 @@
     "osm-roads-b0adf5ba6147",
     "osm-roads-d5c75c384e06",
     "osm-roads-cc22d81f2b0e",
-    "osm-roads-78f23a259ef1",
+    "osm-roads-2bf5f68f71b2",
     "osm-roads-0b8dbc615e3c",
     "osm-roads-420593e74521",
     "osm-roads-4ae431170d82",
@@ -12425,8 +12487,8 @@
     "osm-roads-745f7e7024dd",
     "osm-roads-dea3aad7c812",
     "osm-roads-324866d84c52",
-    "osm-roads-529e9c509b06",
-    "osm-roads-ced309f49ae1",
+    "osm-roads-52ac77072569",
+    "osm-roads-ba8c7d6e2920",
     "osm-roads-587e40d64952",
     "osm-roads-ae6e3efdd484",
     "osm-roads-245bb57964fe",
@@ -12472,7 +12534,8 @@
     "osm-roads-3fe0b7c46e3c",
     "osm-roads-b07caeed3837",
     "osm-roads-7f0beb54d2bf",
-    "osm-roads-d8a0fd8b2206",
+    "osm-roads-fbb087499768",
+    "osm-roads-c1c81e15bcd5",
     "osm-roads-dc3b7eda1353",
     "osm-roads-6f9b1602be22",
     "osm-roads-16c055434f3d",

@@ -1,8 +1,8 @@
 # Albuquerque city-list coverage
 
-**40 of 40 listed approaches are represented.** The September 14 source expansion has 2,653 total warning records; the city subset now has 20 matched camera points and 20 explicitly approximate warning areas. See [metro expansion and remaining county gaps](METRO-COVERAGE.md). The Eubank/Sierra Vista point supersedes its build 5 approximate area without changing its app ID.
+**All 41 city approaches are represented.** The inventory includes 20 mapped points and 21 approximate road areas. See [metro expansion and remaining county gaps](METRO-COVERAGE.md). The Eubank/Sierra Vista point supersedes its build 5 approximate area without changing its app ID.
 
-Checked September 14, 2026, against the [city camera list](https://www.cabq.gov/automated-speed-enforcement) and its [supporting documents](https://www.cabq.gov/automated-speed-enforcement/ase-documents). Road geometry comes from OpenStreetMap under ODbL. This covers the city list, not every camera in the wider metro. Physical drive acceptance remains pending.
+Reviewed September 14 and updated December 30, 2026, using the [city camera list](https://www.cabq.gov/automated-speed-enforcement) and its [supporting documents](https://www.cabq.gov/automated-speed-enforcement/ase-documents). Road geometry comes from OpenStreetMap under ODbL. This covers the city list, not every camera in the wider metro. Physical drive acceptance remains pending.
 
 | Reference | Location | Direction | Representation |
 |---|---|---|---|
@@ -46,7 +46,10 @@ Checked September 14, 2026, against the [city camera list](https://www.cabq.gov/
 | ABQ-38 | Coors north of St. Joseph | SB | Field-confirmed speed camera, 45 mph; existing road area |
 | ABQ-39 | Central at Texas | WB | Approximate area |
 | ABQ-40 | Louisiana near Marquette | NB | Approximate area |
+| ABQ-41 | Montaño west of Rio Grande | WB | Approximate area |
+
+[ABQ RAW](https://abqraw.com/post/new-speed-camera-setup-on-montano-41-cameras-active-in-abq/) reported the new underpass camera. The city lists December 23, 2026, and its [site certificate](https://www.cabq.gov/automated-speed-enforcement/documents/montano-west-of-rio-grande-1424-test-s4582a-12-16-26.pdf) identifies site 1424 as westbound. The warning area starts under Rio Grande Boulevard and follows Montaño west for 750 m. The [westbound road](https://www.openstreetmap.org/way/171961428) supplied the 40 mph estimate at review. The overpass is a separate road. The exact camera position and posted sign still need field verification.
 
 Approximate boundaries follow the road between the listed intersections, extend 250 m on either side for at/near sites, or use 750 m on the specified side for directional descriptions. These are warning buffers, not enforcement boundaries. Mapped camera points are desk-matched OSM positions, not a new survey. See [DATA.md](DATA.md) for provenance, limitations and the naming corrections.
 
-The live update can be downloaded with **Update now** in build 4. Build **0.1.0 (5)** is **Testing** in the First Drive TestFlight group and bundles it, so new installations and offline upgrades receive it. Physical installation of build 5 and on-road acceptance remain unverified.
+After publication, use **Settings → Camera database → Update now** to download the latest list.

@@ -1,6 +1,6 @@
 # Source checks
 
-Checked: 2026-12-28T12:56:27Z
+Checked: 2026-12-31T02:42:48Z
 
 | Source | Status | Records | Review |
 |---|---|---:|---|
@@ -12,7 +12,7 @@ Checked: 2026-12-28T12:56:27Z
 | [Tacoma automated enforcement](https://services3.arcgis.com/SCwJH1pD8WSn5T5y/arcgis/rest/services/AutomatedEnforcementLocations_Tacoma/FeatureServer/0) | ok | 14 | — |
 | [San Francisco speed cameras](https://services.arcgis.com/Zs2aNLFN00jrS4gG/arcgis/rest/services/Proposed_Automated_Speed_Enforcement_Locations_WFL1/FeatureServer/0) | ok | 33 | — |
 | [Phoenix published photo safety deployment points](https://www.google.com/maps/d/kml?mid=1aB99-IfJH8EKHO_nVtF-xhgsMTKU_mw&forcekml=1) | ok | 8 | — |
-| [Albuquerque current camera list](https://www.cabq.gov/automated-speed-enforcement) | changed | 0 | Required |
+| [Albuquerque current camera list](https://www.cabq.gov/automated-speed-enforcement) | ok | 0 | — |
 | [Albuquerque camera certificates](https://www.cabq.gov/automated-speed-enforcement/ase-documents) | changed | 0 | Required |
 | [Bernalillo County camera program](https://www.bernco.gov/public-works/automated-photo-speed-enforcement/) | failed | — | Required |
 | [Rio Rancho rotating deployments](https://rrnm.gov/1584/STOP-Safe-Traffic-Operations-Program) | ok | 0 | — |

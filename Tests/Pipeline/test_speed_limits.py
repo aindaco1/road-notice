@@ -7,6 +7,7 @@ import unittest
 from unittest.mock import patch
 sys.path.insert(0,str(pathlib.Path(__file__).resolve().parents[2]/'Scripts'))
 import speed_limits as s
+import fetch_speed_limits as fetch
 from camera_data import write, UTC
 NOW=dt.datetime(2026,9,15,tzinfo=UTC)
 AT='2026-09-14T00:00:00Z'
@@ -21,6 +22,17 @@ def road(**extra):
             'nodes':[],'tags':{},'limit':{'value':30,'unit':'mph'},'checkedAt':AT,**extra}
 
 class Parsing(unittest.TestCase):
+    def test_chicago_checks_the_school_and_park_rules_not_ticket_thresholds(self):
+        faq=('What are the safety zone times and speed limits? School zones: '
+             '20 mph speed limit when children are present, otherwise 30 mph. '
+             'Park zones: cameras enforce posted speed limits, typically 30 mph. '
+             'Will there be a warning period? 6 mph over.')
+        with patch.object(fetch,'get',return_value=faq.encode()):
+            self.assertEqual(fetch.chicago_policy()['value'],20)
+        for changed in (faq.replace('20 mph','15 mph'),faq.replace('Park zones:', ''),faq.replace('30 mph','25 mph')):
+            with patch.object(fetch,'get',return_value=changed.encode()), self.assertRaises(ValueError):
+                fetch.chicago_policy()
+
     def test_units_and_thresholds(self):
         self.assertEqual(s.numeric('50'),{'value':50.,'unit':'km/h'})
         self.assertEqual(s.numeric('35 mph')['unit'],'mph')
@@ -45,6 +57,7 @@ class Parsing(unittest.TestCase):
         self.assertIsNone(s.overture_limit([{**base,'between':[.2,.8]}])[0])
         self.assertIsNone(s.overture_limit([{**base,'is_max_speed_variable':True}])[0])
     def test_road_ordinals_and_address(self):
+        self.assertTrue(s.same_road('NM Highway 528 NE','NM 528'))
         self.assertTrue(s.same_road('1200 N Fourth Street','4th St NW'))
         self.assertEqual(s.camera_names(camera(label='E/B, Thunderbird Rd: 35th Ave to I-17')), {'thunderbird rd'})
 
@@ -80,8 +93,56 @@ class Matching(unittest.TestCase):
         self.assertFalse(self.match([road(),r])[0])
     def test_expired_map_release(self):
         self.assertFalse(self.match([road(expiresAt='2026-09-01T00:00:00Z')])[0])
+    def test_state_centerline_must_follow_the_whole_reviewed_corridor(self):
+        mapped=road(limit=None,unavailableReason='No posted limit')
+        area=camera(geometry=mapped['geometry'],sourceIDs=[mapped['id']])
+        state=road(id='nmdot/1/0',source='nmdot-roads')
+        self.assertEqual([v['sourceID'] for v in self.match([mapped,state],area)[0]],[state['id']])
+        for change in (dict(names=['Side Street']),dict(checkedAt='2026-07-01T00:00:00Z'),
+                       dict(geometry=[*state['geometry'][:1],area['geometry'][0] | {'latitude':35.}]),
+                       dict(geometry=[p | {'longitude':-106.0002} for p in state['geometry']])):
+            self.assertFalse(self.match([mapped,state | change],area)[0])
+        self.assertFalse(self.match([mapped | {'unavailableReason':'Variable limit'},state],area)[0])
+    def test_mobile_corridor_endpoints_do_not_match_cross_streets(self):
+        area=camera(geometry=road()['geometry'],sourceIDs=['osm/node/1','osm/way/1'],travelBearing=None)
+        opposite=road(id='osm/way/2',limit={'value':25,'unit':'mph'})
+        cross=road(id='osm/way/3',names=['Side Street'],nodes=[1],limit=None)
+        values,_=self.match([road(),opposite,cross],area)
+        self.assertEqual({v['value'] for v in values},{25,30})
 
 class Enrichment(unittest.TestCase):
+    def test_conditional_camera_needs_a_current_base_and_a_current_rule(self):
+        rule={'maxspeed:conditional':'20 mph @ (school days)'}
+        self.assertIsNone(s.tag_limit(rule)[0])  # standalone road
+        with tempfile.TemporaryDirectory() as t:
+            root=pathlib.Path(t)
+            for base,bound in ((30,20),(15,15)):
+                r=road(limit={'value':base,'unit':'mph'})
+                out=self.run_enrich(camera(),rule,root,roads=[r])
+                self.assertEqual(out['speedLimit']['value'],bound)
+                self.assertEqual(out['speedLimit']['basis'],'conservative-lower-bound')
+                self.assertEqual(out['speedLimitEvidenceIDs'],['osm/node/1','osm/way/1'])
+            self.assertNotIn('speedLimit',self.run_enrich(camera(),rule,root))
+            self.assertNotIn('speedLimit',self.run_enrich(camera(),rule,root,roads=[road(checkedAt='2026-07-01T00:00:00Z')]))
+            later=NOW+dt.timedelta(days=31)
+            self.assertNotIn('speedLimit',self.run_enrich(camera(),rule,root,later,[road(checkedAt=s.stamp(later))]))
+
+    def test_general_street_limit_cannot_quiet_a_school_or_average_speed_camera(self):
+        with tempfile.TemporaryDirectory() as t:
+            for tags in ({'note':'school zone'}, {'surveillance':'average_speed','maxspeed':'40 mph'},
+                         {'maxspeed:forward':'30 mph'}, {'maxspeed:conditional':'signals @ (school)'}):
+                self.assertNotIn('speedLimit',self.run_enrich(camera(),tags,pathlib.Path(t),roads=[road()]))
+
+    def test_walter_join_is_specific_to_the_reviewed_approach(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=pathlib.Path(t)
+            write(root/'Data/SpeedLimits/abq-camera-limits.json',{'checkedAt':AT,'limits':[
+                {'label':'Avenida Cesar Chavez at Walter','value':35,'unit':'mph'}]})
+            for direction in ('eb','wb'):
+                c=camera(id='abq-cesar-chavez-walter-possible-'+direction)
+                out=self.run_enrich(c,{},root)
+                self.assertEqual(out.get('speedLimit',{}).get('value'),35 if direction=='eb' else None)
+
     def test_field_observation_survives_review_without_changing_its_date(self):
         observation={'value':45,'unit':'mph','sourceID':'field/test/nb','sourceURL':'https://example.org/field',
                      'verifiedAt':AT,'evidence':'Owner verified posted limit for this approach'}
@@ -208,5 +269,7 @@ class Enrichment(unittest.TestCase):
             write(root/'Data/SpeedLimits/chicago-school-park-policy.json',{'value':20,'checkedAt':AT})
             out=self.run_enrich(c,{},root,roads=[road()]);self.assertEqual(out['speedLimit']['value'],20)
             self.assertFalse(out['speedLimit']['conditional']);self.assertEqual(out['speedLimit']['semantics'],'conservative-suppression-bound')
+            write(root/'Data/External/chicago-speed.json',{'checkedAt':AT,'cameras':[camera(id=c['agencyID'],label='Main Alley')]})
+            self.assertNotIn('speedLimit',self.run_enrich(c,{},root,roads=[road()]))
 
 if __name__=='__main__':unittest.main()

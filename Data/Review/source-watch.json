@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T12:56:27Z",
+  "checkedAt": "2026-12-31T02:42:48Z",
   "checks": [
     {
       "added": [],
@@ -106,17 +106,16 @@
       "url": "https://www.google.com/maps/d/kml?mid=1aB99-IfJH8EKHO_nVtF-xhgsMTKU_mw&forcekml=1"
     },
     {
-      "added": [
-        "Montano west of Rio Grande (westbound), 12/23/2026."
-      ],
+      "acknowledgedAt": "2026-12-31T02:42:48Z",
+      "added": [],
       "checkedAt": "2026-12-28T12:56:27Z",
       "id": "abq-city",
       "monitorOnly": true,
       "name": "Albuquerque current camera list",
       "records": 0,
       "removed": [],
-      "reviewRequired": true,
-      "status": "changed",
+      "reviewRequired": false,
+      "status": "ok",
       "url": "https://www.cabq.gov/automated-speed-enforcement"
     },
     {
@@ -563,7 +562,6 @@
     }
   ],
   "reviewRequired": [
-    "abq-city",
     "abq-documents",
     "bernco",
     "nyc",

@@ -1,29 +1,29 @@
 {
   "counts": {
-    "possibleSpeed": 204,
-    "redLight": 796,
-    "speed": 1728,
+    "possibleSpeed": 205,
+    "redLight": 798,
+    "speed": 1752,
     "speedAndRedLight": 202
   },
   "fetches": [
     {
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checkedAt": "2026-12-31T02:48:14Z",
       "source": "speed",
-      "status": "retained"
+      "status": "downloaded"
     },
     {
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checkedAt": "2026-12-31T02:48:16Z",
       "source": "enforcement",
-      "status": "retained"
+      "status": "downloaded"
     },
     {
-      "error": "HTTP Error 504: Gateway Time-out",
+      "checkedAt": "2026-12-31T02:48:17Z",
       "source": "aliases",
-      "status": "retained"
+      "status": "downloaded"
     }
   ],
-  "generatedAt": "2026-12-28T17:23:20Z",
-  "records": 2930,
+  "generatedAt": "2026-12-31T02:48:17Z",
+  "records": 2957,
   "review": [
     {
       "id": "osm-relation-545916",
@@ -2466,9 +2466,23 @@
       "reason": "Nearby accepted record; identity/approach review required"
     },
     {
+      "id": "osm-node-14030350301",
+      "nearby": [
+        "agency-seattle-seaf089"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
       "id": "osm-node-14310967264",
       "nearby": [
         "agency-phoenix-points-shea-blvd-36th-st-to-40th-st"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
+      "id": "osm-node-14490461490",
+      "nearby": [
+        "agency-seattle-seaf088"
       ],
       "reason": "New OSM record overlaps accepted agency data; review identity"
     },
@@ -2733,297 +2747,297 @@
       "reason": "Metro source requires explicit reconciliation"
     },
     {
-      "consecutiveAbsences": 2,
+      "consecutiveAbsences": 3,
       "id": "agency-chicago-red-2359-n-clark-st-315",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 2,
+      "consecutiveAbsences": 3,
       "id": "agency-chicago-red-5356-s-archer-ave-270",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0083",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0222",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0516",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0522",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0558",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0559",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0580",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0581",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0585",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0590",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-dc-ate-0809",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-27th-avenue-colter-street-to-missouri-avenue",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-e-b-thunderbird-rd-35th-ave-to-i-17",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-n-b-32nd-st-greenway-pkwy-to-bell-rd",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-n-b-51st-ave-van-buren-st-to-i-10",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-n-b-7th-st-thomas-rd-to-indian-school-rd",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-w-b-baseline-rd-16th-st-to-24th-st",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-w-b-bell-rd-i-17-to-19th-ave",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-w-b-northern-avenue-16th-street-to-18th-street",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "agency-phoenix-points-w-b-thunderbird-rd-i-17-to-19th-ave",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13485377002",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843538",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843539",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843540",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843541",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843542",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843543",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843544",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-13936843545",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14018984011",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14025273177",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14025273179",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14025273181",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14025273182",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14157697255",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14183786155",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-14183786157",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-1701842429",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-1701842430",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-176190348",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-191002016",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 1,
+      "consecutiveAbsences": 2,
       "id": "osm-node-2876763209",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-2876763301",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-38765335",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 1,
+      "consecutiveAbsences": 2,
       "id": "osm-node-4134798728",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-439422827",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-4666462947",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-4666462974",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-559892858",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-567264153",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-737090333",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-737093600",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-7940362153",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-8196828915",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 0,
+      "consecutiveAbsences": 1,
       "id": "osm-node-88515432",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 2,
+      "consecutiveAbsences": 3,
       "id": "osm-node-8918090831",
       "reason": "Missing from complete fetch; retained pending review"
     },
     {
-      "consecutiveAbsences": 2,
+      "consecutiveAbsences": 3,
       "id": "osm-node-9332882501",
       "reason": "Missing from complete fetch; retained pending review"
     },
@@ -7000,6 +7014,61 @@
     {
       "id": "osm-node-14459980754",
       "near": "osm-node-14180521509",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14523982008",
+      "near": "osm-node-13788391058",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14523982010",
+      "near": "osm-node-14523982008",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14523982010",
+      "near": "osm-node-13788391058",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14528504082",
+      "near": "osm-node-12469091613",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14528745863",
+      "near": "osm-node-14528745860",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14530079320",
+      "near": "osm-node-13954378940",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14530079320",
+      "near": "osm-node-13954378939",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14530079321",
+      "near": "osm-node-13954378940",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14530079321",
+      "near": "osm-node-13954378939",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14530079321",
+      "near": "osm-node-14530079320",
+      "reason": "Nearby records; no automatic proximity merge"
+    },
+    {
+      "id": "osm-node-14535499668",
+      "near": "osm-node-14535499667",
       "reason": "Nearby records; no automatic proximity merge"
     },
     {

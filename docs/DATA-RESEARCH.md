@@ -2,6 +2,12 @@
 
 Research checked September 14, 2026, America/Denver. Scope: free, open-source Fine Me Not; Albuquerque metro first, followed by the Census top 20 metropolitan areas. “Speed limit” means the posted legal limit applicable to the monitored approach, not a camera’s ticket threshold.
 
+## December 30, 2026 follow-up
+
+- The [city passing data](https://www.cabq.gov/automated-speed-enforcement/camera-data) now supports 18 reviewed joins, including eastbound Avenida Cesar Chavez at Walter. Other cross streets on the same road remain separate. [Montaño west of Rio Grande](ALBUQUERQUE.md) uses westbound road evidence.
+- The former OSM mirror repeatedly timed out on nationwide camera queries. The main [Overpass service](https://overpass-api.de/) returned current camera and road extracts. A [separate speed check](MAINTENANCE.md#speed-limit-refresh) keeps limit evidence current while wider batches rotate.
+- The [Chicago program FAQ](SPEED-CHECK.md#freshness-and-maintenance) is accessible for the automated check. The code sections below document the basis of the conservative street bound. The blocked code site remains outside the automated refresh.
+
 ## Implemented follow-up: September 15, 2026
 
 The initial research below is retained as a dated investigation. Its 31-limit baseline and candidate-only conclusions are superseded by the [implemented resolver](SPEED-CHECK.md) and generated [coverage report](../Data/Review/speed-limit-coverage.md).

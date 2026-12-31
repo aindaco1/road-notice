@@ -2,7 +2,7 @@
 from __future__ import annotations
 import copy
 import datetime as dt
-from camera_data import read, write, distance, stamp
+from camera_data import read, write, distance, stamp, SPEED_KINDS
 from source_watch import inside_geometry
 from camera_identity import automatic_rules, distinct, collapse_equivalent_osm
 
@@ -91,7 +91,7 @@ def coverage_report(root, records, now):
     for m in metros['regions']:
         selected = [c for c in records if inside_geometry(c['geometry'][0], regions[m['id']])]
         rows.append({**m, 'warningRecords': len(selected),
-                     'speedCameraApproaches':sum(c['kind'] in ('speed','possibleSpeed') for c in selected),
+                     'speedCameraApproaches':sum(c['kind'] in SPEED_KINDS for c in selected),
                      'withSuppressionLimit':sum(bool(c.get('speedLimit')) for c in selected),
                      'agencyPoints': sum(bool(c.get('agencyID')) for c in selected),
                      'possibleAreas': sum(len(c['geometry']) > 1 for c in selected)})

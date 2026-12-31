@@ -9,12 +9,11 @@ import datetime as dt
 import math
 import re
 
-from camera_data import read, write, stamp, UTC, distance, projection, ROAD_TYPES
+from camera_data import read, write, stamp, UTC, distance, projection, ROAD_TYPES, SPEED_KINDS
 from geocode_locations import road_key
 from camera_identity import angle
-from fetch_speed_limits import samples, ABQ, SCHOOL, NYC, SEATTLE, NMDOT, CHICAGO, PHILLY13, PHILLY_REPORT, TACOMA_SCHOOL
+from fetch_speed_limits import samples, ABQ, SCHOOL, NYC, SEATTLE, NMDOT, CHICAGO, PHILLY13, PHILLY_REPORT, TACOMA_SCHOOL, CAMERA_ROADS
 
-SPEED_KINDS = {'speed','possibleSpeed'}
 ABQ_JOIN = {
     'abq-gibson-carlisle-san-mateo-eb':'Gibson at San Mateo (EB)',
     'abq-gibson-carlisle-san-mateo-wb':'Gibson at San Mateo (WB)',
@@ -28,6 +27,7 @@ ABQ_JOIN = {
     'abq-wyoming-academy-nb':'Wyoming at Academy', 'abq-coors-bypass-ellison-sb':'Coors Bypass at Ellison',
     'abq-coors-montano-paseo-nb':'Coors at La Orilla',
     'abq-paseo-louisiana-wb':'Paseo del Norte at Louisiana', 'abq-broadway-iron-sb':'Broadway at Iron',
+    'abq-cesar-chavez-walter-possible-eb':'Avenida Cesar Chavez at Walter',
 }
 
 
@@ -44,7 +44,7 @@ def numeric(raw, default_unit='km/h'):
 def mps(value): return value['value']*(.44704 if value['unit']=='mph' else 1/3.6)
 
 
-def tag_limit(tags):
+def tag_limit(tags, *, camera=False):
     """Bare OSM numbers are km/h. Parse every limit alternative, never tolerances."""
     if tags.get('maxspeed:type') in ('signals','variable') or tags.get('source:maxspeed')=='signals':
         return None,'Variable limit without a known lower bound'
@@ -76,10 +76,13 @@ def tag_limit(tags):
                 parsed=numeric(part)
                 if not parsed:return None,'Unknown posted limit value/unit'
                 values.append(parsed)
-    # A lone forward/backward value cannot establish the other direction.
-    if 'maxspeed' not in tags and not ('maxspeed:forward' in tags and 'maxspeed:backward' in tags):
+    # Only a camera's general conditional rule can borrow a separately
+    # established baseline. A lone directional or lane value never can.
+    needs_base=camera and keys==['maxspeed:conditional']
+    if not needs_base and 'maxspeed' not in tags and not ('maxspeed:forward' in tags and 'maxspeed:backward' in tags):
         return None,'Incomplete directional/base limit'
     result=min(values,key=mps).copy()
+    if needs_base:result['requiresBase']=True
     result['basis']='conservative-lower-bound' if conditional or len({round(mps(v),3) for v in values})>1 else 'osm-posted'
     result['alternatives']=values;result['conditional']=conditional
     return result,None
@@ -98,6 +101,7 @@ def evidence(value,source_id,url,at,basis,reason,**extra):
 
 def name_key(value):
     value=re.sub(r'^\d+\s+(?:(?:BLK|BLOCK)(?:\s+OF)?\s+)?','',value,flags=re.I)
+    value=re.sub(r'^NM Highway (\d+)\b',r'NM \1',value,flags=re.I)
     value=re.sub(r'\b(?:N/?B|S/?B|E/?B|W/?B|NEB|NWB|SEB|SWB)\b','',value,flags=re.I)
     words=road_key(value).split()
     ordinals={'first':'1st','second':'2nd','third':'3rd','fourth':'4th','fifth':'5th','sixth':'6th','seventh':'7th','eighth':'8th','ninth':'9th','tenth':'10th'}
@@ -125,6 +129,12 @@ def same_road(a,b):
 def closest(point,line):
     separation,_,bearing=projection(point,line)
     return separation,bearing
+
+
+def axis_angle(a,b):
+    """Angle between road centerlines, independent of vertex order."""
+    turn=angle(a,b)
+    return min(turn,180-turn)
 
 
 class RoadIndex:
@@ -203,10 +213,13 @@ def additional_roads(root,now):
     return roads
 
 
-def load_roads(root,now=None):
+def load_roads(root,now=None,*,for_zones=False):
     now=now or dt.datetime.now(UTC)
     roads=additional_roads(root,now);osm={};report=read(root/'Data/Review/speed-limit-fetch.json',{})
-    for name in report.get('activeOSMShards',[]):
+    shards=report.get('activeOSMShards',[])
+    # A local speed lookup cannot establish complete 750 m road-zone coverage.
+    if not for_zones:shards=shards+[CAMERA_ROADS]
+    for name in shards:
         d=read(root/f'Data/SpeedLimits/{name}.json',{})
         for e in d.get('elements',[]):
             if e.get('tags',{}).get('highway') not in ROAD_TYPES:continue
@@ -248,17 +261,30 @@ def load_roads(root,now=None):
 
 def road_candidates(camera,index,now):
     result=[];reasons=[];names=camera_names(camera);samples_matched=[]
-    device_nodes={int(s.rsplit('/',1)[1]) for s in camera['sourceIDs'] if s.startswith('osm/node/')}
+    line=camera['geometry'];points=samples(line,30);travel=camera.get('travelBearing')
+    # Corridor nodes mark endpoints, not devices on every intersecting road.
+    device_nodes={int(s.rsplit('/',1)[1]) for s in camera['sourceIDs'] if len(line)==1 and s.startswith('osm/node/')}
     explicit_ways={s for s in camera['sourceIDs'] if s.startswith('osm/way/')}
-    for p in samples(camera['geometry'],30):
+    def matches_name(road):
+        return any(same_road(a,b) for a in names for b in road['names'])
+
+    # Each state centerline must follow the entire reviewed corridor to
+    # supply a missing speed on its mapped carriageway.
+    def follows(road,p):
+        d,b=closest(p,road['geometry'])
+        return d<=12 and axis_angle(b,closest(p,line)[1])<=35
+    routes=set()
+    if len(line)>1 and explicit_ways:
+        routes={r['id'] for r in index.nearby(points[0]) if r['source']=='nmdot-roads'
+                and matches_name(r) and all(follows(r,p) for p in points)}
+    for p in points:
         choices=[]
         for road in index.nearby(p):
             d,b=closest(p,road['geometry'])
             if d>45:continue
             matched=bool(device_nodes & set(road['nodes']) or bool(({road['id']} | set(road.get('aliases',[]))) & explicit_ways))
-            named=any(same_road(a,b) for a in names for b in road['names'])
-            travel=camera.get('travelBearing')
-            aligned=travel is None or min(angle(travel,b),angle(travel,(b+180)%360))<=35
+            named=matches_name(road)
+            aligned=travel is None or axis_angle(travel,b)<=35
             if travel is not None and road['tags'].get('oneway') in ('yes','1','-1'):
                 along=(b+180)%360 if road['tags']['oneway']=='-1' else b
                 aligned=angle(travel,along)<=45
@@ -269,7 +295,10 @@ def road_candidates(camera,index,now):
             choices.append((d,road,matched,named))
         choices.sort(key=lambda x:(not x[2],not x[3],x[0]))
         if not choices:reasons.append('No matching monitored road');continue
-        strong=[x for x in choices if x[2]] or [x for x in choices if x[3]]
+        strong=[x for x in choices if x[2] or x[1]['id'] in routes]
+        # Undirected mobile areas cover both carriageways.
+        if not strong or (len(line)>1 and travel is None):
+            strong=[x for x in choices if x[2] or x[3]]
         uncertain_carriageway=False
         if strong:choices=strong
         else:
@@ -290,10 +319,12 @@ def road_candidates(camera,index,now):
         # the same named, aligned centerline. Distinct nearby roads still block.
         known=[x for x in choices if x[1].get('limit')]
         def redundant_unknown(x):
-            d,r,_,named=x
-            return not r.get('limit') and r.get('unavailableReason') in ('No posted limit','No road limit') and named and any(
+            d,r,linked,named=x
+            if r.get('limit') or r.get('unavailableReason') not in ('No posted limit','No road limit') or not named:return False
+            if linked and any(other['id'] in routes for _,other,_,_ in known):return True
+            return any(
                 r['source']!=other['source'] and other_named and abs(d-other_d)<=8
-                and min(angle(closest(p,r['geometry'])[1],closest(p,other['geometry'])[1]),angle(closest(p,r['geometry'])[1],(closest(p,other['geometry'])[1]+180)%360))<10
+                and axis_angle(closest(p,r['geometry'])[1],closest(p,other['geometry'])[1])<10
                 for other_d,other,_,other_named in known)
         choices=[x for x in choices if not redundant_unknown(x)]
         if any(not r.get('limit') or not fresh(r['checkedAt'],now) or (r.get('expiresAt') and r['expiresAt']<=stamp(now)) for _,r,_,_ in choices):
@@ -309,7 +340,7 @@ def road_candidates(camera,index,now):
                 sourceUpdatedAt=r.get('sourceUpdatedAt'),matchDistanceMeters=round(d,2),
                 expiresAt=r.get('expiresAt'),lineage=r.get('lineage'),unitBasis=r.get('unitBasis')))
         samples_matched.append(sample)
-    if len(samples_matched)!=len(samples(camera['geometry'],30)):
+    if len(samples_matched)!=len(points):
         return [],sorted(set(reasons)) or ['Incomplete corridor coverage']
     for group in samples_matched:result.extend(group)
     return list({(x['sourceID'],x['value'],x['unit']):x for x in result}.values()),reasons
@@ -340,7 +371,7 @@ def enrich(root,records,documents,now,field_holds=None):
         # limit had aged out. Never expose a rejected observation as a fallback.
         observation=c.pop('speedLimitObservation',None) or {}
         if c['kind'] not in SPEED_KINDS:continue
-        candidates=[];blocks=[]
+        candidates=[];blocks=[];school_hint=False
         observed=numeric(observation.get('value'),observation.get('unit'))
         field=None
         if (observed and observation.get('conditional',False) is False and observation.get('unit')==observed['unit']
@@ -352,15 +383,23 @@ def enrich(root,records,documents,now,field_holds=None):
         for sid in c['sourceIDs']:
             e=nodes.get(sid)
             if not e or e['type']=='way':continue
-            value,reason=tag_limit(e['tags'])
+            tags=e['tags']
+            if any(tags.get(key) in ('average_speed','section') for key in ('surveillance','enforcement','camera:type')):
+                blocks.append('Point speed cannot establish average speed')
+            # A school reference can rule out an ordinary road fallback. Never
+            # extract a numeric threshold from free-form descriptions.
+            school_hint |= any('school' in tags.get(k,'').lower() for k in ('hazard','name','description','note'))
+            value,reason=tag_limit(tags,camera=True)
             if value:candidates.append(evidence(value,sid,'https://www.openstreetmap.org/'+sid.removeprefix('osm/'),
-                rechecks[sid],value['basis'],'Explicit maxspeed on the camera or its enforcement relation',rawTags=e['tags']))
-            elif any(k.startswith('maxspeed') for k in e['tags']):blocks.append(reason)
+                rechecks[sid],value['basis'],'Conditional camera limit requires a separate base limit' if value.get('requiresBase')
+                else 'Explicit maxspeed on the camera or its enforcement relation',rawTags=tags))
+            elif any(k.startswith('maxspeed') for k in tags):blocks.append(reason)
         agency=c.get('agencyID','')
         agency_source=max((sid for sid in caches if agency.startswith('agency-'+sid+'-')),key=len,default=None)
         agency_record=next((x for x in caches.get(agency_source,{}).get('cameras',[]) if x['id']==agency),None)
         agency_present=bool(agency_record and distance(c.get('agencyGeometry',c['geometry'])[0],agency_record['geometry'][0])<=100)
         candidate=agency_record.get('speedLimitCandidate') if agency_present else None
+        agency_start=len(candidates)
         if candidate and agency_present:
             source=registry[agency_source];cache=caches[agency_source]
             # Device-specific posted values already present in official live feeds.
@@ -376,10 +415,11 @@ def enrich(root,records,documents,now,field_holds=None):
             at=min(school['checkedAt'],caches['seattle'].get('checkedAt',school['checkedAt']))
             candidates.append(evidence({'value':20,'unit':'mph','conditional':True},'seattle-school/'+agency,SCHOOL,at,
                 'conservative-lower-bound','Official fixed school-zone program: use the reduced 20 MPH bound regardless of beacon state'))
-        if agency_present and agency_source=='chicago-speed' and chicago.get('value'):
+        if (agency_present and agency_source=='chicago-speed' and chicago.get('value')==20
+            and not re.search(r'\b(?:alley|aly)\b',agency_record['label'],re.I)):
             at=min(chicago['checkedAt'],caches[agency_source].get('checkedAt',chicago['checkedAt']))
-            candidates.append(evidence({'value':20,'unit':'mph','conditional':True},'chicago-school-park/'+agency,CHICAGO,at,
-                'conservative-lower-bound','Official school/park camera program; conservative 20 MPH bound from city code, never the ordinary street limit'))
+            candidates.append(evidence({'value':20,'unit':'mph','conditional':True},'chicago-school-park/'+agency,chicago.get('sourceURL',CHICAGO),at,
+                'conservative-lower-bound','CDOT school/park camera program on city streets, using the reduced 20 mph bound'))
         if agency_present and agency_source=='philadelphia-addresses':
             location=c['label'].split(' · ')[0]
             # Address number must match too; same_road deliberately strips it.
@@ -397,17 +437,25 @@ def enrich(root,records,documents,now,field_holds=None):
                 at=min(tacoma_school['checkedAt'],caches['tacoma'].get('checkedAt',tacoma_school['checkedAt']))
                 candidates.append(evidence({'value':20,'unit':'mph','conditional':True},'tacoma-school/'+agency,TACOMA_SCHOOL,at,
                     'conservative-lower-bound','Agency school-zone device and official reduced 20 MPH school limit; beacon state not inferred'))
+        # A minimum across ordinary roads is not evidence of a school reduction.
+        known_school=agency_source in ('seattle','arlington','chicago-speed') or (agency_source=='tacoma' and not candidate) or (candidate or {}).get('conditional')
+        if known_school and not any(x.get('conditional') and fresh(x.get('checkedAt'),now) for x in candidates[agency_start:]):
+            blocks.append('School limit evidence unavailable')
+        elif school_hint and not any(x is field or fresh(x.get('checkedAt'),now) for x in candidates):
+            blocks.append('School limit evidence unavailable')
         nearby,road_blocks=road_candidates(c,index,now)
         candidates+=nearby
         if 'Matched road has unresolved conditional/variable limit' in road_blocks:
             blocks.append('Matched road has unresolved conditional/variable limit')
         active=[x for x in candidates if fresh(x.get('checkedAt'),now,days=None if x is field else 30)]
+        # Neither a conditional-only camera nor its ordinary road can stand in
+        # for the other when one side is missing or expired.
+        partials=[x for x in candidates if x.get('requiresBase')]
+        if partials and (any(x not in active for x in partials) or not any(not x.get('requiresBase') for x in active)):
+            blocks.append('Conditional camera limit needs a current rule and base limit')
         reasons=sorted(set(blocks+road_blocks))
         # Unknown conditional/variable camera tags block even otherwise valid roads.
         eligible=active if not blocks else []
-        # School camera metadata must never be replaced with a higher ordinary-road limit.
-        known_school=agency_source in ('seattle','arlington','chicago-speed') or (agency_source=='tacoma' and not candidate) or (candidate or {}).get('conditional')
-        if known_school and not any(x['basis']=='conservative-lower-bound' for x in active):eligible=[];reasons.append('School limit evidence unavailable')
         field_review=None
         if field and field in active:
             # A lower bound or unresolved condition must not disappear merely

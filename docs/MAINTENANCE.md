@@ -51,6 +51,10 @@ See the [September 14 follow-up investigation](DATA-RESEARCH.md) for NMDOT, Seat
 
 No new single complete, open and authoritative US camera inventory was found. Coverage remains the Census top 20 metros plus Albuquerque, with uneven source quality. The source registry is extensible; current coverage counts are generated in [metro-coverage.json](../Data/Review/metro-coverage.json).
 
+## Speed-limit refresh
+
+Before rotating regional batches, the weekly job asks Overpass for driveable ways within 60 m of the mapped speed and possible-speed approaches in the last snapshot. One request covers point devices and reviewed corridors, including both carriageways. The resolver uses its existing 45 m search radius. This smaller extract (`osm-camera-roads.json`) can refresh speeds independently of the regional queue. Only the full regional extracts can build road zones. The `--osm-only` maintenance pass continues to target regional batches.
+
 ## Durable road zones
 
 Road-zone geometry remains active until replaced or its camera geometry/direction changes. Its 30-day date schedules a source review; it does not remove the road constraint. The shared road cache now covers every camera kind with wider, bounded regional queries. Partial refreshes activate completed queries alongside the previous set; per-way timestamps select newer evidence without inventing new dates. Missing and least-recently-attempted regions get the next acquisition budget. The road-zone coverage report lists every camera, retained short approaches and overdue checks; maintenance findings summarize those gaps. Tests pin historical field edits separately from current data, so routine regeneration and speed-limit expiry cannot freeze the updater.

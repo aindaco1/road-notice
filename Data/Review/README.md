@@ -1,10 +1,10 @@
 # Fine Me Not — Albuquerque metro camera research
 
-Checked September 14, 2026. These files support the implementation plan. They are **not an installable or verified camera-alert database**.
+Initial research on September 14, 2026. The December 30 supplement adds ABQ-41 to the register and the [city road review](../../docs/ALBUQUERQUE.md). Per-record dates identify that review and the OSM extract used. These files support the implementation plan. They are **not an installable or verified camera-alert database**.
 
 ## Files and counts
 
-- `official-location-register.csv` and `.json`: 70 research records from three official inventories. Albuquerque contributes 40 listed approaches. Bernalillo County contributes 18 installed directional records at 12 road locations, 3 mobile-site directional records, and 6 pending directional records. Rio Rancho contributes 3 published mobile deployment corridors.
+- `official-location-register.csv` and `.json`: 71 research records from three official inventories. Albuquerque contributes 41 listed approaches. Bernalillo County contributes 18 installed directional records at 12 road locations, 3 mobile-site directional records, and 6 pending directional records. Rio Rancho contributes 3 published mobile deployment corridors.
 - `osm-metro-candidates.csv`: 67 OSM nodes with coordinates and original tags. The broad research box is latitude 34.4–35.65, longitude -107.25–-105.85. This is not an administrative boundary or a complete coverage claim.
 - `summary.json`: machine-readable counts and scope.
 
@@ -46,8 +46,8 @@ Follow the reconciliation rules in the [implementation plan](../../docs/PLAN.md)
 
 ## Implementation follow-up
 
-These original research files remain unchanged as evidence of the initial audit. Accepted desk reconciliations now live in `../Overrides/metro.json`; current published counts and outstanding review candidates live in `publisher-report.json`. Acceptance is not field verification.
+Original rows retain their audit dates. New entries carry their own check dates. Accepted desk reconciliations now live in `../Overrides/metro.json`; current published counts and outstanding review candidates live in `publisher-report.json`. Acceptance is not field verification.
 
 ## City coverage completion
 
-All 40 city-listed approaches now have accepted production records (19 camera points, 21 approximate areas). `albuquerque-road-areas.json` retains the road/junction evidence for the 19 additions in build 5; `coors-st-joseph-road-geometry.json` retains the earlier Coors review. The original inventory is deliberately unchanged. Each accepted city record’s `reviewReference` links to its `ABQ-xx` research row. See [the current per-approach coverage table](../../docs/ALBUQUERQUE.md). These are desk reviews; physical hardware coordinates and road-test acceptance remain separate.
+All 41 city-listed approaches have accepted records (20 mapped points and 21 approximate areas). `albuquerque-road-areas.json` retains the road and junction evidence for the 19 additions in build 5 and the December Montaño addition. `coors-st-joseph-road-geometry.json` retains the earlier Coors review. Each accepted city record’s `reviewReference` links to its `ABQ-xx` research row. See [the current per-approach coverage table](../../docs/ALBUQUERQUE.md). These are desk reviews; physical hardware coordinates and road-test acceptance remain separate.

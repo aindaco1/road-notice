@@ -1909,6 +1909,78 @@
       "lengthMeters": 500.0,
       "crossStreetGapMeters": 0,
       "extraSource": null
+    },
+    {
+      "researchID": "ABQ-41",
+      "id": "abq-montano-rio-grande-possible-wb",
+      "siteID": "abq-montano-rio-grande",
+      "label": "Monta\u00f1o west of Rio Grande \u00b7 WB \u00b7 approximate area",
+      "kind": "possibleSpeed",
+      "travelBearing": 270,
+      "geometry": [
+        {
+          "latitude": 35.1431176,
+          "longitude": -106.6664175
+        },
+        {
+          "latitude": 35.1431736,
+          "longitude": -106.6666723
+        },
+        {
+          "latitude": 35.1433251,
+          "longitude": -106.667293
+        },
+        {
+          "latitude": 35.1433847,
+          "longitude": -106.6676965
+        },
+        {
+          "latitude": 35.1434303,
+          "longitude": -106.6681316
+        },
+        {
+          "latitude": 35.1434886,
+          "longitude": -106.668555
+        },
+        {
+          "latitude": 35.1435369,
+          "longitude": -106.668858
+        },
+        {
+          "latitude": 35.1445901,
+          "longitude": -106.674425
+        },
+        {
+          "latitude": 35.1445973,
+          "longitude": -106.6744601
+        }
+      ],
+      "nodeIDs": [
+        1829185114,
+        1829185090,
+        1829185101,
+        1903201832,
+        1829185150,
+        1903201917,
+        1903201963,
+        1829185107,
+        6635693437
+      ],
+      "wayIDs": [
+        171961431,
+        171961428,
+        706211092
+      ],
+      "crossWayIDs": [
+        179893525
+      ],
+      "mode": "forward",
+      "lengthMeters": 750.0,
+      "crossStreetGapMeters": 0,
+      "extraSource": "https://www.cabq.gov/automated-speed-enforcement/documents/montano-west-of-rio-grande-1424-test-s4582a-12-16-26.pdf",
+      "reviewedAt": "2026-12-31T02:42:37Z",
+      "sourceTimestamp": "2026-12-31T02:38:30Z",
+      "anchor": "Monta\u00f1o passes under Rio Grande Boulevard. Their centerlines cross in plan only, with no shared road node."
     }
   ],
   "elements": [
@@ -9138,6 +9210,179 @@
       "id": 10837441072,
       "lat": 35.1270774,
       "lon": -106.604279
+    },
+    {
+      "type": "way",
+      "id": 171961431,
+      "nodes": [
+        1829185114,
+        1829185090
+      ],
+      "tags": {
+        "alt_name": "Montano Road Northwest",
+        "cycleway": "lane",
+        "highway": "primary",
+        "maxheight": "13'11\"",
+        "maxspeed": "40 mph",
+        "maxweight:hgv": "5 st",
+        "name": "Monta\u00f1o Road Northwest",
+        "oneway": "yes",
+        "source:cycleway": "survey",
+        "source:maxspeed": "survey",
+        "tiger:cfcc": "A41",
+        "tiger:county": "Bernalillo, NM",
+        "tiger:name_base": "Montano",
+        "tiger:name_direction_suffix": "NW",
+        "tiger:name_type": "Rd",
+        "tiger:reviewed": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829185114,
+      "lat": 35.1430668,
+      "lon": -106.6661862
+    },
+    {
+      "type": "node",
+      "id": 1829185090,
+      "lat": 35.1431736,
+      "lon": -106.6666723
+    },
+    {
+      "type": "way",
+      "id": 171961428,
+      "nodes": [
+        1829185090,
+        1829185101,
+        1903201832,
+        1829185150,
+        1903201917,
+        1903201963,
+        1829185107
+      ],
+      "tags": {
+        "alt_name": "Montano Road Northwest",
+        "cycleway": "lane",
+        "highway": "primary",
+        "maxspeed": "40 mph",
+        "maxweight:hgv": "5 st",
+        "name": "Monta\u00f1o Road Northwest",
+        "oneway": "yes",
+        "source:cycleway": "survey",
+        "source:maxspeed": "survbey",
+        "tiger:cfcc": "A41",
+        "tiger:county": "Bernalillo, NM",
+        "tiger:name_base": "Montano",
+        "tiger:name_direction_suffix": "NW",
+        "tiger:name_type": "Rd",
+        "tiger:reviewed": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1829185101,
+      "lat": 35.1433251,
+      "lon": -106.667293
+    },
+    {
+      "type": "node",
+      "id": 1903201832,
+      "lat": 35.1433847,
+      "lon": -106.6676965
+    },
+    {
+      "type": "node",
+      "id": 1829185150,
+      "lat": 35.1434303,
+      "lon": -106.6681316
+    },
+    {
+      "type": "node",
+      "id": 1903201917,
+      "lat": 35.1434886,
+      "lon": -106.668555
+    },
+    {
+      "type": "node",
+      "id": 1903201963,
+      "lat": 35.1435369,
+      "lon": -106.668858
+    },
+    {
+      "type": "node",
+      "id": 1829185107,
+      "lat": 35.1445901,
+      "lon": -106.674425
+    },
+    {
+      "type": "way",
+      "id": 706211092,
+      "nodes": [
+        1829185107,
+        6635693437
+      ],
+      "tags": {
+        "alt_name": "Montano Road Northwest",
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "primary",
+        "layer": "3",
+        "maxspeed": "40 mph",
+        "maxweight:hgv": "5 st",
+        "name": "Monta\u00f1o Road Northwest",
+        "oneway": "yes",
+        "source:cycleway": "survey",
+        "source:maxspeed": "survey",
+        "tiger:cfcc": "A41",
+        "tiger:county": "Bernalillo, NM",
+        "tiger:name_base": "Montano",
+        "tiger:name_direction_suffix": "NW",
+        "tiger:name_type": "Rd"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6635693437,
+      "lat": 35.1446572,
+      "lon": -106.6747509
+    },
+    {
+      "type": "way",
+      "id": 179893525,
+      "nodes": [
+        1903201802,
+        140845100
+      ],
+      "tags": {
+        "bridge": "yes",
+        "cycleway": "lane",
+        "highway": "tertiary",
+        "layer": "1",
+        "maxspeed": "25 mph",
+        "name": "Rio Grande Boulevard Northwest",
+        "old_ref": "NM 194",
+        "source:cycleway": "survey",
+        "source:maxspeed": "survey",
+        "tiger:cfcc": "A41",
+        "tiger:county": "Bernalillo, NM",
+        "tiger:name_base": "Rio Grande",
+        "tiger:name_direction_suffix": "NW",
+        "tiger:name_type": "Blvd",
+        "tiger:reviewed": "no"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1903201802,
+      "lat": 35.1425617,
+      "lon": -106.6666389
+    },
+    {
+      "type": "node",
+      "id": 140845100,
+      "lat": 35.1434039,
+      "lon": -106.6663035
     }
   ]
 }

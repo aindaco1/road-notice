@@ -7,22 +7,23 @@
   },
   "fetches": [
     {
-      "checkedAt": "2026-12-31T02:48:14Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "source": "speed",
-      "status": "downloaded"
+      "status": "retained"
     },
     {
-      "checkedAt": "2026-12-31T02:48:16Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "source": "enforcement",
-      "status": "downloaded"
+      "status": "retained"
     },
     {
-      "checkedAt": "2026-12-31T02:48:17Z",
+      "error": "HTTP Error 504: Gateway Time-out",
       "source": "aliases",
-      "status": "downloaded"
+      "status": "retained"
     }
   ],
-  "generatedAt": "2026-12-31T02:48:17Z",
+  "generatedAt": "2026-12-31T02:54:53Z",
+  "publication": "All upstream fetches failed; published snapshot left unchanged.",
   "records": 2957,
   "review": [
     {

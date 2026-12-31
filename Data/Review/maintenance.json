@@ -1,28 +1,18 @@
 {
-  "generatedAt": "2026-12-28T17:24:45Z",
+  "generatedAt": "2026-12-31T02:50:30Z",
   "items": [
     {
-      "reason": "862 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
+      "reason": "845 / 1138 directional cameras have complete road-query coverage; see speed-limit-fetch.json",
       "source": "road-acquisition"
     },
     {
-      "reason": "694 road zones need source rechecks; validated geometry remains active",
+      "reason": "685 road zones need source rechecks; validated geometry remains active",
       "source": "road-zones"
     },
     {
       "lastGoodAt": null,
       "reason": "31 regions unavailable, retained or deferred; see regional results",
       "source": "overture"
-    },
-    {
-      "added": [
-        "Montano west of Rio Grande (westbound), 12/23/2026."
-      ],
-      "lastGoodAt": null,
-      "reason": "Source page changed",
-      "removed": [],
-      "source": "abq-city",
-      "url": "https://www.cabq.gov/automated-speed-enforcement"
     },
     {
       "added": [],
@@ -2653,9 +2643,23 @@
       "reason": "Nearby accepted record; identity/approach review required"
     },
     {
+      "id": "osm-node-14030350301",
+      "nearby": [
+        "agency-seattle-seaf089"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
       "id": "osm-node-14310967264",
       "nearby": [
         "agency-phoenix-points-shea-blvd-36th-st-to-40th-st"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
+      "id": "osm-node-14490461490",
+      "nearby": [
+        "agency-seattle-seaf088"
       ],
       "reason": "New OSM record overlaps accepted agency data; review identity"
     },
@@ -2666,11 +2670,6 @@
         "agency-chicago-speed-chi219-180"
       ],
       "reason": "New OSM record overlaps accepted agency data; review identity"
-    },
-    {
-      "lastGoodAt": "2026-09-15T05:50:03Z",
-      "reason": "HTTP Error 403: Forbidden",
-      "source": "chicago-school-park-policy"
     },
     {
       "lastGoodAt": null,

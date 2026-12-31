@@ -4133,9 +4133,17 @@
       "lat": 38.9398316,
       "lon": -76.9545948,
       "tags": {
+        "camera:type": "fixed",
+        "description": "ALPR Speed Camera",
         "direction": "230",
         "highway": "speed_camera",
-        "maxspeed": "30 mph"
+        "man_made": "surveillance",
+        "manufacturer": "Red Speed USA",
+        "maxspeed": "30 mph",
+        "operator": "Brentwood Police Department",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
       },
       "type": "node"
     },
@@ -4144,9 +4152,17 @@
       "lat": 38.9397521,
       "lon": -76.9545246,
       "tags": {
+        "camera:type": "fixed",
+        "description": "ALPR Speed Camera",
         "direction": "50",
         "highway": "speed_camera",
-        "maxspeed": "30 mph"
+        "man_made": "surveillance",
+        "manufacturer": "Red Speed USA",
+        "maxspeed": "30 mph",
+        "operator": "Brentwood Police Department",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
       },
       "type": "node"
     },
@@ -6057,6 +6073,7 @@
         "description": "WB SW Avalon Way & 35th Ave SW",
         "direction": "270",
         "highway": "speed_camera",
+        "maxspeed": "30",
         "website": "https://www.seattle.gov/police/community-policing/red-light-cameras"
       },
       "type": "node"
@@ -6805,8 +6822,8 @@
     },
     {
       "id": 12301494187,
-      "lat": 40.707901,
-      "lon": -74.0157181,
+      "lat": 40.7079016,
+      "lon": -74.0157208,
       "tags": {
         "highway": "speed_camera"
       },
@@ -7028,9 +7045,17 @@
       "lat": 38.9368181,
       "lon": -76.9522183,
       "tags": {
+        "camera:type": "fixed",
+        "description": "ALPR Speed Camera",
         "direction": "170;320",
         "highway": "speed_camera",
-        "maxspeed": "25 mph"
+        "man_made": "surveillance",
+        "manufacturer": "Red Speed USA",
+        "maxspeed": "25 mph",
+        "operator": "Cottage City Police Department",
+        "surveillance": "public",
+        "surveillance:type": "ALPR",
+        "surveillance:zone": "traffic"
       },
       "type": "node"
     },
@@ -12700,6 +12725,7 @@
       "lat": 33.0100936,
       "lon": -97.0369778,
       "tags": {
+        "direction": "270",
         "highway": "speed_camera",
         "maxspeed": "45"
       },
@@ -13556,6 +13582,22 @@
         "direction": "135",
         "highway": "speed_camera",
         "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14030350301,
+      "lat": 47.64405,
+      "lon": -122.323455,
+      "tags": {
+        "camera:type": "fixed",
+        "description": "TOPS K-8 speed enforcement while school-zone beacons flash.",
+        "highway": "speed_camera",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic",
+        "website": "https://www.seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement"
       },
       "type": "node"
     },
@@ -16439,13 +16481,293 @@
         "website": "https://www.tempe.gov/government/police/traffic-section/photo-enforcement"
       },
       "type": "node"
+    },
+    {
+      "id": 14482714851,
+      "lat": 35.3101391,
+      "lon": -120.8254364,
+      "tags": {
+        "highway": "speed_camera"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14490461490,
+      "lat": 47.641855,
+      "lon": -122.323417,
+      "tags": {
+        "camera:type": "fixed",
+        "description": "TOPS K-8 speed enforcement while school-zone beacons flash.",
+        "highway": "speed_camera",
+        "man_made": "surveillance",
+        "surveillance": "public",
+        "surveillance:type": "camera",
+        "surveillance:zone": "traffic",
+        "website": "https://www.seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14495814372,
+      "lat": 39.0494046,
+      "lon": -77.0683649,
+      "tags": {
+        "check_date": "2026-12-16",
+        "direction": "44",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14495831022,
+      "lat": 39.0457274,
+      "lon": -77.0661282,
+      "tags": {
+        "check_date": "2026-12-16",
+        "direction": "116",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14503925195,
+      "lat": 40.5920092,
+      "lon": -74.0775219,
+      "tags": {
+        "direction": "180",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14523982008,
+      "lat": 33.0097861,
+      "lon": -97.0369389,
+      "tags": {
+        "direction": "3",
+        "highway": "speed_camera",
+        "maxspeed": "35"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14523982010,
+      "lat": 33.0100828,
+      "lon": -97.0369754,
+      "tags": {
+        "direction": "91",
+        "highway": "speed_camera",
+        "maxspeed": "45"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528504082,
+      "lat": 40.5516213,
+      "lon": -74.167911,
+      "tags": {
+        "direction": "140",
+        "highway": "speed_camera",
+        "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528517732,
+      "lat": 40.5461169,
+      "lon": -74.1797413,
+      "tags": {
+        "direction": "95",
+        "highway": "speed_camera",
+        "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703001,
+      "lat": 40.5044108,
+      "lon": -74.244215,
+      "tags": {
+        "direction": "220",
+        "highway": "speed_camera",
+        "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703002,
+      "lat": 40.5109239,
+      "lon": -74.2418797,
+      "tags": {
+        "direction": "205",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703003,
+      "lat": 40.5071591,
+      "lon": -74.2321784,
+      "tags": {
+        "direction": "205",
+        "highway": "speed_camera",
+        "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703006,
+      "lat": 40.5112239,
+      "lon": -74.231141,
+      "tags": {
+        "direction": "310",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703007,
+      "lat": 40.5377526,
+      "lon": -74.2333217,
+      "tags": {
+        "direction": "255",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703030,
+      "lat": 40.5253772,
+      "lon": -74.2155181,
+      "tags": {
+        "direction": "325",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528703031,
+      "lat": 40.5267534,
+      "lon": -74.2160141,
+      "tags": {
+        "direction": "130",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528745857,
+      "lat": 40.5249649,
+      "lon": -74.1837185,
+      "tags": {
+        "direction": "210",
+        "highway": "speed_camera",
+        "maxspeed": "30 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528745860,
+      "lat": 40.5303975,
+      "lon": -74.1952078,
+      "tags": {
+        "direction": "205",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528745863,
+      "lat": 40.5305058,
+      "lon": -74.194709,
+      "tags": {
+        "direction": "45",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528745864,
+      "lat": 40.5357827,
+      "lon": -74.1941614,
+      "tags": {
+        "direction": "205",
+        "highway": "speed_camera",
+        "maxspeed": "35 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14528745865,
+      "lat": 40.5514268,
+      "lon": -74.1401122,
+      "tags": {
+        "direction": "100",
+        "highway": "speed_camera",
+        "maxspeed": "25 mph"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14530079320,
+      "lat": 33.0420779,
+      "lon": -97.0205087,
+      "tags": {
+        "direction": "272",
+        "highway": "speed_camera",
+        "maxspeed": "40"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14530079321,
+      "lat": 33.0420837,
+      "lon": -97.0208119,
+      "tags": {
+        "direction": "91",
+        "highway": "speed_camera",
+        "maxspeed": "40"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14535499667,
+      "lat": 33.0447035,
+      "lon": -96.8814704,
+      "tags": {
+        "direction": "91",
+        "highway": "speed_camera",
+        "maxspeed": "50"
+      },
+      "type": "node"
+    },
+    {
+      "id": 14535499668,
+      "lat": 33.0446262,
+      "lon": -96.8808652,
+      "tags": {
+        "direction": "269",
+        "highway": "speed_camera",
+        "maxspeed": "50"
+      },
+      "type": "node"
     }
   ],
-  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "generator": "Overpass API via overpass-rust v.0.5.0",
   "osm3s": {
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
-    "timestamp_areas_base": "2026-12-07T12:37:14Z",
-    "timestamp_osm_base": "2026-12-07T14:56:35Z"
+    "timestamp_areas_base": "2026-12-31T02:46:47Z",
+    "timestamp_osm_base": "2026-12-31T02:46:47Z"
   },
   "version": 0.6
 }

@@ -9,17 +9,20 @@ import datetime as dt
 import hashlib
 import json
 import math
+import re
 import time
 import urllib.parse
 import urllib.request
 import urllib.error
 
-from camera_data import ROOT, UTC, read, write, stamp, encode, distance, valid_point, ROAD_TYPES, OVERPASS_URL
+from camera_data import ROOT, UTC, read, write, stamp, encode, distance, valid_point, ROAD_TYPES, SPEED_KINDS, OVERPASS_URL
 from source_watch import parse_page, USER_AGENT
 
 # Share the camera pipeline's configured mirror. A maintenance pass can select
 # another public endpoint; every cache retains its actual URL and replica date.
 OVERPASS = OVERPASS_URL
+CAMERA_ROADS = 'osm-camera-roads'
+HIGHWAYS = '|'.join(sorted(ROAD_TYPES))
 ABQ = 'https://www.cabq.gov/automated-speed-enforcement/camera-data'
 NMDOT = 'https://gis.dot.nm.gov/epermit/rest/services/EGIS/EgisViewer/MapServer'
 SEATTLE = 'https://services.arcgis.com/ZOyb2t4B0UYuYNYH/arcgis/rest/services/Seattle_Streets_1/FeatureServer/0'
@@ -28,9 +31,8 @@ PHILLY = 'https://philapark.org/speed-cameras/'
 PHILLY_REPORT = 'https://philapark.org/wp-content/uploads/2026-Speed-Camera-Enforcement-Program-State-Report.pdf'
 PHILLY13 = 'https://philapark.org/2026/04/60-day-warning-period-for-automated-speed-enforcement-cameras-on-stretch-of-route-13-in-northeast-philadelphia-will-begin-monday-april-13th/'
 TACOMA_SCHOOL = 'https://tacoma.gov/government/departments/public-works/transportation/neighborhood-programs/safe-routes-to-school/engineering/'
-CHICAGO = 'https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2645297'
-CHICAGO_SCHOOL = 'https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2645301'
-CHICAGO_PARK = 'https://codelibrary.amlegal.com/codes/chicago/latest/chicago_il/0-0-0-2645310'
+CHICAGO = ('https://www.chicago.gov/city/en/depts/cdot/supp_info/children_s_safetyzoneporgramautomaticspeedenforcement/'
+           'automated_speed_enforcementfrequentlyaskedquestions.html')
 SCHOOL = 'https://seattle.gov/police/community-policing/community-programs/red-light-cameras/school-zone-enforcement'
 
 
@@ -62,7 +64,6 @@ def samples(geometry, spacing=60):
 
 
 def abq_limits():
-    import re
     text = parse_page(get(ABQ)).text
     pairs = re.findall(r'([^\n]+)\nSpeed limit:\s*(\d+)\s*MPH', text, re.I)
     if len(pairs)<18 or len({name for name,_ in pairs})!=len(pairs):
@@ -72,7 +73,6 @@ def abq_limits():
 
 def school_policy():
     text = parse_page(get(SCHOOL)).text
-    import re
     values=re.findall(r'(\d+)\s*mph school zone speed limit',text,re.I)
     if set(values)!={'20'} or 'flashing beacons' not in text.lower():
         raise ValueError('Seattle school policy changed')
@@ -81,7 +81,7 @@ def school_policy():
 
 
 def philly_report():
-    import io,re
+    import io
     from pypdf import PdfReader
     html=get(PHILLY).decode()
     matches=re.findall(r'https://philapark.org/wp-content/uploads/(\d{4}[^"\s<>]*Speed[^"\s<>]*Report\.pdf)',html,re.I)
@@ -96,7 +96,6 @@ def philly_report():
 
 
 def program_limit(url, phrases, value, conditional=False, locations=None):
-    import re
     text=' '.join(parse_page(get(url)).text.lower().split())
     pattern=r'the speed limit on this stretch.{0,500}?is (\d+) miles-per-hour' if locations else r'(\d+) mph school zone speed limit'
     if {int(v) for v in re.findall(pattern,text)}!={value}:raise ValueError('Program numeric limit changed or ambiguous')
@@ -107,16 +106,17 @@ def program_limit(url, phrases, value, conditional=False, locations=None):
 
 
 def chicago_policy():
-    checks=[(CHICAGO,'not to less than 20 miles per hour'),
-            (CHICAGO_SCHOOL,'in excess of 20 miles per hour'),
-            (CHICAGO_PARK,'in excess of 20 miles per hour')]
-    evidence=[]
-    for url,phrase in checks:
-        raw=get(url);text=' '.join(parse_page(raw).text.lower().split())
-        if phrase not in text:raise ValueError('Chicago speed rules changed')
-        evidence.append({'url':url,'sha256':hashlib.sha256(raw).hexdigest()})
-    return {'value':20,'unit':'mph','conditional':True,'pages':evidence,
-            'evidence':'Conservative bound for the official school/park camera program; never assume the ordinary 30 MPH street limit or interpret child-presence schedules.'}
+    # Check the program itself. Ticket thresholds elsewhere in the FAQ are not limits.
+    raw=get(CHICAGO)
+    text=' '.join(parse_page(raw).text.lower().split())
+    rules, end, _=text.partition('what are the safety zone times and speed limits?')[2].partition('will there be a warning period?')
+    school, _, park=rules.partition('park zones:')
+    if (not end or 'school zones:' not in school or '20 mph speed limit when children are present' not in school
+        or 'cameras enforce posted speed limits' not in park
+        or re.findall(r'([\d.]+)\s*(?:mph|miles per hour)',rules)!=['20','30','30']):
+        raise ValueError('Chicago school/park camera rules changed')
+    return {'value':20,'unit':'mph','conditional':True,'sha256':hashlib.sha256(raw).hexdigest(),
+            'evidence':'CDOT school and park camera program. Use the reduced 20 mph bound on streets, never the typical 30 mph or the citation threshold.'}
 
 
 def nmdot_names(folder):
@@ -168,14 +168,31 @@ def road_bounds(points):
     return south,min(p['longitude'] for p in points)-longitude_pad,north,max(p['longitude'] for p in points)+longitude_pad
 
 
+def camera_roads(cameras):
+    """Recheck speed-camera approaches in one request before rotating the wider zone batches."""
+    nodes=set();ways=set()
+    for camera in cameras:
+        if camera['kind'] not in SPEED_KINDS:continue
+        for sid in camera['sourceIDs']:
+            if sid.startswith('osm/node/'):nodes.add(int(sid.removeprefix('osm/node/')))
+            if sid.startswith('osm/way/'):ways.add(int(sid.removeprefix('osm/way/')))
+    if not nodes and not ways:raise ValueError('No mapped speed camera references')
+    def ids(values):return ','.join(map(str,sorted(values)))
+    devices=f'node(id:{ids(nodes)});' if nodes else ''
+    corridors=f'way(id:{ids(ways)});' if ways else ''
+    # Cover the resolver's 45 m radius, including opposite carriageways and way splits.
+    query=(f'[out:json][timeout:80][maxsize:268435456];({devices}{corridors})->.sites;'
+           f'way(around.sites:60)[highway~"^({HIGHWAYS})$"];out meta geom;')
+    return validate_osm_roads(json.loads(get(OVERPASS,{'data':query},post=True,timeout=160)))
+
+
 def osm_roads(points, partial_cache=None, deadline=None):
     # One spatial lookup instead of up to 25 repeated around filters. Overpass
     # bbox selection includes crossing way segments; output geometry is NOT
     # cropped. Extra roads are harmless, and the original query hashes remain
     # valid: both strategies cover every required 750 m camera envelope.
-    highways='|'.join(sorted(ROAD_TYPES))
     bounds=','.join(f'{value:.6f}' for value in road_bounds(points))
-    query=f'[out:json][timeout:40];way({bounds})[highway~"^({highways})$"];out meta geom;'
+    query=f'[out:json][timeout:40];way({bounds})[highway~"^({HIGHWAYS})$"];out meta geom;'
     cache_path=None
     if partial_cache is not None:
         cache_path=partial_cache/(hashlib.sha256(encode({'url':OVERPASS,'query':query})).hexdigest()+'.json')
@@ -202,6 +219,12 @@ def osm_roads(points, partial_cache=None, deadline=None):
         chunks.sort(key=lambda x:x['osm3s']['timestamp_osm_base'])
         value={'osm3s':{'timestamp_osm_base':min(x['osm3s']['timestamp_osm_base'] for x in chunks)},
                'elements':list({e['id']:e for x in chunks for e in x['elements']}.values())}
+    validate_osm_roads(value)
+    if cache_path is not None:write(cache_path,value,compact=True)
+    return value
+
+
+def validate_osm_roads(value):
     if value.get('remark') or not isinstance(value.get('elements'),list):
         raise ValueError('Incomplete Overpass road result')
     base=value.get('osm3s',{}).get('timestamp_osm_base')
@@ -215,7 +238,6 @@ def osm_roads(points, partial_cache=None, deadline=None):
             raise ValueError('Invalid road coordinate')
         # Editor usernames are unnecessary for this public fact extract.
         for key in ('user','uid','changeset'):e.pop(key,None)
-    if cache_path is not None:write(cache_path,value,compact=True)
     return value
 
 
@@ -298,28 +320,35 @@ def refresh(root=ROOT, now=None, force=False, budget=900, osm_only=False, direct
                 previous_count=sum(e.get('tags',{}).get('highway') in ROAD_TYPES for e in old.get('elements',[]))
             if previous_count and count<.75*previous_count:raise ValueError('Source lost over 25%; retained for review')
             at=value.get('osm3s',{}).get('timestamp_osm_base',stamp(dt.datetime.now(UTC)))
+            if at<old.get('checkedAt',''):raise ValueError('Source timestamp moved backwards')
             value.update(sourceURL=url,checkedAt=at,recordCount=count)
             write(path,value,compact=True);checks.append({'id':name,'status':'downloaded','records':count,'checkedAt':value['checkedAt']})
         except Exception as error:
             checks.append({'id':name,'status':'retained' if old else 'unavailable','lastGoodAt':old.get('checkedAt'),'error':str(error)})
         checks[-1]['attemptedAt']=stamp(now)
         print(name,checks[-1]['status'],checks[-1].get('error',''),flush=True)
+    def overpass_check(name,fetch,minimum=0):
+        cached(name,OVERPASS,fetch,minimum)
+        if checks[-1]['status'] not in ('cached','deferred'):time.sleep(10)
+        return any(x in checks[-1].get('error','') for x in ('429','406','Connection refused','rate limit'))
+
+    cameras=read(root/'Data/Published/cameras.json',{}).get('cameras',[])
+    backoff=False
     if not osm_only:
         cached('abq-camera-limits',ABQ,abq_limits,18)
         cached('seattle-school-policy',SCHOOL,school_policy)
         cached('chicago-school-park-policy',CHICAGO,chicago_policy)
+        backoff=overpass_check(CAMERA_ROADS,lambda:camera_roads(cameras),1)
         cached('philadelphia-report-limits',PHILLY_REPORT,philly_report,15)
         cached('philadelphia-route13-limits',PHILLY13,lambda:program_limit(PHILLY13,['speed limit','25 miles-per-hour'],25,locations=['9900 Frankford Ave','8300 Frankford Ave','7000 Frankford Ave','6400 Frankford Ave','3100 Levick St','2100 Robbins St']))
         cached('tacoma-school-policy',TACOMA_SCHOOL,lambda:program_limit(TACOMA_SCHOOL,['20 mph school zone speed limit','flashing beacons'],20,conditional=True))
         cached('nmdot-roads',NMDOT+'/33',lambda:arcgis_lines(NMDOT+'/33',[-107,34.7,-106.3,35.6],
             'ToDate IS NULL','OBJECTID,RouteID,FromMeasure,ToMeasure,FromDate,ToDate,SpeedLimit,last_edited_date,LocError'),100)
         cached('nmdot-names',NMDOT+'/11',lambda:nmdot_names(folder),1)
-    cameras=read(root/'Data/Published/cameras.json',{}).get('cameras',[])
-    if not osm_only:
         for prefix,url,bbox in [('seattle-roads',SEATTLE,[-122.46,47.47,-122.22,47.75]),('nyc-roads',NYC,[-74.3,40.45,-73.65,40.96])]:
             tiles=set()
             for c in cameras:
-                if c['kind'] not in ('speed','possibleSpeed'):continue
+                if c['kind'] not in SPEED_KINDS:continue
                 p=c['geometry'][0];x,y=p['longitude'],p['latitude']
                 if bbox[0]<=x<=bbox[2] and bbox[1]<=y<=bbox[3]:tiles.add((math.floor(x*20),math.floor(y*20)))
             for x,y in sorted(tiles):
@@ -329,7 +358,7 @@ def refresh(root=ROOT, now=None, force=False, budget=900, osm_only=False, direct
                     (lambda bounds=bounds:arcgis_lines(SEATTLE,bounds,'1=1','OBJECTID,ONSTREET,SPEEDLIMIT,ONEWAY,ONEWAYDIR')))
     requests=road_requests(cameras)
     members=directional_request_members(cameras,requests)
-    shards=[name for name,_ in requests];backoff=False
+    shards=[name for name,_ in requests]
     # Missing/unattempted regions first; oldest attempts next. A failing region
     # cannot consume every week's acquisition budget and starve the rest.
     for name,ps in sorted(requests,key=lambda r:(attempts.get(r[0],''),r[0])):
@@ -340,9 +369,7 @@ def refresh(root=ROOT, now=None, force=False, budget=900, osm_only=False, direct
             checks.append({'id':name,'status':'deferred','error':'Overpass backoff after upstream refusal; retry on next run',
                            **({'attemptedAt':attempts[name]} if name in attempts else {})})
         else:
-            cached(name,OVERPASS,lambda ps=ps:osm_roads(ps,root/'work/road-query-cache',started+budget))
-            backoff=any(x in checks[-1].get('error','') for x in ('429','406','Connection refused','rate limit'))
-            if checks[-1]['status'] not in ('cached','deferred'):time.sleep(10)
+            backoff=overpass_check(name,lambda ps=ps:osm_roads(ps,root/'work/road-query-cache',started+budget))
     if osm_only:
         checks=[x for x in previous.get('checks',[]) if not x['id'].startswith('osm-roads-')]+checks
     active=active_osm_shards(root,shards,previous)

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T17:23:20Z",
+  "generatedAt": "2026-12-31T02:48:17Z",
   "metros": [
     {
       "agencyPoints": 0,
@@ -24,11 +24,11 @@
       "id": "10740",
       "name": "Albuquerque, NM",
       "population2025": 925279,
-      "possibleAreas": 32,
+      "possibleAreas": 33,
       "rank": null,
-      "speedCameraApproaches": 72,
-      "warningRecords": 72,
-      "withSuppressionLimit": 39
+      "speedCameraApproaches": 73,
+      "warningRecords": 73,
+      "withSuppressionLimit": 71
     },
     {
       "agencyPoints": 0,
@@ -127,9 +127,9 @@
       "population2025": 20112448,
       "possibleAreas": 0,
       "rank": 1,
-      "speedCameraApproaches": 89,
-      "warningRecords": 100,
-      "withSuppressionLimit": 37
+      "speedCameraApproaches": 104,
+      "warningRecords": 115,
+      "withSuppressionLimit": 67
     },
     {
       "agencyPoints": 0,
@@ -150,7 +150,7 @@
       "rank": 2,
       "speedCameraApproaches": 76,
       "warningRecords": 100,
-      "withSuppressionLimit": 61
+      "withSuppressionLimit": 66
     },
     {
       "agencyPoints": 566,
@@ -215,7 +215,7 @@
       "rank": 3,
       "speedCameraApproaches": 315,
       "warningRecords": 655,
-      "withSuppressionLimit": 12
+      "withSuppressionLimit": 304
     },
     {
       "agencyPoints": 0,
@@ -270,9 +270,9 @@
       "population2025": 8477157,
       "possibleAreas": 0,
       "rank": 4,
-      "speedCameraApproaches": 95,
-      "warningRecords": 95,
-      "withSuppressionLimit": 70
+      "speedCameraApproaches": 101,
+      "warningRecords": 101,
+      "withSuppressionLimit": 80
     },
     {
       "agencyPoints": 0,
@@ -454,7 +454,7 @@
       "rank": 6,
       "speedCameraApproaches": 28,
       "warningRecords": 31,
-      "withSuppressionLimit": 15
+      "withSuppressionLimit": 22
     },
     {
       "agencyPoints": 193,
@@ -557,9 +557,9 @@
       "population2025": 6465724,
       "possibleAreas": 0,
       "rank": 7,
-      "speedCameraApproaches": 424,
-      "warningRecords": 521,
-      "withSuppressionLimit": 279
+      "speedCameraApproaches": 426,
+      "warningRecords": 524,
+      "withSuppressionLimit": 334
     },
     {
       "agencyPoints": 0,
@@ -584,7 +584,7 @@
       "rank": 8,
       "speedCameraApproaches": 12,
       "warningRecords": 24,
-      "withSuppressionLimit": 0
+      "withSuppressionLimit": 4
     },
     {
       "agencyPoints": 27,
@@ -662,7 +662,7 @@
       "rank": 10,
       "speedCameraApproaches": 44,
       "warningRecords": 44,
-      "withSuppressionLimit": 20
+      "withSuppressionLimit": 21
     },
     {
       "agencyPoints": 0,
@@ -819,7 +819,7 @@
       "rank": 15,
       "speedCameraApproaches": 155,
       "warningRecords": 207,
-      "withSuppressionLimit": 113
+      "withSuppressionLimit": 124
     },
     {
       "agencyPoints": 0,

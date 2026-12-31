@@ -1,6 +1,6 @@
 # Weekly camera maintenance
 
-Generated 2026-12-28T17:24:45Z
+Generated 2026-12-31T02:50:30Z
 
 47 registered sources checked; 3 evidence-based identity matches; 600 unresolved findings.
 
@@ -8,10 +8,9 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 
 | Source or record | Finding |
 |---|---|
-| road-acquisition | 862 / 1137 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
-| road-zones | 694 road zones need source rechecks; validated geometry remains active |
+| road-acquisition | 845 / 1138 directional cameras have complete road-query coverage; see speed-limit-fetch.json |
+| road-zones | 685 road zones need source rechecks; validated geometry remains active |
 | overture | 31 regions unavailable, retained or deferred; see regional results |
-| abq-city | Source page changed |
 | abq-documents | Source page changed |
 | bernco | HTTP Error 403: Forbidden |
 | nyc | HTTP Error 403: Forbidden |
@@ -255,9 +254,10 @@ New unambiguous agency records and validated coordinate estimates are staged aut
 | agency-hillsborough-intersections-fletcher-avenue-bruce-b-downs-boulevard-nb | Nearby accepted record; identity/approach review required |
 | agency-hillsborough-intersections-fletcher-avenue-bruce-b-downs-boulevard-eb | Nearby accepted record; identity/approach review required |
 | agency-hillsborough-intersections-fletcher-avenue-bruce-b-downs-boulevard-wb | Nearby accepted record; identity/approach review required |
+| osm-node-14030350301 | New OSM record overlaps accepted agency data; review identity |
 | osm-node-14310967264 | New OSM record overlaps accepted agency data; review identity |
+| osm-node-14490461490 | New OSM record overlaps accepted agency data; review identity |
 | osm-node-13261832160 | New OSM record overlaps accepted agency data; review identity |
-| chicago-school-park-policy | HTTP Error 403: Forbidden |
 | osm-roads-4ae431170d82 | HTTP Error 504: Gateway Time-out |
 | osm-roads-4c5b2411b391 | HTTP Error 504: Gateway Time-out |
 | osm-roads-4e72fe0d19f0 | HTTP Error 504: Gateway Time-out |
@@ -613,8 +613,8 @@ Full added/removed facts, nearby candidates, and evidence are in maintenance.jso
 
 ## Speed-limit coverage
 
-957 / 1932 speed-camera approaches can suppress (49.5%). Red-light and combined cameras are excluded from this denominator.
+1505 / 1957 speed-camera approaches can suppress (76.9%). Red-light and combined cameras are excluded from this denominator.
 
-Evidence: {'agency-posted': 207, 'conservative-lower-bound': 188, 'field-verified': 2, 'osm-posted': 509, 'road-matched': 51}. 312 candidate-only; 663 unknown.
+Evidence: {'agency-posted': 206, 'conservative-lower-bound': 641, 'field-verified': 2, 'osm-posted': 468, 'road-matched': 188}. 27 candidate-only; 425 unknown.
 
 Per-camera values, sources, timestamps, inferred lower bounds and missing-data reasons: speed-limit-coverage.json.

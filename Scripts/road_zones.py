@@ -183,7 +183,7 @@ def validate_zone(zone):
 
 def enrich_zones(root,records,now):
     previous={c['id']:c for c in read(root/'Data/Published/cameras.json',{}).get('cameras',[])}
-    builder=ZoneBuilder(load_roads(root,now),now);report=[];result=[]
+    builder=ZoneBuilder(load_roads(root,now,for_zones=True),now);report=[];result=[]
     for camera in records:
         camera=dict(camera);camera.pop('roadZone',None)
         zone,reason,required=builder.build(camera)

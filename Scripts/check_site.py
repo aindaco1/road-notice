@@ -7,7 +7,7 @@ import sys
 import urllib.parse
 import urllib.request
 
-from camera_data import ROOT
+from camera_data import ROOT, SPEED_KINDS
 
 
 def check():
@@ -46,9 +46,9 @@ def check():
         assert len(database['cameras']) == manifest['recordCount'], 'Snapshot count mismatch'
         assert json.loads(download(prefix + 'cameras.json')) == database, 'Public database differs from manifest'
         summary = json.loads(download(prefix + 'speed-limit-coverage.json'))
-        speed = [c for c in database['cameras'] if c['kind'] in ('speed', 'possibleSpeed')]
+        speed = [c for c in database['cameras'] if c['kind'] in SPEED_KINDS]
         approved = [c for c in database['cameras'] if c.get('speedLimit')]
-        assert all(c['kind'] in ('speed', 'possibleSpeed') for c in approved), 'Red-light suppression found'
+        assert all(c['kind'] in SPEED_KINDS for c in approved), 'Red-light suppression found'
         assert summary['version'] == manifest['version'], 'Coverage report version mismatch'
         assert summary['totalCameras'] == len(database['cameras']), 'Coverage total mismatch'
         assert summary['speedCameras'] == len(speed) and summary['eligible'] == len(approved), 'Suppression count mismatch'

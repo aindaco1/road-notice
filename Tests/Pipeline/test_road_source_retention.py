@@ -9,10 +9,34 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / 'Scripts'))
 from camera_data import write, read
-from fetch_speed_limits import active_osm_shards, road_requests, road_bounds, directional_request_members, directional_coverage, osm_roads, refresh
+from fetch_speed_limits import active_osm_shards, road_requests, road_bounds, directional_request_members, directional_coverage, osm_roads, refresh, camera_roads, CAMERA_ROADS
+from speed_limits import load_roads
 
 
 class RoadSourceRetentionTests(unittest.TestCase):
+    def test_targeted_refresh_deduplicates_devices_and_ways_and_cannot_build_zones(self):
+        pt={'latitude':35,'longitude':-106}
+        device={'kind':'speed','geometry':[pt],'sourceIDs':['osm/node/7']}
+        area={'kind':'possibleSpeed','geometry':[pt,pt],'sourceIDs':['osm/way/3','osm/way/2']}
+        now=dt.datetime.now(dt.timezone.utc)-dt.timedelta(minutes=5)
+        at=now.isoformat().replace('+00:00','Z')
+        data={'osm3s':{'timestamp_osm_base':at},'elements':[{'type':'way','id':2,'nodes':[4,5],
+              'geometry':[{'lat':35,'lon':-106},{'lat':35.01,'lon':-106}],'tags':{'highway':'primary','maxspeed':'40 mph'}}]}
+        with patch('fetch_speed_limits.get',return_value=json.dumps(data).encode()) as get:
+            result=camera_roads([device,device,area,dict(device,kind='redLight',sourceIDs=['osm/node/9'])])
+            query=get.call_args.args[1]['data']
+            self.assertIn('node(id:7)',query)
+            self.assertIn('way(id:2,3)',query)
+            self.assertNotIn('node(id:9)',query)
+            self.assertIn('way(around.sites:60)',query)
+        with tempfile.TemporaryDirectory() as temporary:
+            root=pathlib.Path(temporary)
+            write(root/f'Data/SpeedLimits/{CAMERA_ROADS}.json',dict(result,checkedAt=at))
+            self.assertEqual(load_roads(root,now)[0]['limit']['value'],40)
+            self.assertFalse(load_roads(root,now,for_zones=True))
+        with patch('fetch_speed_limits.get',return_value=b'{"remark":"timeout","elements":[]}'), self.assertRaises(ValueError):
+            camera_roads([device])
+
     def test_partial_replacement_keeps_previous_set_without_renewing_its_dates(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = pathlib.Path(temporary)

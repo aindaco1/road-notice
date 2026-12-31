@@ -90,6 +90,16 @@ class PublisherTests(unittest.TestCase):
             for a, b in zip(area['geometry'], area['geometry'][1:]):
                 self.assertTrue(any(on_edge(a, x, y) and on_edge(b, x, y) for x, y in edges), area['id'])
 
+    def test_area_road_references_exclude_cross_street_anchors(self):
+        root = pathlib.Path(__file__).resolve().parents[2]
+        accepted = {c['id']: c for c in p.read(root/'Data/Overrides/metro.json')['cameras']}
+        for name in ('albuquerque', 'county'):
+            for area in p.read(root/f'Data/Review/{name}-road-areas.json')['areas']:
+                camera = accepted[area['id']]
+                if len(camera['geometry']) == 1: continue
+                ways = {ref for ref in camera['sourceIDs'] if ref.startswith('osm/way/')}
+                self.assertEqual(ways, {f'osm/way/{wid}' for wid in area['wayIDs']}, camera['id'])
+
     def test_coors_field_verification_keeps_geometry_and_direction(self):
         root = pathlib.Path(__file__).resolve().parents[2]
         current = p.read(root/'Data/Published/cameras.json')

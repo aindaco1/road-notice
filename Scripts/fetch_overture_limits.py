@@ -13,7 +13,7 @@ import re
 import threading
 import time
 import xml.etree.ElementTree as ET
-from camera_data import ROOT, UTC, read, write, stamp, encode
+from camera_data import ROOT, UTC, read, write, stamp, encode, SPEED_KINDS
 from fetch_speed_limits import get, samples
 
 URL='https://docs.overturemaps.org/guides/transportation/roads/'
@@ -33,7 +33,7 @@ def refresh(root=ROOT, timeout=75, budget=900):
         release=max(x for x in releases if re.fullmatch(r'\d{4}-\d{2}-\d{2}\.\d+',x) and x[:10]<=now.date().isoformat())
         cameras=read(root/'Data/Published/cameras.json')['cameras'];groups=collections.defaultdict(set)
         for c in cameras:
-            if c['kind'] not in ('speed','possibleSpeed'):continue
+            if c['kind'] not in SPEED_KINDS:continue
             for p in samples(c['geometry']):
                 lat,lon=round(p['latitude'],6),round(p['longitude'],6)
                 groups[(math.floor(lat*2),math.floor(lon*2))].add((lat,lon))

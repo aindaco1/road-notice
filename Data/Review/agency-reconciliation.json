@@ -17,7 +17,7 @@
       "targetID": "osm-node-14410490035"
     }
   ],
-  "checkedAt": "2026-12-28T17:23:20Z",
+  "checkedAt": "2026-12-31T02:48:17Z",
   "review": [
     {
       "id": "agency-chicago-speed-chi003-270",
@@ -2416,9 +2416,23 @@
       "reason": "Nearby accepted record; identity/approach review required"
     },
     {
+      "id": "osm-node-14030350301",
+      "nearby": [
+        "agency-seattle-seaf089"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
       "id": "osm-node-14310967264",
       "nearby": [
         "agency-phoenix-points-shea-blvd-36th-st-to-40th-st"
+      ],
+      "reason": "New OSM record overlaps accepted agency data; review identity"
+    },
+    {
+      "id": "osm-node-14490461490",
+      "nearby": [
+        "agency-seattle-seaf088"
       ],
       "reason": "New OSM record overlaps accepted agency data; review identity"
     },

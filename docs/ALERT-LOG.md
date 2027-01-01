@@ -31,3 +31,17 @@ and display its value only if eligible at the time of the alert. This is the
 limit in that notification's database, not a current live sign reading. Build 16
 entries and notification payloads remain readable without the optional limit.
 The app does not backfill old entries from a later database.
+
+## Warning reasons in 1.0.9 (22)
+
+Each new entry saves a reason for each camera, including grouped notifications.
+The detail view explains whether the phone reported a speed above the limit,
+speed was unavailable or uncertain, the reading was mistimed, the limit was
+unavailable, Quiet was off, or the camera monitors red lights. An above-limit
+reading describes what the phone reported. The log cannot establish actual
+vehicle speed.
+
+The optional reason travels with the existing notification snapshot and
+survives a relaunch. Older entries keep their original details. Waiting for
+a fresh reading creates no entry. No measured speed, GPS fix or route is
+saved, and the reason stays out of support reports.

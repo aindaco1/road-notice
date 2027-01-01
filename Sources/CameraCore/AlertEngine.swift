@@ -21,6 +21,7 @@ public struct LocationFix: Sendable {
 public struct CameraWarning: Sendable {
     public let camera: Camera
     public let distance: Double
+    public let reason: WarningReason
 }
 
 public struct Encounter: Codable, Sendable, Equatable {
@@ -42,6 +43,7 @@ public enum MatchReason: String, Sendable {
     case cooldown = "Already warned on this approach"
     case expired = "Camera record has expired"
     case belowSpeedLimit = "Quiet: at or below the camera's speed limit"
+    case waitingForSpeed = "Waiting for a fresh speed reading"
     case warning = "Camera matched for a warning"
 }
 
@@ -57,6 +59,7 @@ public struct MatchDiagnostic: Sendable {
 public struct AlertEngine: Sendable {
     public private(set) var encounters: [String: Encounter]
     private var previous: LocationFix?
+    private var quietLimits: [String: SpeedLimit] = [:]
     private var roadHistory: [LocationFix] = []
     private var lastMovingAt: Date?
     private var motionAnchor: LocationFix?
@@ -74,6 +77,10 @@ public struct AlertEngine: Sendable {
             diagnostic = MatchDiagnostic(reason: .outOfOrder, cameraLabel: nil, distance: nil, speed: nil, course: nil)
             return []
         }
+        // Only a confirmed quiet match on the immediately preceding fix
+        // can cover a single interruption for this same camera and limit.
+        let previousQuietLimits = quietLimits
+        quietLimits = [:]
         defer {
             previous = fix
             roadHistory = Array((roadHistory + [fix]).filter {
@@ -130,16 +137,25 @@ public struct AlertEngine: Sendable {
                     if oldDistance - distance <= 4 { reason = .approachUnconfirmed }
                 } else { reason = .approachUnconfirmed }
             }
-            if reason == .warning && quietBelowSpeedLimit && SpeedCheck.shouldSuppress(camera, fix: fix, now: now) {
-                reason = .belowSpeedLimit
+            if reason == .warning {
+                let sameLimit = previousQuietLimits[camera.id] == camera.speedLimit
+                switch SpeedCheck.evaluate(camera, fix: fix, now: now, enabled: quietBelowSpeedLimit,
+                                           previousQuietAt: sameLimit ? previous?.timestamp : nil,
+                                           motionSpeed: motion.speed) {
+                case .quiet:
+                    quietLimits[camera.id] = camera.speedLimit
+                    reason = .belowSpeedLimit
+                case .waitForSpeed:
+                    reason = .waitingForSpeed
+                case .warn(let trigger):
+                    warnings.append(CameraWarning(camera: camera, distance: distance, reason: trigger))
+                    encounters[camera.id] = Encounter(lastAlert: now, armed: false)
+                }
             }
-            if offset == 0 || (reason == .warning && warnings.isEmpty) {
+            if offset == 0 || (reason == .warning && warnings.count == 1) {
                 diagnostic = MatchDiagnostic(speedLimit: camera.speedLimit, reason: reason, cameraLabel: camera.label, distance: distance,
                                              speed: motion.speed, course: course)
             }
-            guard reason == .warning else { continue }
-            warnings.append(CameraWarning(camera: camera, distance: distance))
-            encounters[camera.id] = Encounter(lastAlert: now, armed: false)
         }
         // Retain a stopped encounter for up to a month so waiting at a light or
         // restarting the process does not repeat a warning.

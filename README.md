@@ -6,7 +6,7 @@ Formerly Fine Me Not. The app keeps its existing bundle identity and saved setti
 
 Free, open-source camera warnings for iPhone. One switch, one brief siren, and a simple on-device alert log. No maps, ads, subscriptions, accounts or continuous trip history.
 
-**Road Notice 1.0.8 (build 21)** fixes a timeout when downloading the camera list. It also keeps field-verified speed limits active beyond 30 days, until new evidence challenges or changes them. [Check your camera list](docs/SUPPORT.md#camera-database-updates) or read the [release record](docs/RELEASE.md).
+**Road Notice 1.0.9 (build 22)** keeps Quiet through one brief interruption in GPS speed after a reliable reading at or below the limit. The first reading above the limit still triggers an immediate warning. New [alert log entries](docs/ALERT-LOG.md) explain why each camera warned. See the [release record](docs/RELEASE.md).
 
 Road Notice supports **iOS 17 and later**. After you enable warnings, monitoring can continue in the background when iOS permits. See the [acceptance record](docs/TESTING.md) for device and car audio tests.
 
@@ -40,7 +40,7 @@ Build checks use the same iOS 17.0 minimum as distribution. The Linux job checks
 
 ## Camera warnings
 
-**Quiet below speed limit** is on by default. Speed-camera warnings stay quiet at or below a usable limit when the phone has a reliable speed reading. Unknown speed or limit information can still trigger a warning. Quiet leaves red-light and combined-camera warnings on. See [speed checks](docs/SPEED-CHECK.md) and [camera matching](docs/GEOCODING-AND-IDENTITY.md).
+**Quiet below speed limit** is on by default for speed cameras. An uncertain first reading, continued uncertainty or a missing limit still triggers a warning on a matched approach. Quiet leaves red-light and combined-camera warnings on. See [speed checks](docs/SPEED-CHECK.md) and [camera matching](docs/GEOCODING-AND-IDENTITY.md).
 
 Road Notice uses one on-device alert engine. It keeps a single location stream through stationary pauses and resumes as iOS detects movement. See [battery monitoring](docs/BATTERY-MONITORING.md) for background recovery and physical tests. The 1.8-second siren uses the selected audio output and media volume. Do Not Disturb and other Focus modes can silence notifications even when Test warning plays.
 

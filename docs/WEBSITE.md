@@ -52,6 +52,6 @@ After the switch, the [December 14 verification run](https://github.com/aindaco1
 
 ## Release copy and publishing
 
-The [1.0.8 release section](https://finemenot.xyz/#release) explains the camera download fix and why limits checked in person stay active beyond 30 days. The [update guide](https://finemenot.xyz/#updates) distinguishes a successful check from a newly published list. Keep those labels aligned with `App/SettingsView.swift`. The download link points to the current app’s `/data/v2/cameras.json`. Older clients still use `/data/`.
+The [1.0.9 release section](https://finemenot.xyz/#release) explains how Quiet handles a brief interruption and when an above-limit reading triggers a warning. The [privacy notice](https://finemenot.xyz/#privacy) describes the new on-device warning reasons. The [update guide](https://finemenot.xyz/#updates) distinguishes a successful check from a newly published list. Keep those labels aligned with `App/SettingsView.swift`. The download link points to the current app’s `/data/v2/cameras.json`. Older clients still use `/data/`.
 
 For a new release, update `Site/index.html`, [release notes](../CHANGELOG.md) and [support](SUPPORT.md). Keep coverage in the generated section so the counts follow the weekly data. A push changing `Site/` on `main` starts [Camera database and website](../.github/workflows/data.yml). The publisher uploads the Pages artifact before the separate deployment job starts. Check the public release text and run the HTTPS verification above after deployment.

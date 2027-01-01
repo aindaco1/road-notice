@@ -35,7 +35,7 @@ struct SettingsView: View {
                                 set: { services.monitoring.setQuietBelowSpeedLimit($0) }))
                                 .font(.system(.headline, design: .monospaced)).tint(accent)
                                 .accessibilityIdentifier("speed-check-toggle")
-                            Text("Quiet at or below a usable speed limit. Unknown speed or limit? You'll still get a warning. Red-light warnings stay on. Follow posted signs.")
+                            Text("Quiet at or below a known limit. After a reliable reading, one brief GPS interruption can pass. A speed above the limit warns immediately. Unknown limits and red-light cameras still warn. Follow posted signs.")
                                 .font(.footnote).foregroundStyle(accent)
                         }
                     }

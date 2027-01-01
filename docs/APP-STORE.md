@@ -1,6 +1,18 @@
 # App Store listing and submission history
 
-**Road Notice 1.0.8 (21)** · [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105) · [Release highlights](https://finemenot.xyz/#release). The entries below record submission events and the copy provided to Apple.
+**Road Notice** · [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105) · [Release highlights](https://finemenot.xyz/#release) · [Release status](RELEASE.md)
+
+## 1.0.9 (22) release copy — January 1, 2027
+
+### What's New
+
+Quiet below speed limit now handles one brief gap in GPS speed after a reliable reading at or below the limit. The first reading above the limit still triggers an immediate warning.
+
+Open Settings → Alert log while parked to see why each camera warned. New entries explain the warning without saving your driving speed or GPS coordinates.
+
+### Review notes summary
+
+The reviewer instructions explain the two-second window, immediate warnings above the limit, parked audio testing and how to inspect a new notification. They also cover background location, the offline camera list, the local 500-entry limit and the exclusion of alert history from support reports.
 
 ## 1.0.8 (21) submission — December 14, 2026
 

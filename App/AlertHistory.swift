@@ -9,6 +9,7 @@ struct AlertLogEntry: Codable, Identifiable, Hashable, Sendable {
         let label: String
         let kind: CameraKind
         let speedLimit: SpeedLimit?
+        let reason: WarningReason?
     }
     let id: UUID
     let date: Date
@@ -20,7 +21,7 @@ struct AlertLogEntry: Codable, Identifiable, Hashable, Sendable {
         id = UUID()
         self.date = date
         cameras = warnings.map { CameraItem(id: $0.camera.id, label: $0.camera.label,
-            kind: $0.camera.kind, speedLimit: $0.camera.speedLimit) }
+            kind: $0.camera.kind, speedLimit: $0.camera.speedLimit, reason: $0.reason) }
     }
 
     var payload: String? {

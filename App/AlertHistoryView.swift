@@ -1,5 +1,20 @@
 import SwiftUI
 import UserNotifications
+import CameraCore
+
+private extension WarningReason {
+    var explanation: String {
+        switch self {
+        case .aboveLimit: "Your phone reported a speed above the limit."
+        case .speedUnavailable: "Your phone couldn’t determine your speed."
+        case .speedUncertain: "The GPS speed reading was too uncertain."
+        case .readingOutOfDate: "The GPS reading was outside the time window for Quiet."
+        case .limitUnavailable: "No usable speed limit was available."
+        case .quietOff: "Quiet below speed limit was off."
+        case .redLight: "Red-light cameras always warn, regardless of speed."
+        }
+    }
+}
 
 struct AlertHistoryView: View {
     @Bindable var history: AlertHistory
@@ -58,12 +73,15 @@ struct AlertHistoryView: View {
                                     if let limit = camera.speedLimit, limit.metersPerSecond(at: entry.date) != nil {
                                         Text("Speed-check limit: \(limit.value.formatted()) \(limit.unit)")
                                             .font(.system(.headline, design: .monospaced))
-                                        Text("Warnings can still sound near the limit or when GPS speed is uncertain.")
-                                            .font(.footnote).foregroundStyle(AppStyle.accent)
-                                    } else {
+                                    } else if camera.reason == nil {
                                         Text("No usable speed-check limit saved with this alert.")
                                             .font(.footnote).foregroundStyle(AppStyle.accent)
                                     }
+                                }
+                                if let reason = camera.reason {
+                                    Text(reason.explanation)
+                                        .font(.body).foregroundStyle(AppStyle.accent)
+                                        .accessibilityIdentifier("alert-reason")
                                 }
                             }
                         }

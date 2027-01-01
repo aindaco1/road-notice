@@ -1,4 +1,8 @@
-# App Review: September 22, 2026
+# App Review
+
+See the [release record](RELEASE.md) for upload and submission status and the [App Store notes](APP-STORE.md) for the reviewer guidance. Version **1.0.9 (22)** changes how Quiet handles one interrupted speed reading and explains new alerts. It uses the existing location and notification permissions. Test warning plays the siren while parked. Only an accepted camera notification creates a log entry.
+
+## Earlier reviews
 
 **November 4, 2026:** Road Notice **1.0.7 (20) is submitted for App Review**.
 Apple validated the standard upload with symbols and confirmed “1 Item Submitted”.

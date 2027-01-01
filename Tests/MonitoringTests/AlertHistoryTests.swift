@@ -45,6 +45,7 @@ final class AlertHistoryTests: XCTestCase {
         XCTAssertEqual(relaunched.path, [entry.id])
         XCTAssertTrue(relaunched.isPresented)
         XCTAssertEqual(entry.cameras.first?.kind, .speed)
+        XCTAssertEqual(entry.cameras.first?.reason, .quietOff)
         let folder = root.appending(path: "AlertHistory")
         XCTAssertEqual(try folder.resourceValues(forKeys: [.isExcludedFromBackupKey]).isExcludedFromBackup, true)
         // Simulator uses the Mac filesystem and does not implement iOS Data Protection.
@@ -54,13 +55,38 @@ final class AlertHistoryTests: XCTestCase {
         #endif
     }
 
-    func testLimitSnapshotAndBuild16EntriesRemainReadable() throws {
+    func testGroupedAlertKeepsEachReasonWithoutSavingMeasurements() throws {
+        let now = Date.now
+        let limit = SpeedLimit(value: 40, unit: "mph", sourceID: "test", verifiedAt: now - 60, validUntil: now + 60)
+        let point = Coordinate(35.001, -106)
+        let cameras = [Camera(id: "speed", label: "Road", kind: .speed, geometry: [point], speedLimit: limit),
+                       Camera(id: "light", label: "Junction", kind: .redLight, geometry: [point])]
+        var engine = AlertEngine()
+        let fix = LocationFix(coordinate: Coordinate(35, -106), timestamp: now, accuracy: 5,
+                              speed: 18, course: 0, speedAccuracy: 0.5)
+        let entry = AlertLogEntry(warnings: engine.evaluate(fix, index: CameraIndex(cameras: cameras), now: now))
+        let restored = try XCTUnwrap(AlertLogEntry.decode(entry.payload))
+        XCTAssertEqual(restored.cameras.first { $0.id == "speed" }?.reason, .aboveLimit)
+        XCTAssertEqual(restored.cameras.first { $0.id == "light" }?.reason, .redLight)
+        let json = try XCTUnwrap(JSONSerialization.jsonObject(with: JSONEncoder().encode(entry)) as? [String: Any])
+        XCTAssertEqual(Set(json.keys), ["id", "date", "cameras"])
+        for item in try XCTUnwrap(json["cameras"] as? [[String: Any]]) {
+            XCTAssertTrue(Set(item.keys).isSubset(of: ["id", "label", "kind", "speedLimit", "reason"]))
+        }
+    }
+
+    func testEntriesWithoutAReasonOrLimitRemainReadable() throws {
         let entry = AlertLogEntry(warnings: warnings())
         let restored = try XCTUnwrap(AlertLogEntry.decode(entry.payload))
         XCTAssertEqual(restored.cameras.first?.speedLimit?.value, 45)
         XCTAssertEqual(restored.cameras.first?.speedLimit?.unit, "mph")
         var legacy = try XCTUnwrap(JSONSerialization.jsonObject(with: JSONEncoder().encode(entry)) as? [String: Any])
         var cameras = try XCTUnwrap(legacy["cameras"] as? [[String: Any]])
+        for index in cameras.indices { cameras[index].removeValue(forKey: "reason") }
+        legacy["cameras"] = cameras
+        let previous = try JSONDecoder().decode(AlertLogEntry.self, from: JSONSerialization.data(withJSONObject: legacy))
+        XCTAssertNil(previous.cameras.first?.reason)
+        XCTAssertEqual(previous.cameras.first?.speedLimit?.value, 45)
         for index in cameras.indices { cameras[index].removeValue(forKey: "speedLimit") }
         legacy["cameras"] = cameras
         let data = try JSONSerialization.data(withJSONObject: legacy)

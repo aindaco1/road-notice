@@ -109,6 +109,7 @@ final class CameraApproachTests: XCTestCase {
         item.tap()
         XCTAssertTrue(app.navigationBars["Camera alert"].waitForExistence(timeout: 10))
         XCTAssertTrue(app.staticTexts["Gibson between Carlisle and San Mateo · EB"].exists)
+        XCTAssertTrue(app.staticTexts["alert-reason"].exists)
         let screenshot = XCTAttachment(screenshot: app.screenshot())
         screenshot.name = "Saved camera alert details"
         screenshot.lifetime = .keepAlways

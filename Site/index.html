@@ -90,9 +90,9 @@
     <ul>
       <li><strong>Background warnings.</strong> With Always and Precise Location approved, monitoring can continue while another app is open or the screen is locked, when iOS permits. Reopen Road Notice after restarting your phone or swiping it away.</li>
       <li><strong>Your usual car audio.</strong> The siren uses the iPhone speaker, connected Bluetooth or CarPlay audio, including in Silent mode. It uses media volume; calls, a muted stereo or an interrupted connection can keep you from hearing it.</li>
-      <li><strong>Quiet at or below the limit.</strong> On by default. With usable speed and limit information, speed-camera sirens stay quiet at or below the limit and warn above it. Unknown or uncertain information still gets a warning. Red-light and combined-camera warnings stay on.</li>
+      <li><strong>Quiet at or below the limit.</strong> On by default. With a reliable speed reading and a known limit, the app stays quiet at or below the limit and warns on the first reading above it. Red-light and combined-camera warnings stay on.</li>
       <li><strong>Road-aware approaches.</strong> Where road data supports it, warnings follow the monitored road and direction. Saved road zones keep working when a source update is overdue. Coverage varies by location.</li>
-      <li><strong>A local alert log.</strong> Review camera notifications and their available speed-limit details on your phone. Tap a notification to open its saved entry. Quiet approaches and Test warning are not logged.</li>
+      <li><strong>A local alert log.</strong> While parked, tap a notification to see the camera, the reason for the warning and any speed limit the app used. Quiet approaches and Test warning stay out of the log.</li>
       <li><strong>Works without a mobile signal.</strong> A camera list is saved on your phone. Internet access is needed for updates and sending a problem report, not for checking saved cameras.</li>
       <li><strong>Tell me when something breaks.</strong> Review a problem report with an optional explanation and technical details before sending it. <a href="#reporting">Here’s how it works</a>.</li>
     </ul>
@@ -100,9 +100,9 @@
   </section>
 
   <section id="release" aria-labelledby="release-title">
-    <h2 id="release-title">What’s new in 1.0.8</h2>
-    <p><strong>Camera list updates.</strong> This update fixes a timeout that could leave your iPhone using an older list. If you saw that error, open Road Notice while parked and tap <strong>Update now</strong> under Camera database.</p>
-    <p><strong>Quiet below speed limit.</strong> Speed limits checked in person no longer expire after 30 days. Quiet keeps using them until new evidence calls them into question or confirms a change.</p>
+    <h2 id="release-title">What’s new in 1.0.9</h2>
+    <p><strong>Fewer false alarms.</strong> If your last reliable reading was at or below the limit, Quiet can now skip one brief gap in GPS speed on the same approach. The first reading above the limit still triggers an immediate warning.</p>
+    <p><strong>See why you heard a warning.</strong> While parked, open <strong>Settings → Alert log</strong> and tap a new entry. Each camera has its own explanation, even when several cameras share a notification.</p>
     <p><a href="#updates">How to check your update</a> · <a href="https://github.com/aindaco1/road-notice/blob/main/CHANGELOG.md">Full release notes</a></p>
   </section>
 
@@ -149,7 +149,7 @@
     <h2 id="support-title">Something not working?</h2>
     <h3 id="updates">Did my camera list update?</h3>
     <p>In Road Notice, find <strong>Camera database</strong> in Settings. <strong>Last checked</strong> shows when your phone last checked successfully. <strong>Published</strong> is the date of the list on your phone. If you already have the latest list, only Last checked changes.</p>
-    <p>If an update times out, your saved list still works offline. While parked, check your connection and tap <strong>Update now</strong> again. If it keeps timing out on 1.0.8, <a href="#reporting">report the problem</a> with both dates, if shown.</p>
+    <p>If an update times out, your saved list still works offline. While parked, check your connection and tap <strong>Update now</strong> again. If it keeps timing out, <a href="#reporting">report the problem</a> with both dates, if shown.</p>
     <details>
       <summary>Alerts don’t come through with Do Not Disturb on.</summary>
       <p>Focus can silence notifications unless you allow Road Notice through. Enable Time Sensitive Notifications for Road Notice and check the allowed apps in the Focus you use. Road Notice has no Critical Alerts override.</p>
@@ -165,7 +165,8 @@
     </details>
     <details>
       <summary>I’m below the posted limit but it still warns.</summary>
-      <p>Check that <strong>Quiet below speed limit</strong> is on. It keeps speed-camera warnings quiet at or below the limit when your phone has a reliable speed reading and a usable limit. You may still hear a warning if your speed is uncertain, the limit is missing or the app has a lower limit for that road. School-zone cameras may use the reduced limit throughout the day. Quiet does not silence red-light or combined cameras. Always follow posted signs.</p>
+      <p>While parked, check that <strong>Quiet below speed limit</strong> is on. In 1.0.9, open <strong>Settings → Alert log</strong> and tap the warning to see why it sounded. Earlier entries may show only the camera and its limit.</p>
+      <p>The app can still warn if your first speed reading is uncertain, uncertainty continues or the limit is missing. The app may also have a lower limit for that road. School-zone cameras may use the reduced limit throughout the day. Quiet leaves red-light and combined-camera warnings on. Always follow posted signs.</p>
     </details>
     <details>
       <summary>How do I stop it?</summary>
@@ -200,7 +201,7 @@
     <p>Location and speed are used on your iPhone to check for cameras. They are not attached to camera-update requests or the automatic details in a problem report. There are no accounts, ads, tracking or automatic analytics uploads.</p>
     <h3>What stays on the phone</h3>
     <p>The app keeps settings, camera lists and recent encounter identifiers and times to avoid repeated sirens. Local diagnostics include the latest sound attempt, which can name a camera and audio output. The app does not record a continuous trip log.</p>
-    <p>Starting with version 1.0.6, the <strong>Alert log</strong> keeps the latest 500 camera notifications on your iPhone: camera names, types, notification times and any eligible speed-limit snapshot. Quiet approaches are not logged. This log is excluded from backups and problem reports, and is never uploaded. Tap <strong>Clear</strong> in Alert log to delete it.</p>
+    <p>The <strong>Alert log</strong> keeps the latest 500 camera notifications on your iPhone. It saves camera names, types, notification times and any eligible speed limit. Starting in 1.0.9, new entries also include a reason for each warning. The log excludes your measured speed, GPS coordinates and quiet approaches. It stays out of backups and problem reports and is never uploaded. Tap <strong>Clear</strong> in Alert log to delete it.</p>
     <p>Version 1.0.1 also keeps a limited, location-free troubleshooting history for up to 24 hours, and up to five filtered Apple crash or hang diagnostics and five report drafts for seven days. This reporting folder is excluded from backups. Use <strong>Delete local report history</strong> inside Report a problem to clear it.</p>
     <h3>What you choose to send</h3>
     <p>Only tapping <strong>Send report</strong> uploads a reviewed report. It can contain app and iOS versions, iPhone model, permissions, recent warning decisions, audio and database status, selected crash details and your explanation. Reports pass through the Cloudflare-hosted service at crash.dustwave.xyz and become public GitHub issues. There is no advertising or tracking use.</p>
@@ -208,7 +209,7 @@
     <h3>Connections and your choices</h3>
     <p>The website and camera downloads use GitHub Pages and Cloudflare. Those providers receive normal connection information, including IP addresses, under their <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> privacy policies. The reporting service uses short-lived keyed hashes for abuse limits; it does not put IP addresses in issues. Apple handles any information shared through TestFlight.</p>
     <p>You can stop monitoring, change permissions, discard drafts or delete the app. Other local app data may be included in backups according to your settings. For privacy questions, contact Alonso Indacochea through <a href="#reporting">support</a>; do not post private information publicly.</p>
-    <p class="small">Updated <time datetime="2026-09-15">September 15, 2026</time>.</p>
+    <p class="small">Updated <time datetime="2027-01-01">January 1, 2027</time>.</p>
   </section>
 
   <section id="legal" aria-labelledby="legal-title">

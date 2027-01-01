@@ -1,5 +1,13 @@
 # Test and acceptance record
 
+## 1.0.9 (22) Quiet recovery and alert reasons — January 1, 2027
+
+All 55 Swift package tests, 106 pipeline tests and five road-extract tests passed. The iOS 18.0 and 27.0 simulators each passed all 19 app tests. The iOS 18 background UI replay recorded one completed siren and displayed the saved reason after relaunch. Grouped notifications preserve each camera’s reason. Entries predating reasons or limits still decode.
+
+The [Alameda regression](../Tests/CameraCoreTests/AlertEngineTests.swift) uses the immutable 2,957-camera snapshot. In a separate westbound replay at 35 mph, changing one speed accuracy to invalid at each of 59 matching positions produced an immediate warning on the first match and a wait at all 58 positions with a previous quiet match. A 40.01 mph reading warned immediately at all 59 positions, even with invalid accuracy. Each trial started from the same uninterrupted approach up to the selected position.
+
+These are synthetic inputs. Physical GPS delivery and in-car audio remain unverified for this change.
+
 ## 1.0.8 (21) camera updates and Quiet — December 14, 2026
 
 All 48 Swift package tests, 98 pipeline tests and five road-extract tests passed. Both iOS 18.0 and 27.0 passed 18 app tests, including a 15 MB transfer and rejection of a bad checksum.

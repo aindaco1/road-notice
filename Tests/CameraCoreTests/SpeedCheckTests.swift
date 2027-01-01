@@ -7,8 +7,8 @@ private func limit(_ value: Double = 40, unit: String = "mph", conditional: Bool
                    expiry: Date = now.addingTimeInterval(30 * 86400)) -> SpeedLimit {
     SpeedLimit(value: value, unit: unit, sourceID: "agency/test/1", verifiedAt: now.addingTimeInterval(-86400), validUntil: expiry, conditional: conditional)
 }
-private func camera(_ kind: CameraKind = .speed, limit: SpeedLimit? = limit()) -> Camera {
-    Camera(id: "test", label: "Road", kind: kind, geometry: [Coordinate(35.001, -106)], travelBearing: 0, speedLimit: limit)
+private func camera(_ kind: CameraKind = .speed, limit: SpeedLimit? = limit(), id: String = "test") -> Camera {
+    Camera(id: id, label: "Road", kind: kind, geometry: [Coordinate(35.001, -106)], travelBearing: 0, speedLimit: limit)
 }
 private func fix(speed: Double = 10, uncertainty: Double? = 0.5, age: Double = 0, seconds: Double = 0) -> LocationFix {
     LocationFix(coordinate: Coordinate(35, -106), timestamp: now.addingTimeInterval(seconds-age), accuracy: 5, speed: speed, course: 0, speedAccuracy: uncertainty)
@@ -33,7 +33,7 @@ private func fix(speed: Double = 10, uncertainty: Double? = 0.5, age: Double = 0
     }
 }
 
-@Test func speedUncertaintyAndUnknownsAlwaysWarn() {
+@Test func speedUncertaintyAndUnknownsWarnWithoutARecentQuietMatch() {
     let c = camera()
     for f in [fix(speed: -1), fix(speed: .nan), fix(uncertainty: nil), fix(uncertainty: -1),
               fix(uncertainty: 2.1), fix(uncertainty: .infinity), fix(age: 4), fix(age: -1),
@@ -45,6 +45,77 @@ private func fix(speed: Double = 10, uncertainty: Double? = 0.5, age: Double = 0
         #expect(!SpeedCheck.shouldSuppress(camera(limit: l), fix: fix(), now: now))
     }
     #expect(SpeedCheck.shouldSuppress(camera(limit: limit(60, unit: "km/h")), fix: fix(), now: now))
+}
+
+@Test func oneInterruptionCanRecoverButCannotRenewItself() {
+    let index = CameraIndex(cameras: [camera()])
+    for (sample, reason) in [(fix(speed: -1, seconds: 1), WarningReason.speedUnavailable),
+                             (fix(uncertainty: nil, seconds: 1), .speedUncertain),
+                             (fix(uncertainty: 2.01, seconds: 1), .speedUncertain)] {
+        var engine = AlertEngine()
+        #expect(engine.evaluate(fix(), index: index, now: now).isEmpty)
+        #expect(engine.evaluate(sample, index: index, now: now + 1).isEmpty)
+        #expect(engine.diagnostic.reason == .waitingForSpeed)
+        #expect(engine.encounters.isEmpty)
+        var recovered = engine
+        #expect(recovered.evaluate(fix(seconds: 2), index: index, now: now + 2).isEmpty)
+        #expect(recovered.diagnostic.reason == .belowSpeedLimit)
+        let next = fix(speed: sample.speed, uncertainty: sample.speedAccuracy, seconds: 2)
+        #expect(engine.evaluate(next, index: index, now: now + 2).map(\.reason) == [reason])
+        #expect(engine.evaluate(fix(seconds: 3), index: index, now: now + 3).isEmpty)
+        #expect(engine.diagnostic.reason == .cooldown)
+    }
+}
+
+@Test func recoveryRequiresSameCameraLimitAndRecentSampleAndDelivery() {
+    let index = CameraIndex(cameras: [camera()])
+    var quiet = AlertEngine()
+    #expect(quiet.evaluate(fix(), index: index, now: now).isEmpty)
+    let delayed = fix(seconds: 1)
+    var short = quiet
+    #expect(short.evaluate(delayed, index: index, now: now + 4.01).isEmpty)
+    #expect(short.diagnostic.reason == .waitingForSpeed)
+    var late = quiet
+    #expect(late.evaluate(delayed, index: index, now: now + 5.01).first?.reason == .readingOutOfDate)
+    var gap = quiet
+    #expect(gap.evaluate(fix(uncertainty: -1, seconds: 2.01), index: index, now: now + 2.01)
+        .first?.reason == .speedUncertain)
+
+    let bad = fix(uncertainty: -1, seconds: 1)
+    for (updated, reason) in [(camera(limit: limit(35)), WarningReason.speedUncertain),
+                              (camera(id: "other"), .speedUncertain), (camera(limit: nil), .limitUnavailable),
+                              (camera(.redLight), .redLight), (camera(.speedAndRedLight), .redLight)] {
+        var engine = quiet
+        #expect(engine.evaluate(bad, index: CameraIndex(cameras: [updated]), now: now + 1).first?.reason == reason)
+    }
+    #expect(quiet.evaluate(bad, index: index, now: now + 1, quietBelowSpeedLimit: false).first?.reason == .quietOff)
+}
+
+@Test func firstAboveLimitReadingAlwaysWarnsEvenDuringRecovery() {
+    let index = CameraIndex(cameras: [camera()])
+    var quiet = AlertEngine()
+    #expect(quiet.evaluate(fix(speed: 40 * 0.44704), index: index, now: now).isEmpty)
+    var waiting = quiet
+    #expect(waiting.evaluate(fix(uncertainty: nil, seconds: 1), index: index, now: now + 1).isEmpty)
+    for start in [quiet, waiting] {
+        for accuracy in [0.5, -1, 2.1] {
+            var engine = start
+            let firstOver = fix(speed: 40.01 * 0.44704, uncertainty: accuracy, seconds: 2)
+            #expect(engine.evaluate(firstOver, index: index, now: now + 2).map(\.reason) == [.aboveLimit])
+        }
+    }
+    let delayedOver = fix(speed: 40.01 * 0.44704, seconds: 1)
+    #expect(quiet.evaluate(delayedOver, index: index, now: now + 4.01).first?.reason == .aboveLimit)
+}
+
+@Test func missingSpeedCannotDeferWarningWhenDisplacementAlreadyExceedsLimit() {
+    var engine = AlertEngine()
+    let index = CameraIndex(cameras: [camera()])
+    #expect(engine.evaluate(fix(), index: index, now: now).isEmpty)
+    let moved = LocationFix(coordinate: Coordinate(35.0004, -106), timestamp: now + 2,
+                            accuracy: 5, speed: -1, course: 0)
+    #expect(engine.evaluate(moved, index: index, now: now + 2).first?.reason == .speedUnavailable)
+    #expect((engine.diagnostic.speed ?? 0) > 40 * 0.44704)
 }
 
 @Test func quietApproachStaysArmedAndCanWarnOnAccelerationOrToggleOff() {

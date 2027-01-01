@@ -189,9 +189,33 @@ private func fix(_ latitude: Double, lon: Double = -106, seconds: Double = 0, co
     }
 }
 
-@Test func montanoUnderpassOnlyWarnsWestboundAndRespectsTheRoadLimit() throws {
+private func decemberRoadSnapshot() throws -> CameraSnapshot {
     let root = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-    let snapshot = try CameraSnapshot.decode(Data(contentsOf: root.appending(path: "Data/Published/cameras-2026-12-28-6c11a8594326-3a8d2d03.json")))
+    return try CameraSnapshot.decode(Data(contentsOf: root.appending(path: "Data/Published/cameras-2026-12-28-6c11a8594326-3a8d2d03.json")))
+}
+
+@Test func alamedaWestboundRecoversAt35AndImmediatelyWarnsAbove40() throws {
+    let snapshot = try decemberRoadSnapshot()
+    let index = CameraIndex(cameras: snapshot.cameras)
+    let id = "bernco-alameda-guadalupe-rio-grande-possible-wb"
+    let area = try #require(index.camera(id: id))
+    let a = area.geometry[1], b = area.geometry[2]
+    var engine = AlertEngine()
+    for (second, mph) in [35.0, 35, 35, 40, 40.01].enumerated() {
+        let t = Double(second) * 16 / Geometry.distance(a, b)
+        let position = Coordinate(a.latitude + t * (b.latitude - a.latitude), a.longitude + t * (b.longitude - a.longitude))
+        let date = snapshot.generatedAt + Double(second)
+        let sample = LocationFix(coordinate: position, timestamp: date, accuracy: 5, speed: mph * 0.44704,
+                                 course: Geometry.bearing(from: a, to: b), speedAccuracy: second == 1 ? -1 : 0.5)
+        let alerts = engine.evaluate(sample, index: index, now: date)
+        #expect(alerts.map(\.camera.id) == (mph > 40 ? [id] : []))
+        if second == 1 { #expect(engine.diagnostic.reason == .waitingForSpeed) }
+        if mph > 40 { #expect(alerts.first?.reason == .aboveLimit) }
+    }
+}
+
+@Test func montanoUnderpassOnlyWarnsWestboundAndRespectsTheRoadLimit() throws {
+    let snapshot = try decemberRoadSnapshot()
     let camera = try #require(snapshot.cameras.first { $0.id == "abq-montano-rio-grande-possible-wb" })
     let index = CameraIndex(cameras: [camera])
     let crossing = camera.geometry[0]

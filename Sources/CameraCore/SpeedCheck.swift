@@ -36,21 +36,55 @@ public struct SpeedLimit: Codable, Hashable, Sendable {
     }
 }
 
+/// Stored with a notification instead of the speed or location that triggered it.
+public enum WarningReason: String, Codable, Sendable {
+    case aboveLimit, speedUnavailable, speedUncertain, readingOutOfDate
+    case limitUnavailable, quietOff, redLight
+}
+
 public enum SpeedCheck {
+    enum Decision: Equatable {
+        case quiet, waitForSpeed, warn(WarningReason)
+    }
+
+    private static let maximumAge: TimeInterval = 3
+    private static let recoveryWindow: TimeInterval = 2
+
     public static let preferenceKey = "warnings.quietBelowSpeedLimit"
     public static func isEnabled(in defaults: UserDefaults) -> Bool {
         defaults.object(forKey: preferenceKey) as? Bool ?? true
     }
 
     public static func shouldSuppress(_ camera: Camera, fix: LocationFix, now: Date) -> Bool {
-        guard camera.kind == .speed || camera.kind == .possibleSpeed,
-              let limit = camera.speedLimit?.metersPerSecond(at: now),
-              fix.isUsable(at: now), (0...3).contains(now.timeIntervalSince(fix.timestamp)),
-              fix.speed.isFinite, fix.speed >= 0,
-              let uncertainty = fix.speedAccuracy, uncertainty.isFinite,
-              (0...2).contains(uncertainty) else { return false }
-        // Accuracy gates whether the measurement is usable; it does not move
-        // the posted threshold. Never quiet using displacement-derived speed.
-        return fix.speed <= limit
+        evaluate(camera, fix: fix, now: now, enabled: true, previousQuietAt: nil) == .quiet
+    }
+
+    static func evaluate(_ camera: Camera, fix: LocationFix, now: Date,
+                         enabled: Bool, previousQuietAt: Date?, motionSpeed: Double? = nil) -> Decision {
+        guard camera.kind == .speed || camera.kind == .possibleSpeed else { return .warn(.redLight) }
+        guard enabled else { return .warn(.quietOff) }
+        guard let limit = camera.speedLimit?.metersPerSecond(at: now) else { return .warn(.limitUnavailable) }
+        // Never average away or defer a reported speed above the threshold.
+        if fix.speed.isFinite && fix.speed > limit { return .warn(.aboveLimit) }
+
+        let interruption: WarningReason
+        if !fix.isUsable(at: now) || !(0...maximumAge).contains(now.timeIntervalSince(fix.timestamp)) {
+            interruption = .readingOutOfDate
+        } else if !fix.speed.isFinite || fix.speed < 0 {
+            interruption = .speedUnavailable
+        } else if let accuracy = fix.speedAccuracy, (0...2).contains(accuracy) {
+            return .quiet
+        } else {
+            interruption = .speedUncertain
+        }
+
+        // A displacement estimate can veto waiting, never establish Quiet.
+        // Bound both sample spacing and delivery lag for buffered updates.
+        if let previousQuietAt, (motionSpeed ?? 0) <= limit,
+           (0...recoveryWindow).contains(fix.timestamp.timeIntervalSince(previousQuietAt)),
+           (0...(maximumAge + recoveryWindow)).contains(now.timeIntervalSince(previousQuietAt)) {
+            return .waitForSpeed
+        }
+        return .warn(interruption)
     }
 }

@@ -6,9 +6,19 @@ The current database enriches existing camera identities with agency camera limi
 
 ## What can silence a siren
 
-The existing app requires a usable GPS fix no more than three seconds old, a measured nonnegative speed, speed uncertainty of 0–2 m/s, and an approved value that is still active. Measured speed must be **at or below** that value. The uncertainty gate determines whether the measurement is usable; it no longer adds a margin to the posted threshold. Displacement-derived speed cannot suppress a warning. Accelerating before reaching the camera can still trigger its siren; a quiet approach does not consume its alert cooldown.
+A reliable quiet reading requires a usable GPS fix no more than three seconds old, a measured nonnegative speed, speed uncertainty of 0–2 m/s, and an approved value that is still active. Measured speed must be **at or below** that value. The uncertainty check does not add a margin to the threshold. Displacement-derived speed cannot establish a quiet reading.
 
-An approved value has one of five evidence bases:
+### Brief interruptions in 1.0.9 (22)
+
+On a matched approach, the first reported speed above the limit warns immediately, even if speed accuracy is poor. The engine never averages readings or waits for a second above-limit sample. If measured speed is missing and the existing displacement estimate exceeds the limit, the engine also warns immediately and records that measured speed was unavailable.
+
+After a reliable quiet reading, the engine can wait through **one** missing, uncertain or mistimed speed reading for the same camera and unchanged limit. The two sample timestamps must be within two seconds, and the last reliable sample must be no more than five seconds old at delivery. These bounds allow for the normal three-second freshness window plus two seconds between samples.
+
+The next matching update decides again. A reliable reading at or below the limit restores Quiet. Continued uncertainty warns. A first uncertain match, an unknown or expired limit, Quiet off and red-light or combined cameras still warn immediately. Waiting never starts a cooldown or schedules a timer. If iOS stops delivering locations, the app cannot detect acceleration until updates resume. Version 1.0.8 warns on the first unreliable reading even after a quiet match.
+
+## Evidence for a speed limit
+
+An approved value has one of five evidence bases.
 
 - **Agency posted:** a current camera-ID or exact reviewed location join to an agency's posted-limit field/table.
 - **Field verified:** a dated observation of the posted limit for one reviewed approach, with source and evidence retained. It remains active until new evidence changes or challenges it. Publication preserves the original observation date. The November 3 Coors northbound/southbound observations are 45 mph; see [field verification](COORS-FIELD-VERIFICATION.md).
@@ -46,7 +56,7 @@ Albuquerque city currently has two unresolved areas: southbound Carlisle between
 
 Build 7 already decodes these optional `speedLimit` values and ignores the added evidence metadata. `conditional: false` describes an unconditional **suppression bound** when `semantics` is `conservative-suppression-bound`; it does not claim the original posted limit is unconditional. Unknown actual conditions are never sent to the app as an approved higher limit.
 
-Version **1.0.8 (21)** is required for persistent field limits. Schema 1 retains `validUntil` so older apps can still read the feed and apply their original expiry rule. For approved `field-verified` limits with a field source ID, build 21 treats that date as a review date. Other limits still expire. Temporary camera deadlines are separate.
+Persistent field limits require **1.0.8 (21) or later**. Schema 1 retains `validUntil` so older apps can still read the feed and apply their original expiry rule. For approved `field-verified` limits with a field source ID, the app treats that date as a review date. Other limits still expire. Temporary camera deadlines are separate.
 
 Older feeds such as December 7 could retain a reviewed observation after dropping the selected limit. Build 21 can recover it when no selected limit is present. A published selection always wins, even when that selection has expired. The revised publisher omits rejected observations from the public camera record so the fallback cannot undo a conflict decision. The evidence ledger retains the candidates for review.
 

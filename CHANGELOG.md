@@ -1,6 +1,11 @@
 # Release notes
 
-## 1.0.8 (21) — Current release
+## 1.0.9 (22) — January 1, 2027
+
+- Keep Quiet through one brief GPS interruption after a reliable reading at or below the limit. The first speed reading above the limit still triggers a warning immediately.
+- Show why each camera triggered a warning in new alert log entries. Driving speeds and GPS coordinates stay out of the log.
+
+## 1.0.8 (21) — December 14, 2026
 
 - Fix a timeout in camera database updates by reading downloads off the main thread. Keep the existing download limits and checks before replacing saved cameras.
 - Keep field-verified speed limits active until new evidence changes or challenges them. Recover the November 3 observations for both Coors approaches from the December 7 feed.

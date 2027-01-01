@@ -1,6 +1,6 @@
 # Road Notice support and compatibility
 
-Road Notice **1.0.8 requires iOS 17.0 or later** and is available free on the [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105). The supported release families are iOS 17, 18, 26 and 27. There is no Apple Intelligence requirement. See the [release record](RELEASE.md).
+Road Notice requires **iOS 17.0 or later** and is available free on the [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105). The supported release families are iOS 17, 18, 26 and 27. There is no Apple Intelligence requirement. See the [release record](RELEASE.md).
 
 ## Camera database updates
 
@@ -13,9 +13,11 @@ If a check fails, the saved list remains available offline. Retry on a stable co
 
 ## Quiet below speed limit
 
-With Quiet on, a speed-camera approach stays quiet at or below a usable limit when the phone has a reliable speed reading. In 1.0.8, a limit checked in person stays active after 30 days. New evidence can change it or put it on hold. Limits from automated sources still have freshness checks.
+With Quiet on, a speed-camera approach stays quiet at or below a usable limit when the phone has a reliable speed reading. In 1.0.9, Quiet can skip one uncertain reading within two seconds of a reliable quiet reading for the same camera and limit. The first reading above the limit triggers a warning immediately, even if the phone reports poor speed accuracy.
 
-An uncertain speed, a missing limit or a lower limit in the database can explain an unexpected siren. Quiet leaves red-light and combined cameras enabled. While parked, check the **Alert log** for any limit recorded with the notification. Follow posted signs. See [how Quiet works](SPEED-CHECK.md).
+While parked, open **Settings → Alert log** and tap the notification entry. Starting in 1.0.9, each new entry explains why each camera warned, alongside any limit the app used. Older entries keep their original details. The [log](ALERT-LOG.md) does not store your measured speed or GPS coordinates.
+
+The app still warns if the first reading is uncertain, uncertainty continues or the limit is missing. The database may have a lower limit for the road. Since 1.0.8, a limit checked in person stays active until new evidence changes or challenges it. Limits from automated sources still have freshness checks. Quiet leaves red-light and combined cameras enabled. Follow posted signs. See [how Quiet works](SPEED-CHECK.md).
 
 ## Supported models
 
@@ -47,7 +49,7 @@ Continuous location monitoring uses battery. Low Power Mode does not turn monito
 
 ## Toolchain
 
-Build 21 was archived with Xcode 27.2. The generated Xcode project and Swift package both target iOS 17, and bundle validation checks the minimum against `project.yml`.
+Build 22 was archived with Xcode 27.3. The generated Xcode project and Swift package both target iOS 17, and bundle validation checks the minimum against `project.yml`.
 
 App Store validation, Apple processing, TestFlight availability and physical acceptance are separate release gates. See [Apple's Xcode requirements](https://developer.apple.com/xcode/system-requirements).
 

@@ -2,13 +2,15 @@
 
 Road Notice runs on iPhone with iOS 17 or later. See the [release notes](../CHANGELOG.md), [update instructions](SUPPORT.md#camera-database-updates) and [test results](TESTING.md). The dated entries below record the state at each release milestone.
 
-## 1.0.9 (22) upload — January 1, 2027
+## 1.0.9 (22) App Review submission — January 1, 2027
 
-Apple accepted the upload with symbols at 1:03 p.m. MST and began processing build 22. App Review submission is a separate step. The [release copy](APP-STORE.md) covers [Quiet](SPEED-CHECK.md) and [on-device alert reasons](ALERT-LOG.md).
+Apple accepted the upload with symbols at 1:03 p.m. MST and processed build `29c33bc0-d547-4ef7-a918-4042dcf89250`. At 1:14 p.m. MST, the [App Review receipt](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/5c63bcaa-a0d2-4188-829e-ab326fa16567) confirmed one item, **iOS App 1.0.9 (22), Waiting for Review**. Automatic release after approval and immediate rollout to all users remained selected. At submission, 1.0.8 was Ready for Distribution.
+
+The [app source](https://github.com/aindaco1/road-notice/commit/675ccdcc3cbd90fc8c25711c459f1935df5ad7a2), [build and tests](https://github.com/aindaco1/road-notice/actions/runs/53192246820) and [website deployment](https://github.com/aindaco1/road-notice/actions/runs/53192246898) cover this release. The live page matched the staged page, and both camera feeds passed the HTTPS checks. The [submitted notes](APP-STORE.md) explain [Quiet](SPEED-CHECK.md) and [on-device alert reasons](ALERT-LOG.md).
 
 Xcode 27.3 built the signed iPhone archive with a minimum of iOS 17.0. The release bundle and signature checks passed. The binary and dSYM UUIDs match. The bundled 2,957-camera snapshot `2026-12-28-6c11a8594326-3a8d2d03` matched the public `/data/v2/` manifest by SHA-256. The app uses the standard public update channel.
 
-The archive is in `~/Library/Developer/Xcode/Archives/2027-01-01/RoadNotice-1.0.9-22.xcarchive`. Local test and upload records are in the ignored `work/release22/` directory.
+The archive is in `~/Library/Developer/Xcode/Archives/2027-01-01/RoadNotice-1.0.9-22.xcarchive`. Local test, upload and submission records are in the ignored `work/release22/` directory.
 
 ## 1.0.8 (21) App Review submission — December 14, 2026
 

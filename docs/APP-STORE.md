@@ -2,7 +2,9 @@
 
 **Road Notice** · [U.S. App Store](https://apps.apple.com/us/app/road-notice/id6812094105) · [Release highlights](https://finemenot.xyz/#release) · [Release status](RELEASE.md)
 
-## 1.0.9 (22) release copy — January 1, 2027
+## 1.0.9 (22) submission — January 1, 2027
+
+Apple confirmed [one item submitted](https://appstoreconnect.apple.com/apps/6812094105/distribution/reviewsubmissions/details/5c63bcaa-a0d2-4188-829e-ab326fa16567) at 1:14 p.m. MST. The item was **Waiting for Review**. The English (U.S.) description changed only in the Quiet and Alert log sections. The existing release settings and TestFlight groups were unchanged.
 
 ### What's New
 
